@@ -1,10 +1,6 @@
-Backend Overview
-====
-
 The Adapt Builder Authoring Tool is an online environment for creating responsive e-learning content. At heart, the tool is a multi-tenanted, multi-user CMS and content creation tool based on the [express](https://github.com/visionmedia/express) web framework for Node.js. This document covers only the server-side aspect of the tool; the client side app, which is a Backbone.js Single Page App (SPA), is currently in the very early stages of development. Pages for the client-side app will be added as development progresses.
 
-<a name="adaptBuilder"></a> AdaptBuilder
-----
+## <a name="adaptBuilder"></a> AdaptBuilder
 
 The core of the Authoring Tool is a node application that wraps an express server and exposes a pluggable interface for various classes of functionality. It exists in `lib/application.js`, though it might be more appropriately named `adaptbuilder.js`. The main constructor is `AdaptBuilder` and it inherits from `EventEmitter`. The object itself does not contain much functionality, but gathers together the subsystems, loads them and then runs the express server. 
 
@@ -52,8 +48,7 @@ The [primary subsystems](#primarySubsystems) are:
  * [Tagging](#tagging)
 
 
-<a name="pluggableTypes"></a> Pluggable Types
-----
+## <a name="pluggableTypes"></a> Pluggable Types
 
 ### <a name="database"></a> Database
 
@@ -115,8 +110,7 @@ It is expected that this interface will have two important methods "Publish" and
 
 Workflow plugins will provide a framework for organising tasks around a project within the Authoring Tool. 
 
-<a name="primarySubsystems"></a> Primary Subsystems
-----
+## <a name="primarySubsystems"></a> Primary Subsystems
 
 ### <a name="userManager"></a> UserManager
 
