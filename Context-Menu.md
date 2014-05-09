@@ -10,9 +10,9 @@ When a Context Menu item is clicked it triggers an event with this syntax:
 
 ``"contextMenu:[page]:[callbackEvent]"``
 
-So a Context Menu item on a block with a ``callbackEvent`` of 'delete' would trigger the following:
+So a Context Menu item on a block with a ``callbackEvent`` of 'delete' would trigger the following, passing out the view as an argument:
 
-``Adapt.trigger('contextMenu:block:delete');``
+``Adapt.trigger('contextMenu:block:delete', [view]);``
 
 The context menu items can specify on which object they would like appear, these are listed below:
 
@@ -58,3 +58,9 @@ var multipleItems = [
 // Add items to Context Menu
 Origin.contextMenu.addItem('component', multipleItems);
 ```
+
+## Show ContextMenu
+
+To show the Context Menu trigger the following:
+
+``Adapt.trigger('contextMenu:block:open', [view]);`` - By passing in the view as an argument the Context Menu is able to affect the correct view and model.
