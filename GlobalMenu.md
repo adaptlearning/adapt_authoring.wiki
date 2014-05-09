@@ -37,7 +37,7 @@ var subItemObject = {
     "location": "editor",
     "text": "Theme settings",
     "icon": "theme",
-    "callbackEvent": "editor:openTheme"
+    "callbackEvent": "editor:theme:open"
 };
 
 Origin.globalMenu.addSubItem(subItemObject);
