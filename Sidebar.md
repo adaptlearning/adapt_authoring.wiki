@@ -4,6 +4,8 @@ The sidebar enables the core modules to add views into the sidebar view. It hand
 
 ## API
 
+["http"]("My link")
+
 ``Origin.sidebar.addView([$el], [optionsObject]);`` - Adds a view into the Sidebar.
 
 The options object allows the following settings:
