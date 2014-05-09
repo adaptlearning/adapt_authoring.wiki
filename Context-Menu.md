@@ -28,6 +28,7 @@ The context menu items can specify on which object they would like appear, these
 
 ``component``
 
+### Add an item to the Context Menu
 ```
 // Add edit item to Context Menu on an article
 
@@ -40,6 +41,7 @@ var options = {
 Origin.contextMenu.addItem('article', options);
 ```
 
+### Add multiple items to the Context Menu
 ```
 // To add multiple items pass in an array of objects to the options argument
 var multipleItems = [
