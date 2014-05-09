@@ -12,23 +12,44 @@ To add an item to the menu, pass in an itemObject like this:
 
 ```
 var itemObject = {
+    "location": "global",
     "text": "Editor",
-    "icon": "",
+    "icon": "editor",
     "callbackEvent": "editor:open"
 };
 
 Origin.globalMenu.addItem(itemObject);
 ```
+
+``location`` - Where in the authoring tool this menu item is visible. Full list below.
+``text`` - Text displayed in the menu.
+``icon`` - Icon to be displayed with the text.
+``callbackEvent`` - Event that is triggered on click.
 
 To add a sub item to a menu item, pass in an subItemObject like this:
 
 ```
 var subItemObject = {
-    "parent": "Editor"
-    "text": "",
-    "icon": "",
+    "parent": "Editor",
+    "location": "editor",
+    "text": "Theme settings",
+    "icon": "theme",
     "callbackEvent": "editor:open"
 };
 
-Origin.globalMenu.addItem(itemObject);
+Origin.globalMenu.addSubItem(subItemObject);
 ```
+
+``parent`` - The parent menu item that this sub item will expand from.
+``location`` - Where in the authoring tool this menu item is visible. Full list below.
+``text`` - Text displayed in the menu.
+``icon`` - Icon to be displayed with the text.
+``callbackEvent`` - Event that is triggered on click.
+
+### List of full locations
+
+``global`` - Will show always.
+``dashboard`` - Will only show on the dashboard.
+``editor`` - Will show when editing.
+``editor:structure`` - Will only show when editing the structure of a course.
+``editor:page`` - Will show only when editing a page.
