@@ -4,4 +4,55 @@ The Context Menu module enables the user to access commands on an object, by cli
 
 ## API
 
-``Origin.contextMenu.addItem([contextMenuType], [options])`` - Adds an item to the Context Menu.
+``Origin.contextMenu.addItem([contextMenuType], [options])`` - Adds an item to the Context Menu. The options argument can either be an object or an array of objects to set multiple Context Menu items.
+
+When a Context Menu item is clicked it triggers an event with this syntax:
+
+``"contextMenu:[page]:[callbackEvent]"``
+
+So a Context Menu item on a block with a ``callbackEvent`` of 'delete' would trigger the following:
+
+``Adapt.trigger('contextMenu:block:delete');``
+
+The context menu items can specify on which object they would like appear, these are listed below:
+
+``course``
+
+``menu``
+
+``page``
+
+``article``
+
+``block``
+
+``component``
+
+```
+// Add edit item to Context Menu on an article
+
+// Set options object
+var options = {
+    "text": "Edit",
+    "callbackEvent": "edit"
+};
+// Add item to contextMenu
+Origin.contextMenu.addItem('article', options);
+```
+
+```
+// To add multiple items pass in an array of objects to the options argument
+var multipleItems = [
+    {
+        "text": "Edit",
+        "callbackEvent": "edit"
+    },
+    {
+        "text": "Delete",
+        "callbackEvent": "delete"
+    }
+];
+
+// Add items to Context Menu
+Origin.contextMenu.addItem('component', multipleItems);
+```
