@@ -59,7 +59,7 @@ var multipleItems = [
 Origin.contextMenu.addItem('component', multipleItems);
 ```
 
-## Show ContextMenu
+### Show ContextMenu
 
 To show the Context Menu trigger the following:
 
