@@ -9,6 +9,7 @@ The sidebar enables the core modules to add views into the sidebar view. It hand
 The options object allows the following settings:
 
 ``backButtonText`` - Text displayed at the top of the Sidebar view.
+
 ``backButtonRoute`` - When the user clicks the back link this route will be fired. If no route is specified then the backButtonText will not display.
 
 ```
