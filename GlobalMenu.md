@@ -56,7 +56,11 @@ Origin.globalMenu.addSubItem(subItemObject);
 ### List of full locations
 
 ``global`` - Will show always.
+
 ``dashboard`` - Will only show on the dashboard.
+
 ``editor`` - Will show when editing.
+
 ``editor:structure`` - Will only show when editing the structure of a course.
+
 ``editor:page`` - Will show only when editing a page.
