@@ -27,7 +27,7 @@ Origin.globalMenu.addItem(itemObject);
 
 ``icon`` - Icon to be displayed with the text.
 
-``callbackEvent`` - Event that is triggered on click.
+``callbackEvent`` - Event that is triggered on click. This event will be prefixed with 'globalMenu' - ``'globalMenu:editor:open'``
 
 To add a sub item to a menu item, pass in an subItemObject like this:
 
@@ -51,7 +51,7 @@ Origin.globalMenu.addSubItem(subItemObject);
 
 ``icon`` - Icon to be displayed with the text.
 
-``callbackEvent`` - Event that is triggered on click.
+``callbackEvent`` - Event that is triggered on click. This event will be prefixed with 'globalMenu' - ``'globalMenu:editor:open'``
 
 ### List of full locations
 
