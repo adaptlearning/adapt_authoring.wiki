@@ -4,7 +4,7 @@ The sidebar enables the core modules to add views into the sidebar view. It hand
 
 ## API
 
-``Origin.sidebar.addView([sidebarView], [optionsObject]);`` - Adds a view into the Sidebar.
+``Origin.sidebar.addView([view.$el], [optionsObject]);`` - Adds a view into the Sidebar.
 
 The options object allows the following settings:
 
