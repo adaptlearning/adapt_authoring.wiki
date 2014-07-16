@@ -18,7 +18,8 @@ Origin.on('socketsConnectionStarted', function(socket) {
     });
     // Trigger an event to the client
     socket.emit('myServerEvent');
-})
+});
+```
 
 ### On the client
 
