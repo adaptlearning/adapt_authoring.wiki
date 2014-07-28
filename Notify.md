@@ -36,19 +36,15 @@ var promptObject = {
     _prompts:[
         {
             promptText: "Yes",
-            _callbackEvent: "pageLevelProgress:stayOnPage",
-            _autoFocusButton:true
+            _callbackEvent: "pageLevelProgress:stayOnPage"
         },
         {
             promptText: "No",
-            _callbackEvent: "pageLevelProgress:leavePage",
-            _autoFocusButton:false
+            _callbackEvent: "pageLevelProgress:leavePage"
         }
     ],
     _showIcon: true
 }
-
-// Setting _autoFocusButton to true will focus the selected button prompt.
 
 Origin.trigger('notify:prompt', promptObject);
 ```
