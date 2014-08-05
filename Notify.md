@@ -9,7 +9,8 @@ How to activate a popup:
 ```
 var popupObject = {
     title: "Popup title",
-    body: "This is a popup to add additional information - please close me by pressing the 'x'"
+    body: "This is a popup to add additional information - please close me by pressing the 'x'",
+    _classes: ""
 };
 
 Origin.trigger('notify:popup', popupObject);
@@ -22,7 +23,8 @@ var alertObject = {
     body: "Oops - looks like you've not passed this assessment. Please try again.",
     confirmText: "Ok",
     _callbackEvent: "assessment:notPassedAlert",
-    _showIcon: true
+    _showIcon: true,
+    _classes: "alert-color"
 };
 
 Origin.trigger('notify:alert', alertObject);
@@ -43,7 +45,8 @@ var promptObject = {
             _callbackEvent: "pageLevelProgress:leavePage"
         }
     ],
-    _showIcon: true
+    _showIcon: true,
+    _classes: "primary-color"
 }
 
 Origin.trigger('notify:prompt', promptObject);
@@ -55,7 +58,8 @@ var pushObject = {
     title: "Great work!",
     body: "You've just completed a page",
     _timeout:5000,
-    _callbackEvent: "pageCompletion:complete"
+    _callbackEvent: "pageCompletion:complete",
+    _classes: "primary-color"
 };
 // The _callbackEvent is called when the push notification is clicked.
 // This callback event is not fired when closed.
