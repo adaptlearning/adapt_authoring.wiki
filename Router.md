@@ -23,3 +23,8 @@ Origin.router.createView(DashboardView, {model: new DashboardModel()});
 // Create a forgot password view without authentication
 Origin.router.createView(ForgotPasswordView, {model: Origin.sessionModel}, {authenticate: false});
 ```
+
+### Origin.location & Origin.previousLocation
+
+- Origin.location is an object containing the users current location
+- Origin.previousLocation is an object containing the users previous location
