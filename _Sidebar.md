@@ -1,5 +1,0 @@
-* [[Creating a Course]]
-  * [[Adding the Course|Creating-a-Course#adding-the-course]]
-  * [[Course Settings|Creating-a-Course#course-settings]]
-  * [[Editing Course Details|Creating-a-Course#editing-course-details]]
-  * [[Adding Content to the Course|Creating-a-Course#adding-content-to-the-course]]
