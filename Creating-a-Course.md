@@ -1,7 +1,9 @@
 # Creating a Course
 
+### The Dashboard
+The dashboard is the main page. It displays every course and has options to filter and sort them, along with the option to create a new course.
 
-### Adding the Course
+### Adding a Course
 To begin, click the "Add new course" button on the dashboard. Give the course a title and description on the next page, choose who it should be visible to, and give it any appropriate tags.
 
 
