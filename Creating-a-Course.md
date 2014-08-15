@@ -24,7 +24,7 @@ The course should show up on the dashboard. Double click the course, or click th
 
 Add a section to the course by clicking the "Add section" button. Sections in this column will appear on the main page. There can be any number of sections, and sections can also be contained in other sections. Edit the section by clicking the gear icon, then clicking "Edit". It contains the following settings:
 
-### Section/Page Settings
+#### Section/Page Settings
 
 * Page Title: use this to set the name of the section/page in the editor.
 
