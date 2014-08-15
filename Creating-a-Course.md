@@ -9,8 +9,9 @@ To begin, click the "Add new course" button on the dashboard.
 ##### Course Details
 Give the course a title and description, choose who it should be visible to, and give it any appropriate tags. These details can be edited after the course has been created.
 
+Once the course has been created, it should show up on the dashboard. Double click the course, or click the gear icon and then choose "Edit".
+
 ### Editing Course Details
-The course should show up on the dashboard. Double click the course, or click the gear icon and then choose "Edit".
 
 ##### Course Settings
 Each course has several different types of settings. They can be found under the Global Settings heading on the sidebar on the main editor page.
