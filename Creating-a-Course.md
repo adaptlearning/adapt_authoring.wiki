@@ -4,11 +4,10 @@
 The dashboard is the main page. It displays every course and has options to filter and sort them, along with the option to create a new course.
 
 ### Adding a Course
-To begin, click the "Add new course" button on the dashboard. Give the course a title and description on the next page, choose who it should be visible to, and give it any appropriate tags.
+To begin, click the "Add new course" button on the dashboard. 
 
-
-
-
+##### Course Details
+Give the course a title and description, choose who it should be visible to, and give it any appropriate tags. These details can be edited after the course has been created.
 
 ### Editing Course Details
 The course should show up on the dashboard. Double click the course, or click the gear icon and then choose "Edit".
@@ -47,9 +46,6 @@ Add a section to the course by clicking the "Add section" button. Sections in th
 * Duration: use this to set how long this section/page should take to complete. If left empty, no duration tag will show.
 
 Click "Save" in the sidebar to return to the course editor. Click the section once to open it, then either add another section by repeating the instructions above, or add a page by clicking "Add page" in the second column. A section can contain any number of sections or pages. The page can be edited in the same way as a section as they share the settings above.
-
-
-
 
 ### Adding Content to the Course
 Once a page has been created, content may be added to it. To do this, double click on the page. A page must contain at least one article, block and component. Start by clicking "Add article". The article can be edited by double clicking on it or by clicking the gear icon, then "Edit". It contains the following settings:
