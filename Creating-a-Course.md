@@ -7,7 +7,13 @@ The dashboard is the main page. It displays every course and has options to filt
 To begin, click the "Add new course" button on the dashboard. Give the course a title and description on the next page, choose who it should be visible to, and give it any appropriate tags.
 
 
-### Course Settings
+
+
+
+### Editing Course Details
+The course should show up on the dashboard. Double click the course, or click the gear icon and then choose "Edit".
+
+##### Course Settings
 Each course has several different types of settings. They can be found under the Global Settings heading on the sidebar on the main editor page.
 
 * Project settings: contains the same settings used when creating the course.
@@ -18,15 +24,11 @@ Each course has several different types of settings. They can be found under the
 
 * Manage extensions: contains a list of all the extensions available in the builder and allows them to be turned on or off for this course.
 
-There are also buttons to preview the course in the browser, and to publish the course to a .zip file.
-
-
-### Editing Course Details
-The course should show up on the dashboard. Double click the course, or click the gear icon and then choose "Edit".
+There are also buttons to preview the course in the browser, and to publish the course to a .zip folder.
 
 Add a section to the course by clicking the "Add section" button. Sections in this column will appear on the main page. There can be any number of sections, and sections can also be contained in other sections. Edit the section by clicking the gear icon, then clicking "Edit". It contains the following settings:
 
-#### Section/Page Settings
+##### Section/Page Settings
 
 * Page Title: use this to set the name of the section/page in the editor.
 
@@ -45,6 +47,8 @@ Add a section to the course by clicking the "Add section" button. Sections in th
 * Duration: use this to set how long this section/page should take to complete. If left empty, no duration tag will show.
 
 Click "Save" in the sidebar to return to the course editor. Click the section once to open it, then either add another section by repeating the instructions above, or add a page by clicking "Add page" in the second column. A section can contain any number of sections or pages. The page can be edited in the same way as a section as they share the settings above.
+
+
 
 
 ### Adding Content to the Course
