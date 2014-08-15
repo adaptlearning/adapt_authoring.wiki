@@ -1,10 +1,10 @@
 # Creating a Course
 
-<a name='Adding-Course'/>
+
 ### Adding the Course
 To begin, click the "Add new course" button on the dashboard. Give the course a title and description on the next page, choose who it should be visible to, and give it any appropriate tags.
 
-<a name='Course-Settings'/>
+
 ### Course Settings
 Each course has several different types of settings. They can be found under the Global Settings heading on the sidebar on the main editor page.
 
@@ -18,11 +18,13 @@ Each course has several different types of settings. They can be found under the
 
 There are also buttons to preview the course in the browser, and to publish the course to a .zip file.
 
-<a name='Edit-Details'/>
+
 ### Editing Course Details
 The course should show up on the dashboard. Double click the course, or click the gear icon and then choose "Edit".
 
 Add a section to the course by clicking the "Add section" button. Sections in this column will appear on the main page. There can be any number of sections, and sections can also be contained in other sections. Edit the section by clicking the gear icon, then clicking "Edit". It contains the following settings:
+
+### Section/Page Settings
 
 * Page Title: use this to set the name of the section/page in the editor.
 
@@ -42,7 +44,7 @@ Add a section to the course by clicking the "Add section" button. Sections in th
 
 Click "Save" in the sidebar to return to the course editor. Click the section once to open it, then either add another section by repeating the instructions above, or add a page by clicking "Add page" in the second column. A section can contain any number of sections or pages. The page can be edited in the same way as a section as they share the settings above.
 
-<a name='Add-Content'/>
+
 ### Adding Content to the Course
 Once a page has been created, content may be added to it. To do this, double click on the page. A page must contain at least one article, block and component. Start by clicking "Add article". The article can be edited by double clicking on it or by clicking the gear icon, then "Edit". It contains the following settings:
 
