@@ -12,8 +12,20 @@ To keep things neat and tidy, the core app directory and all modules are structu
 
 ````
 <moduleName>/
+  moduleName.js
+    // this is where you define your module's behaviour and instantiate your views
   assets/
+    // any graphics required by the module here
+  collections/
+    // Your Backbone.Collection objects here
   less/
+    // .less files here
+  models/
+    // Your Backbone.Model objects here
+  templates/
+    // HandlebarsJS templates here
+  views/
+   // all your lovely OriginView subclasses here
 ````
 
 The structure of the `app` directory is followed throughout the submodules.
