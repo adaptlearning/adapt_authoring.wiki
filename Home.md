@@ -8,8 +8,8 @@ This wiki is primarily aimed at developers who want to contribute to the develop
 
 ## Info for developers
 
- - [The node app](https://github.com/adaptlearning/adapt_authoring/wiki/the-node-app)
- - [The frontend](https://github.com/adaptlearning/adapt_authoring/wiki/the-frontend)
+ - [The Node App](https://github.com/adaptlearning/adapt_authoring/wiki/the-node-app)
+ - [The Frontend](https://github.com/adaptlearning/adapt_authoring/wiki/the-frontend)
 
 ````
 notes:
