@@ -4,9 +4,9 @@ The main source for the frontend app is contained in `frontend/src/core/`. The f
 
 > app
 
-The key modules for the frontend app are defined here, including set-up for [RequireJS](http://requirejs.org/) (handled in `app.js`), and the Origin object, which is an extension of the Backbone.Events prototype (defined in `origin.js`). 
+The key modules for the frontend app are defined here, including bootstrapping of [RequireJS](http://requirejs.org/) and the _Origin_ object (defined in `origin.js`), which extends the Backbone.Events prototype. 
 
-Within this directory, you will find `views/originView.js`, which is the base view for all other modules defined in the app. OriginView handles a bunch of common tasks and simplifies the process of creating and adding new views.
+Within this directory, you will find `views/originView.js`, which is the base view for all other modules defined in the app. _OriginView_ handles a bunch of common tasks and simplifies the process of creating and adding new views.
 
 The structure of the `app` directory is followed throughout the submodules.
 
