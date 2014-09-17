@@ -28,7 +28,9 @@ Contains application module and the main sub-modules for the authoring tool. For
 
 > plugins/
 
-All the different plugin types for the tool itself (authentication, file storage, output, and content plugins) are located here. If you want to implement a plugin for the tool, say an Amazon S3 file storage plugin (yes please!), your plugin will be installed here (e.g. to `plugins/filestorage/my-s3-plugin`).
+All the different plugin types for the tool itself (authentication, file storage, output, and content plugins) are located here. 
+
+If you want to implement a plugin for the tool, say an Amazon S3 file storage plugin (yes please!), your plugin will be installed here (e.g. to `plugins/filestorage/my-s3-plugin`).
 
 > routes/
 
@@ -37,6 +39,6 @@ Routes that are not related to the REST api are defined in this directory. The s
 > test/
 > test_frontend/
 
-Contain unit tests for the NodeJS modules in the first instance and for the Backbone app in the second instance. The Nodejs tests use the [Mocha](https://github.com/visionmedia/mocha) framework, while the frontend uses [CasperJS](http://casperjs.org/)
+Contain unit tests for the NodeJS modules in the first instance and for the Backbone app in the second instance. The Nodejs tests use the [Mocha](https://github.com/visionmedia/mocha) framework, while the frontend uses [CasperJS](http://casperjs.org/).
 
 [Next: The Frontend](https://github.com/adaptlearning/adapt_authoring/wiki/the-frontend)
