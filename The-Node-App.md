@@ -16,7 +16,7 @@ app.run();
 
 > conf/
  
-Contains configuration files that are required for running the tool. The primary file in this directory is `config.json`, which defines the initial database connection details, and some environment options for the tool, such as whether ffmpeg is available in the deployment environment.
+Contains configuration files that are required for running the tool. The primary file in this directory is `config.json`, which defines the initial database connection details, and some environment options for the tool (such as whether ffmpeg is available in the deployment environment).
 
 > frontend/
 
