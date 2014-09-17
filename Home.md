@@ -9,6 +9,7 @@ This wiki is primarily aimed at developers who want to contribute to the develop
 ## Info for developers
 
  - [The Node App](https://github.com/adaptlearning/adapt_authoring/wiki/the-node-app)
+   - [The lib folder](https://github.com/adaptlearning/adapt_authoring/wiki/the-lib-folder)
  - [The Frontend](https://github.com/adaptlearning/adapt_authoring/wiki/the-frontend)
 
 ````
