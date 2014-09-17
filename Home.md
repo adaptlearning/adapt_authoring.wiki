@@ -1,20 +1,29 @@
-Welcome to the developer documentation for the Adapt Learning Framework! We have only just started and will post pages documentation up as we go along.
+# Adapt Authoring Tool
 
-## Getting Started with development
+This is the documentation for the Adapt authoring tool. Hi!
 
-* Read our [Development Standards](https://github.com/adaptlearning/documentation/blob/master/01_cross_workstream/developer_requirements.md) - feel free to raise pull requests against those!
+The Adapt authoring tool is an application to allow you to quickly build content for the Adapt Framework. You can create an account, log in, create courses, add assets, components, extensions, and you can preview and publish your lovely content. 
 
-**Discussions about shaping the project**
-* [Adapt Learning Community Site](https://community.adaptlearning.org/)
+This wiki is primarily aimed at developers who want to contribute to the development of the tool.
 
-**High Level Documentation**
-* [Adapt Learning Wiki](https://github.com/adaptlearning/documentation/wiki)
-* [Adapt Learning files](https://github.com/adaptlearning/documentation)
+## Info for developers
 
-**Developer documentation for the Adapt (output) Framework**
-* [Developer documentation Wiki](https://github.com/adaptlearning/adapt_framework/wiki)
-* [Developer documentation files](https://github.com/adaptlearning/adapt_framework)
+ - [The node app](https://github.com/adaptlearning/adapt_authoring/wiki/the-node-app)
+ - [The frontend](https://github.com/adaptlearning/adapt_authoring/wiki/the-frontend)
 
-**Developer documentation for the Adapt Authoring Tool**
-* Developer documentation Wiki - **YOU ARE HERE**
-* [Developer documentation files](https://github.com/adaptlearning/adapt_authoring)
+````
+notes:
+
+answer these questions
+
+- why is there a plugins folder?
+- what are the files in the root directory
+- what are each of the folders
+- what is dml
+- the routes folder (lang in particular)
+- where does data go
+- frontend/
+    - why src no build?
+    - src/core/app
+    - modules
+````
