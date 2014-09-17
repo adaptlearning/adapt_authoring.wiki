@@ -8,6 +8,14 @@ The key modules for the frontend app are defined here, including bootstrapping o
 
 Within this directory, you will find `views/originView.js`, which is the base view for all other modules defined in the app. _OriginView_ handles a bunch of common tasks and simplifies the process of creating and adding new views.
 
+To keep things neat and tidy, the core app directory and all modules are structured so that it's easy to locate the important components:
+
+````
+<moduleName>/
+  assets/
+  less/
+````
+
 The structure of the `app` directory is followed throughout the submodules.
 
 > assetManagement
