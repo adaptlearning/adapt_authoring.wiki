@@ -4,7 +4,7 @@ Scaffold is used to build out all our main form editing pages. At the heart of i
 
 # API
 
-## Origin.scaffold.buildForm(options)
+#### Origin.scaffold.buildForm(options)
 
 This will build a form object that can be used to append and commit the Backbone Form object. To build a form:
 
@@ -23,7 +23,7 @@ var form = Origin.scaffold.buildForm({
 });
 ```
 
-## Origin.scaffold.addCustomField(fieldName, view, overwrite)
+#### Origin.scaffold.addCustomField(fieldName, view, overwrite)
 
 To add a custom field pass in the fieldName and the view. This creates a custom view that whenever this field is present in a schema it will use this instead of a standard Backbone Form input. Passing in ``overwrite`` as a boolean will overwrite this custom view - this enables plugins to overwrite a core plugin custom view.
 
