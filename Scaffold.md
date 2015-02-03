@@ -23,3 +23,6 @@ var form = Origin.scaffold.buildForm({
 });
 ```
 
+## Origin.scaffold.addCustomField(fieldName, view, overwrite)
+
+To add a custom field pass in the fieldName and the view. This creates a custom view that whenever this field is present in a schema it will use this instead of a standard Backbone Form input
