@@ -29,6 +29,24 @@ To add a custom field pass in the fieldName and the view. This creates a custom 
 
 ```
 Origin.scaffold.addCustomField('Asset:image', ScaffoldAssetView);
+
+// Schema property
+"inputType": "Asset:image"
 ```
 
-When building a custom view it's advised to follow this template [Backbone Forms Custom Editor](https://github.com/powmedia/backbone-forms#custom-editors)
+When building a custom view it's advised to follow this template: [Backbone Forms Custom Editor](https://github.com/powmedia/backbone-forms#custom-editors)
+
+#### Origin.scaffold.addCustomValidator(name, validatorMethod)
+
+To add a custom validator pass in the name of the validator and the function you would like to validate the form input field. Scaffold and Backbone Forms use an array of validators so it's possible to have multiple validators on one input field.
+
+```
+Origin.scaffold.addCustomValidator('titleLength', function(value, formValues) {
+    var err = {
+        type: 'title',
+        message: 'Titles must be at least 3 characters long'
+    };
+
+    if (value.length < 3) return err;
+})
+```
