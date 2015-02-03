@@ -23,6 +23,32 @@ var form = Origin.scaffold.buildForm({
 });
 ```
 
+#### Commiting and saving the form
+
+To save a form call ``commit()`` on the object returned from ``Origin.scaffold.buildForm``:
+
+```
+var myForm = Origin.scaffold.buildForm({
+    model: contentObjectModel
+});
+
+// Commit the code to the model and check for validation errors
+var errors = myForm.commit();
+
+if (errors) {
+    return;
+}
+
+contentObjectModel.save(null, {
+    error: function() {
+        // Error code here...
+    },
+    success: function() {
+        // Success code here...
+    }
+});
+```
+
 #### Origin.scaffold.addCustomField(fieldName, view, overwrite)
 
 To add a custom field pass in the fieldName and the view. This creates a custom view that whenever this field is present in a schema it will use this instead of a standard Backbone Form input. Passing in ``overwrite`` as a boolean will overwrite this custom view - this enables plugins to overwrite a core plugin custom view.
@@ -48,5 +74,30 @@ Origin.scaffold.addCustomValidator('titleLength', function(value, formValues) {
     };
 
     if (value.length < 3) return err;
-})
+});
+
+// Schema property
+"validators": ["titleLength", "required"]
+// Required here is a default validator provided by Backbone Forms
 ```
+
+#### Origin.scaffold.addCustomTemplate(templateName, template, overwrite)
+
+Sometimes you might want to use a different template without a new view. This is useful when using HTML input types like password or number.
+
+```
+Origin.scaffold.addCustomTemplate('inputPassword', Handlebars.templates['inputPassword']);
+
+// Schema property
+"template": "inputPassword" 
+```
+
+#### Origin.scaffold.getCurrentModel
+
+Use this method to return the current model being edited in Backbone Forms. This is useful if you want attributes like the _courseId or _parentId of the current model.
+
+```
+var currentModel = Origin.scaffold.getCurrentModel();
+console.log(currentModel.get('_parentId'));
+```
+
