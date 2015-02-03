@@ -14,4 +14,12 @@ var form = Origin.scaffold.buildForm({
 });
 ```
 
+If you would like a different schemaType from the ``_type`` attribute you can pass in a ``schemaType`` attribute when building a form.
+
+```
+var form = Origin.scaffold.buildForm({
+    model: contentObjectModel,
+    schemaType: 'menuSchema'
+});
+```
 
