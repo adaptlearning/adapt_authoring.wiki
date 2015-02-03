@@ -25,4 +25,8 @@ var form = Origin.scaffold.buildForm({
 
 ## Origin.scaffold.addCustomField(fieldName, view, overwrite)
 
-To add a custom field pass in the fieldName and the view. This creates a custom view that whenever this field is present in a schema it will use this instead of a standard Backbone Form input
+To add a custom field pass in the fieldName and the view. This creates a custom view that whenever this field is present in a schema it will use this instead of a standard Backbone Form input. Passing in ``overwrite`` as a boolean will overwrite this custom view - this enables plugins to overwrite a core plugin custom view.
+
+```
+Origin.scaffold.addCustomField('Asset:image', ScaffoldAssetView);
+```
