@@ -30,3 +30,5 @@ To add a custom field pass in the fieldName and the view. This creates a custom 
 ```
 Origin.scaffold.addCustomField('Asset:image', ScaffoldAssetView);
 ```
+
+When building a custom view it's advised to follow this template [Backbone Forms Custom Editor](https://github.com/powmedia/backbone-forms#custom-editors)
