@@ -49,6 +49,16 @@ contentObjectModel.save(null, {
 });
 ```
 
+#### Updating schema models
+
+Schema models are cached in a collection on app initialize for speed. If you ever need to update the schema models trigger ``'scaffold:updateSchemas'``:
+
+```
+Origin.trigger('scaffold:updateSchemas', function() {
+    // Callback function is called when new schemas have been fetched
+}, this); 
+```
+
 #### Origin.scaffold.addCustomField(fieldName, view, overwrite)
 
 To add a custom field pass in the fieldName and the view. This creates a custom view that whenever this field is present in a schema it will use this instead of a standard Backbone Form input. Passing in ``overwrite`` as a boolean will overwrite this custom view - this enables plugins to overwrite a core plugin custom view.
