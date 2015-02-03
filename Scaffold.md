@@ -4,4 +4,14 @@ Scaffold is used to build out all our main form editing pages. At the heart of i
 
 # API
 
-## Origin.scaffold.buildForm
+## Origin.scaffold.buildForm(options)
+
+This will build a form object that can be used to append and commit the Backbone Form object. To build a form:
+
+```
+var form = Origin.scaffold.buildForm({
+    model: contentObjectModel
+});
+```
+
+
