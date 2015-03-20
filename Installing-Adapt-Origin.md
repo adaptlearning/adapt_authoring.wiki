@@ -1,1 +1,1 @@
-Please see the [README.md](https://github.com/adaptlearning/adapt_authoring/blob/develop/README.md) file for the latest installation instructions.
+Please see the [README.md](https://github.com/adaptlearning/adapt_authoring/blob/develop/README.md#installation) file for the latest installation instructions.
