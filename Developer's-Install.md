@@ -51,7 +51,7 @@ Node version managers, such as [nodist (Windows)](https://github.com/marcelklehr
 |<a href="https://github.com/adaptlearning/adapt_authoring" target="_blank">adapt_authoring</a>|<a href="https://github.com/adaptlearning/adapt_authoring" target="_blank">download from GitHub</a>|<a href="https://github.com/adaptlearning/adapt_authoring#installation" target="_blank">installation</a>|
 
 
-To install the Grunt and Adapt Command Lines globally:  
+To install the [Grunt](https://www.npmjs.com/package/grunt-cli) and [Adapt](https://www.npmjs.com/package/adapt-cli) Command Lines globally:  
 `npm install -g grunt-cli`  
 `npm install -g adapt-cli`  
   
