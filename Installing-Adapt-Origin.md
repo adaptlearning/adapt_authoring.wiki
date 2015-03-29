@@ -3,6 +3,8 @@ The authoring tool is in pre-release development and testing. That means the dev
 
 Installing the authoring tool is getting easier and easier; however, it still requires the installer to take steps that are typically hidden within a packaged installer. If you’re not intimidated by techie things, following these directions will get you up and running the authoring tool. And that’s when the fun starts.
 
+*A more succinct version of installation instructions is available on this wiki page: [Developers's Install](Deveoper's-Install).*
+
 ##Installation Overview
 1. **<a href="#1">Install prerequisites.</a>**  
 The authoring tool and the Adapt framework depend on other software to run. We’ve got to make sure these are in place first.
