@@ -1,4 +1,3 @@
-<a name="top"></a>
 ##Introduction
 The authoring tool is in pre-release development and testing. That means the developers are proud of how far their work has progressed, but are not yet satisfied with where it is. There are still features to be added and bugs to be worked out. But it works!
 
