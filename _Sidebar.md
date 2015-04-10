@@ -45,8 +45,8 @@ For Developers
 
 ###Developing Plug-ins
 * [Plug-in Compatibility](Plugin-Compatibility)
-* [Developer's Guide: Components](Developers-guide:-components)
-* [Developer's Guide: Themes](Developers-Guide:-Theme)
+* [Developer's Guide: Components](https://github.com/adaptlearning/adapt_framework/wiki/Developers-guide:-components)
+* [Developer's Guide: Themes](https://github.com/adaptlearning/adapt_framework/wiki/Developers-Guide:-Theme)
 
 ----------------
 
