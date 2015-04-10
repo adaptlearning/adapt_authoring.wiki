@@ -1,7 +1,7 @@
 For End Users
 -------------------
 ###Getting Started
-* [Installation](Home)
+* [Installation](Installing-Adapt-Origin)
 * [Creating a Course](Creating-a-Course)
 * [Asset Manager](Asset-Manager)
 * [Plug-in Manager](Plugin-Manager)
