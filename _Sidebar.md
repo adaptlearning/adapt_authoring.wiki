@@ -8,10 +8,10 @@ For End Users
 * [FAQ](FAQ)
 
 ###Plug-ins
-* [Components](Core-Plug-ins-in-the-Adapt-Learning-Framework#components)
-* [Extensions](Core-Plug-ins-in-the-Adapt-Learning-Framework#extensions)
-* [Menu](Core-Plug-ins-in-the-Adapt-Learning-Framework#menus)
-* [Theme](Core-Plug-ins-in-the-Adapt-Learning-Framework#themes)
+* [Components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#components)
+* [Extensions](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#extensions)
+* [Menu](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#menus)
+* [Theme](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#themes)
 
 ----------------
 
