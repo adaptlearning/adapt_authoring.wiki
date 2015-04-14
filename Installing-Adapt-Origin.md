@@ -104,7 +104,7 @@ Running the following command will create a folder named "adapt_authoring" that 
 
 It is essential that you verify that the MongoDB service has started and is running. Installation will fail if the MongoDB service has stopped. (If you installed on Linux, the service should automatically start. OSX users may have to manually run mongod from a terminal. Windows users may have to start it manually; verify using the Services tab of the Task Manager.)
 
-[Navigate to the folder][cmd-line] where you copied the adapt_authoring project and run the following command:  
+[Navigate][cmd-line] to the adapt_authoring folder you cloned earlier to make it the [current working directory][cmd-line]. Run the following command:  
 `npm install`  
 Be patient; it can take a few minutes to complete. If any error occurs, read the output. Determine if you forgot to install one of the prerequisites or if one failed to install properly. If you need assistance troubleshooting, consult the Adapt community's <a href="" target="_blank">Technical Discussion Forum</a>. If this script completes successfully, you get to run the install script. 
 
