@@ -96,8 +96,6 @@ Including the `-g` tells npm to install the CLI globally. That means you will be
 ##<a name="2"></a>2. Clone the Adapt_Authoring Project
 
 The Adapt authoring tool is hosted [here](https://github.com/adaptlearning/adapt_authoring) on GitHub. You need a copy of it on your computer.   
-> **Note:**  
-> Although it is usual to copy the Master branch of repositories on GitHub, the authoring tool is still in pre-release development and testing. The Develop branch is currently the default branch. That's the branch you want and will get using the `git clone` command below.
 
 Running the following command will create a folder named "adapt_authoring" that will contain the project source code. Using the [command prompt, navigate to a folder][cmd-line] where you want this to be created. Then run the following command.  
 `git clone https://github.com/adaptlearning/adapt_authoring.git`
