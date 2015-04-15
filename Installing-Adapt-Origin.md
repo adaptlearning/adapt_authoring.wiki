@@ -1,5 +1,5 @@
 ##Introduction
-The authoring tool is in pre-release development and testing. That means the developers are proud of how far their work has progressed, but are not yet satisfied with where it is. There are still features to be added and bugs to be worked out. But it works!
+The authoring tool is in development and testing. That means the developers are proud of how far their work has progressed, but are not yet satisfied with where it is. There are still features to be added and some known issues to be resolved. But it's stable!
 
 Installing the authoring tool is getting easier and easier; however, it still requires the installer to take steps that are typically hidden within a packaged installer. If you’re not intimidated by techie things, following these directions will get you up and running the authoring tool. And that’s when the fun starts.
 
