@@ -86,6 +86,8 @@ To install:
 `npm install -g adapt-cli`  
 Including the `-g` tells npm to install the CLI globally. That means you will be able to issue commands to these programs no matter what folder is your current working directory. If the command fails, try [running it again with elevated permissions](Just-Enough-Command-Line-for-Installing#elev-perm). 
 
+_Windows Users Note: Run these commands in GIT Bash if you installed GIT using default settings_
+
 ###Install MongoDB
 *When you make selections in the authoring tool and enter course content, all of it is saved in a database called MongoDB.* 
 
