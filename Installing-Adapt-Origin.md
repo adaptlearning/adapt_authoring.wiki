@@ -143,9 +143,6 @@ Press Enter.
 
 When the login page appears, enter the super user's e-mail address and password. 
 
-> **Tip:**  
-> You can run the <a href="#3">install script</a> again at anytime. However, while rerunning the install script, if you enter the same configuration values for the master tenant (i.e., by accepting the defaults both runs), the master tenant will be recreated and you will lose existing data. This is occasionally desired, especially when you want to start again with a clean installation.
-
 ----------------------
 > **Help Us Improve:**  
 > If you notice errors or omissions in these instructions, please inform us by [leaving a comment in Issues](https://github.com/adaptlearning/adapt_authoring/issues/606).  
