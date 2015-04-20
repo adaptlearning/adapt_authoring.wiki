@@ -17,6 +17,8 @@ The `.less` files are located in the less folder. The file names help to locate 
 
 Adapt also uses [Handlebars](http://handlebarsjs.com/). The name of these HTML templates are referenced by JavaScript files elsewhere in the source code. And the patterns discernible in their CSS classes are not arbitrary. To modify the styling of the templates, it is recommended that the style rules associated with these classes be changed rather than replacing the class names in the templates. Note: Templates associated with plug-ins (components, extensions, menus, themes) are not located here in the templates folder. They are included in the source code of the plug-in. Plug-in developers are encouraged to style their templates using the class names found in the `.less` files so that your theme is extended to them, too.   
 
+Be sure to visit [Styling Your Course](https://github.com/adaptlearning/adapt_framework/wiki/Styling-your-course) in the Adapt framework wiki for more insights, especially about the most Less significant variables.
+
 #### 3. Zip up the folder.  
 Zip the root folder of your theme. The name the Zip file will not affect the name of the theme within the authoring tool, so feel free to change it if desired. Note: At this point of development Mac users should not use the built-in *Compress* utility.
   
