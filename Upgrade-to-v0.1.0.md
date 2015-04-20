@@ -1,10 +1,10 @@
 ### Instructions for upgrading a pre-release authoring tool to v0.1.0.
 
-#### If you do not need to preserve any of the data within the pre-release tool:
+#### If you do not want to preserve any of the data within the pre-release tool:
 1. Delete the root directory of the authoring tool, adapt_authoring.
 2. Complete the installation using the [install instructions](https://github.com/adaptlearning/adapt_authoring/wiki/Installing-Adapt-Origin) found in the authoring tool wiki.
  
-#### If you need to preserve the data:
+#### If you want to preserve the data:
 1. **Get the latest code from GitHub**    
     Navigate into the tool's root directory (adapt_authoring).  
     Run the following commands  
