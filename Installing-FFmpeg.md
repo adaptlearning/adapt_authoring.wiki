@@ -13,7 +13,12 @@ Here are a couple of links to instructions:
 <a href="http://sangatpedas.com/20140218/installing-ffmpeg-osx-mavericks/" target="_blank">http://sangatpedas.com/20140218/installing-ffmpeg-osx-mavericks/</a>
 
 ##<a name="ubu"></a>Installing FFmpeg in Ubuntu
-    sudo add-apt-repository ppa:jon-severinsson/ffmpeg  
+    sudo add-apt-repository ppa:mc3man/trusty-media  
     sudo apt-get update  
     sudo apt-get install ffmpeg  
     sudo apt-get install frei0r-plugins  
+
+Helpful links for Ubuntu users:  
+http://www.webupd8.org/2014/11/ffmpeg-returns-to-official-ubuntu.html  
+http://ffmpeg.org/download.html  
+http://askubuntu.com/questions/432542/is-ffmpeg-missing-from-the-official-repositories-in-14-04  
