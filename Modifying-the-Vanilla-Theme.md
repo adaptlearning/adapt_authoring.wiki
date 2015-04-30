@@ -24,7 +24,7 @@ Zip the root folder of your theme. The name the Zip file will not affect the nam
 >**Note:**  
 >At this point in development Mac users should not use the built-in *Compress* utility. Instead [use Terminal to navigate](Just-Enough-Command-Line-for-Installing) to the folder that is the parent of your custom theme. Run the following command  
 `zip -r my-custom-theme-name.zip my-custom-theme-folder`  
-where *my-custom-theme-name* is an arbitrary name for the zip file and my-custom-theme-folder is the actual name of the folder you want to zip.
+where *my-custom-theme-name* is an arbitrary name for the zip file and *my-custom-theme-folder* is the actual name of the folder you want to zip.
   
 #### 4. Upload your theme  
 Because your theme is a plug-in, use the authoring tool's Plugin Management feature to upload your Zip file. 
