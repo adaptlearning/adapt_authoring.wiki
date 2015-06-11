@@ -20,7 +20,21 @@ Adapt also uses [Handlebars](http://handlebarsjs.com/). The name of these HTML t
 Be sure to visit [Styling Your Course](https://github.com/adaptlearning/adapt_framework/wiki/Styling-your-course) in the Adapt framework wiki for more insights, especially about the most Less significant variables.
 
 #### 3. Zip up the folder.  
-Zip the root folder of your theme. The name the Zip file will not affect the name of the theme within the authoring tool, so feel free to change it if desired.  
+The name the Zip file will not affect the name of the theme within the authoring tool, so feel free to change it if desired. Zip from the root of your theme folder, like this:      
+```
+folder.zip/
+    theme root folder/
+        assets/
+        fonts/
+        ... etc.
+```
+Not like this:  
+```
+folder.zip/
+    assets/
+    fonts/
+    ... etc.
+```
 >**Note:**  
 >At this point in development Mac users should not use the built-in *Compress* utility. Instead [use Terminal to navigate](Just-Enough-Command-Line-for-Installing) to the folder that is the parent of your custom theme. Run the following command  
 `zip -r my-custom-theme-name.zip my-custom-theme-folder`  
