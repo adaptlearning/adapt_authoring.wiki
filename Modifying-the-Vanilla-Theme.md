@@ -16,7 +16,7 @@ In a typical installation of the authoring tool, the root folder of Vanilla can 
 Copy the adapt-contrib-vanilla folder to another convenient location. Change the name of the folder to reflect your new theme.  
 
 #### 2. Update bower.json. 
-The *bower.json* file is read by the authoring tool when uploading plug-ins. Change the following fields:  
+The *bower.json* file is read by the authoring tool when uploading plug-ins. Change the values for the following fields:  
 - name: the unique identifier (e.g., adapt-myNewTheme)
 - version: three part number (major.minor.patch) for this theme (e.g., 0.0.1)
 - displayName: the name displayed in the authoring tool (e.g., MyNewTheme)
