@@ -16,11 +16,12 @@ In a typical installation of the authoring tool, the root folder of Vanilla can 
 Copy the adapt-contrib-vanilla folder to another convenient location. Change the name of the folder to reflect your new theme.  
 
 #### 2. Update bower.json. 
-The bower.json file is read by the authoring tool when uploading plugins. Change the following fields:  
+The *bower.json* file is read by the authoring tool when uploading plug-ins. Change the following fields:  
 - name: the unique identifier (e.g., adapt-myNewTheme)
 - version: three part number (major.minor.patch) for this theme (e.g., 0.0.1)
 - displayName: the name displayed in the authoring tool (e.g., MyNewTheme)
 - theme: last segment of the 'name' (e.g., myNewTheme)  
+(Consider updating [*package.json*](#a-note-about-packagejson).)
 
 #### 3. Modify the Less.  
 Adapt uses the [Less CSS preprocessor](http://lesscss.org/). One of the big advantages is that Less allows Adapt to use variables within CSS. You don't have to install it, but you have to work with it. When you publish your course, the `.less` files are processed and converted into `.css` files.  
@@ -62,3 +63,6 @@ Once the upload completes successfully, your theme will be appear as a selection
 The Plugin Management feature does more than insert your theme into the proper folders. It tracks the version numbers of all plug-ins to ensure they are compatible with versions of the authoring tool and the framework. When plug-ins are [registered](https://github.com/adaptlearning/adapt_framework/wiki/Registering-a-plugin), Plugin Management notes when new versions are available and makes it easy for you to update them. 
 
 When you make a change to your theme, or any other type of plug-in, Plugin Management **requires** that it have a different version number than the one in its database. Before zipping your file, you must [increment the version number](https://github.com/adaptlearning/adapt_framework/wiki/Semantic-Version-numbers) found in *bower.json*. If you do not increment the version, it will result in an error stating ‘plugin already exists’.  
+
+#### A note about package.json  
+[package.json](https://docs.npmjs.com/files/package.json) is required by the Node Package Manager (npm). The Adapt framework and authoring tool make use of npm during installation and when building output. It is essential that [*registered*](https://github.com/adaptlearning/adapt_framework/wiki/Registering-a-plugin) plug-ins update the version number in *package.json* whenever it is incremented in *bower.json*. The version number in *package.json* is *not required* to be updated in plug-ins that are not registered. However, the Adapt community encourages you to adopt best practices and to package, register, and share your good work with the whole community.
