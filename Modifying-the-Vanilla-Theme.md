@@ -22,7 +22,8 @@ The *bower.json* file is read by the authoring tool when uploading plug-ins. Cha
 - displayName: the name displayed in the authoring tool (e.g., MyNewTheme)
 - theme: last segment of the 'name' (e.g., myNewTheme)  
 
-(Consider updating [*package.json*](#a-note-about-packagejson).)
+(Consider updating [*package.json*](#a-note-about-packagejson).)  
+<div float align=right><a href="#top">Back to Top</a></div>
 
 #### 3. Modify the Less.  
 Adapt uses the [Less CSS preprocessor](http://lesscss.org/). One of the big advantages is that Less allows Adapt to use variables within CSS. You don't have to install it, but you have to work with it. When you publish your course, the `.less` files are processed and converted into `.css` files.  
@@ -32,6 +33,7 @@ The `.less` files are located in the less folder. The file names help to locate 
 Adapt also uses [Handlebars](http://handlebarsjs.com/). The name of these HTML templates are referenced by JavaScript files elsewhere in the source code. And the patterns discernible in their CSS classes are not arbitrary. To modify the styling of the templates, it is recommended that the style rules associated with these classes be changed rather than replacing the class names in the templates. Note: Templates associated with plug-ins (components, extensions, menus, themes) are not located here in the templates folder. They are included in the source code of the plug-in. Plug-in developers are encouraged to style their templates using the class names found in the `.less` files so that your theme is extended to them, too.   
 
 Be sure to visit [Styling Your Course](https://github.com/adaptlearning/adapt_framework/wiki/Styling-your-course) in the Adapt framework wiki for more insights, especially about the most Less significant variables.  
+<div float align=right><a href="#top">Back to Top</a></div>
 
 #### 4. Zip up the folder.  
 The name the Zip file will not affect the name of the theme within the authoring tool, so feel free to change it if desired. Zip from the root of your theme folder, like this:      
@@ -52,7 +54,8 @@ folder.zip/
 >**Note:**  
 >At this point in development Mac users should not use the built-in *Compress* utility. Instead [use Terminal to navigate](Just-Enough-Command-Line-for-Installing) to the folder that is the parent of your custom theme. Run the following command  
 `zip -r my-custom-theme-name.zip my-custom-theme-folder`  
-where *my-custom-theme-name* is an arbitrary name for the zip file and *my-custom-theme-folder* is the actual name of the folder you want to zip.
+where *my-custom-theme-name* is an arbitrary name for the zip file and *my-custom-theme-folder* is the actual name of the folder you want to zip.  
+<div float align=right><a href="#top">Back to Top</a></div>
   
 #### 5. Upload your theme  
 Because your theme is a plug-in, use the authoring tool's Plugin Management feature to upload your Zip file. 
@@ -64,6 +67,7 @@ Once the upload completes successfully, your theme will be appear as a selection
 The Plugin Management feature does more than insert your theme into the proper folders. It tracks the version numbers of all plug-ins to ensure they are compatible with versions of the authoring tool and the framework. When plug-ins are [registered](https://github.com/adaptlearning/adapt_framework/wiki/Registering-a-plugin), Plugin Management notes when new versions are available and makes it easy for you to update them. 
 
 When you make a change to your theme, or any other type of plug-in, Plugin Management **requires** that it have a different version number than the one in its database. Before zipping your file, you must [increment the version number](https://github.com/adaptlearning/adapt_framework/wiki/Semantic-Version-numbers) found in *bower.json*. If you do not increment the version, it will result in an error stating ‘plugin already exists’.  
+<div float align=right><a href="#top">Back to Top</a></div>
 
 #### A note about package.json  
 [package.json](https://docs.npmjs.com/files/package.json) is required by the Node Package Manager (npm). The Adapt framework and authoring tool make use of npm during installation and when building output. It is essential that [*registered*](https://github.com/adaptlearning/adapt_framework/wiki/Registering-a-plugin) plug-ins update the version number in *package.json* whenever it is incremented in *bower.json*. The version number in *package.json* is *not required* to be updated in plug-ins that are not registered. However, the Adapt community encourages you to adopt best practices and to package, register, and share your good work with the whole community.
