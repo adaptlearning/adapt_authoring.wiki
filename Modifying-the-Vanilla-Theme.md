@@ -21,6 +21,7 @@ The *bower.json* file is read by the authoring tool when uploading plug-ins. Cha
 - version: three part number (major.minor.patch) for this theme (e.g., 0.0.1)
 - displayName: the name displayed in the authoring tool (e.g., MyNewTheme)
 - theme: last segment of the 'name' (e.g., myNewTheme)  
+
 (Consider updating [*package.json*](#a-note-about-packagejson).)
 
 #### 3. Modify the Less.  
