@@ -1,6 +1,6 @@
-- [Overview]()  
-- [Creating a New Theme]() 
-- [Updating Your Theme]()
+- [Overview](#overview)  
+- [Creating a New Theme](#creating-a-new-theme) 
+- [Updating Your Theme](#updating-a-new-theme)
 
 ### Overview
 
