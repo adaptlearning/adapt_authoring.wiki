@@ -17,10 +17,10 @@ Copy the adapt-contrib-vanilla folder to another convenient location. Change the
 
 #### 2. Update bower.json. 
 The *bower.json* file is read by the authoring tool when uploading plug-ins. Change the values for the following fields:  
-- name: the unique identifier (e.g., adapt-myNewTheme)
-- version: three part number (major.minor.patch) for this theme (e.g., 0.0.1)
-- displayName: the name displayed in the authoring tool (e.g., MyNewTheme)
-- theme: last segment of the 'name' (e.g., myNewTheme)  
+- **name**: the unique identifier (e.g., adapt-myNewTheme)
+- **version**: three part number (major.minor.patch) for this theme (e.g., 0.0.1)
+- **displayName**: the name displayed in the authoring tool (e.g., MyNewTheme)
+- **theme**: last segment of the 'name' (e.g., myNewTheme)  
 
 (Consider updating [*package.json*](#a-note-about-packagejson).)  
 <div float align=right><a href="#top">Back to Top</a></div>
