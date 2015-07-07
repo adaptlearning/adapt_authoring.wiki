@@ -1,5 +1,5 @@
 - [What's the difference between the Adapt framework and the Adapt authoring tool?](#afat)  
-- [What's the difference between Adapt Origin and Adapt Builder?](#aoab)  
+- [What is the difference between the Adapt authoring tool, Adapt Builder, Evolve&hellip;etc?](#aoab)  
 - [What's the difference between a component, an extension, a theme, a menu, and a plug-in?](#cetp)    
 - [What distinguishes a "core" plug-in from any other plug-in?](#cpop) 
 - [How can I find other plug-ins besides the core plug-ins?](#hfop) 
@@ -15,8 +15,16 @@ So one might say that the Adapt framework is meant to be used by developers, whe
 
 -----------------------------
 
-####<a name="aoab"></a>What's the difference between Adapt Origin and Adapt Builder?  
-The Adapt authoring tool hasn't been released yet. While in development, it has been known by different names; but they both refer to the same thing: the Adapt authoring tool. Perhaps you have a good idea for a name?  
+####<a name="aoab"></a>What is the difference between the Adapt authoring tool, Adapt Builder, Evolve&hellip;etc?  
+We haven’t officially named the authoring tool yet and simply refer to it as the 'Adapt authoring tool’ in the core team and our documentation. This [official version of the tool](https://github.com/adaptlearning/adapt_authoring) is freely available on GitHub under the GPL v3.0 license.  
+
+Early in its development, the Adapt authoring tool had been known by different names, including “Origin” and “Builder,” and there may still be references to this in the codebase. These references have no bearing on the functionality of license and it is our intention to remove these references over time.  
+
+Since the Adapt authoring tool has become sufficiently functional, several organisations have built their own products on the authoring tool and given these versions their own names&mdash;for example Learning Pool’s Adapt Builder and Appitierre’s Evolve. While these versions are built on the Adapt authoring tool, and therefore carry the GPL v3.0 license, they may have been modified and have a different and more extensive feature set.   
+
+The Adapt project does not track or support these separate versions. However, we encourage those building their own products on the Adapt open source code and extending its feature set to share these developments with the Adapt project and community.  
+
+We actively encourage the community to extend the code and develop their own versions of the authoring tool and framework. In an ideal world, everyone would create plug-ins rather than change the core functionality, so that the work can be easily shared and incorporated into the core code. We also encourage everyone embarking on feature development to make contact with the core team, especially as this would allow us to share the design and development for items which are on the official roadmap.   
 <div float align=right><a href="#top">Back to Top</a></div>
 
 -----------------------------
