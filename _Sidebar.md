@@ -1,7 +1,8 @@
 For End Users
 -------------------
 ###Getting Started
-* [Installation](Installing-Adapt-Origin)
+* [Installation](Installing-Adapt-Origin)  
+* [Upgrading](Upgrading-the-Adapt-Authoring-Tool)
 * [Creating a Course](Creating-a-Course)
 * [Asset Manager](Asset-Manager)
 * [Plug-in Manager](Plugin-Manager)
