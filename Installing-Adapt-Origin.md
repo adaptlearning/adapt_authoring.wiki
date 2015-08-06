@@ -8,12 +8,15 @@ Installing the authoring tool is getting easier and easier; however, it still re
 The authoring tool and the Adapt framework depend on other software to run. We’ve got to make sure these are in place first.
 
 2. **<a href="#2">Clone the adapt_authoring project.</a>**  
-We’ll download the code from its repository on GitHub.
+We’ll download the code from its repository on GitHub. 
 
-3. **<a href="#3">Run the install script.</a>**  
+3. **<a href="#3">Install the required npm packages.</a>**
+We'll install some packages required by the adapt_authoring code.
+
+4. **<a href="#4">Run the install script.</a>**  
 The install script will use the prerequisite software you installed to find instructions within the project code. It will download more components and make connections between all the pieces.
 
-4. **<a href="#4">Run the application.</a>**  
+5. **<a href="#5">Run the application.</a>**  
  By this point we’ll have all the project pieces in place. In order to access the authoring tool, we need three things running: the database, a web server, and a browser. We’ll get these going, then log in to the authoring tool.
 
 ____________
@@ -102,7 +105,7 @@ The Adapt authoring tool is hosted [here](https://github.com/adaptlearning/adapt
 Running the following command will create a folder named "adapt_authoring" that will contain the project source code. Using the [command prompt, navigate to a folder][cmd-line] where you want this to be created. Then run the following command.  
 `git clone https://github.com/adaptlearning/adapt_authoring.git`
 
-##<a name="3"></a>3. Run the Install Script
+##<a name="3"></a>3. Install the Required npm Packages
 
 It is essential that you verify that the MongoDB service has started and is running. Installation will fail if the MongoDB service has stopped. (If you installed on Linux, the service should automatically start. OSX users may have to manually run mongod from a terminal. Windows users may have to start it manually; verify using the Services tab of the Task Manager.)
 
@@ -111,6 +114,8 @@ It is essential that you verify that the MongoDB service has started and is runn
 >Note: The *--production* option bypasses the installation of PhantomJS. PhantomJS is not required nor useful for authoring courses. Software developers who want to include it should omit the *--production* option.  
 
 Be patient; it can take a few minutes to complete. If any error occurs, read the output. Determine if you forgot to install one of the prerequisites or if one failed to install properly. If you need assistance troubleshooting, consult the Adapt community's <a href="https://community.adaptlearning.org/mod/forum/view.php?id=4" target="_blank">Technical Discussion Forum</a>. If this script completes successfully, you get to run the install script. 
+
+##<a name="4"></a>4. Run the Install Script
 
 The final script will help you configure the authoring tool. Most configuration questions will appear with a default answer already in place. And most times you can just accept the default values by pressing the Enter key. The only input you are required to provide are an email address and password for the super user account. (The questions about the super user account is not the same as the SMTP service or the master tenant.) The super user's email address and password will be used to login to the authoring tool. 
 >**Note:**  
@@ -127,7 +132,7 @@ If all goes well, you'll receive the following message:
 And you'll be instructed to  
 `Run the command 'node server' (or 'foreman start' if using heroku toolbelt) to start your instance.`  
 
-##<a name="4"></a>4. Run the Application
+##<a name="5"></a>5. Run the Application
 First you're going to start the web server that comes with Node; and then you're going to use a browser to access the authoring tool.
 
 1. [Run the following command.][cmd-line] 
