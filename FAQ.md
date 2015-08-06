@@ -1,5 +1,5 @@
 - [What's the difference between the Adapt framework and the Adapt authoring tool?](#afat)  
-- [What is the difference between the Adapt authoring tool, Adapt Builder, Evolve&hellip;etc?](#aoab)  
+- [What is the difference between the Adapt authoring tool and Adapt Builder?](#aoab)  
 - [What's the difference between a component, an extension, a theme, a menu, and a plug-in?](#cetp)    
 - [What distinguishes a "core" plug-in from any other plug-in?](#cpop) 
 - [How can I find other plug-ins besides the core plug-ins?](#hfop) 
