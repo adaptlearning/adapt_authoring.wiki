@@ -20,7 +20,7 @@ We haven’t officially named the authoring tool yet and simply refer to it as t
 
 Early in its development, the Adapt authoring tool had been known by different names, including “Origin” and “Builder,” and there may still be references to this in the codebase. These references have no bearing on the functionality of license and it is our intention to remove these references over time.  
 
-Since the Adapt authoring tool has become sufficiently functional, organisations are beginning to build products based on the authoring tool and given these versions their own names&mdash;for example Learning Pool’s Adapt Builder. While these versions are built on the Adapt authoring tool, and therefore carry the GPL v3.0 license, they may have been modified and have a different and more extensive feature set.   
+Since the Adapt authoring tool has become sufficiently functional, organisations are beginning to build products based on the authoring tool and given these versions their own names&mdash;for example Learning Pool’s Adapt Builder. While these versions are built on the Adapt authoring tool, and therefore carry the GPL v3.0 license, they may have been extended and have a different and more expansive feature set.  
 
 The Adapt project does not track or support these separate versions. However, we encourage those building their own products on the Adapt open source code and extending its feature set to share these developments with the Adapt project and community.  
 
