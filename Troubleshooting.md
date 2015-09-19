@@ -1,5 +1,9 @@
 We've collected the most commonly-experienced problems users have here along with their solutions. If there's anything you'd like to see added here, you're welcome to edit this page yourself, or you can head to the [documentation room](https://gitter.im/adaptlearning/documentation) on Gitter, where someone will be happy to help.
 
+- [I'm locked out of my account](#im-locked-out-of-my-account)
+- [How do I change my password?](##how-do-i-change-my-password)
+- [How do I change my e-mail address?](##how-do-i-change-my-e-mail-address)
+
 ---
 #### I'm locked out of my account
 
