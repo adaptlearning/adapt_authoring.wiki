@@ -54,6 +54,7 @@ For Developers
 ###Resources
 * [Adapt Community Home](https://community.adaptlearning.org/)
 * [FAQ](FAQ)
+* [Troubleshooting](Troubleshooting)
 * [Just Enough Command Line for Installing](Just-Enough-Command-Line-for-Installing)
 * [Installing FFmpeg](Installing-FFmpeg) 
 * [Upgrading to v0.1.0](Upgrade-to-v0.1.0)
