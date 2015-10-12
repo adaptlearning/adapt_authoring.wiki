@@ -164,11 +164,11 @@ If a program is installed, it typically has the ability to report its version nu
 
 The following commands will return version numbers for key programs used by Adapt.  
 `git --version`  
-`node -v`  
-`nodist -v`  
+`node --version`  
+`nodist --version`  
 `nvm --version`  
-`npm -v`  
-`ffmpeg -version`  
+`npm --version`  
+`ffmpeg --version`  
 `mongod --version`  
 `grunt --version`  
 `adapt --version`
