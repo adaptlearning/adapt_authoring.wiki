@@ -142,4 +142,4 @@ Origin.Notify.register(NAME String, TO_CALL Function);
 ```
 `NAME` is the name used to call your plugin. This will be set on the Notify object (e.g. Notify.alert, Notify.console), so single words are preferable.
 
-`TO_CALL` is the function to be called. This function should accept an object, and comply with the data specification in the API section above.
+`TO_CALL` is the function to be called. This function should accept an object, and comply with the [data specification in the API section above](#api).
