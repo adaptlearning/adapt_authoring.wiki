@@ -9,7 +9,7 @@ To upgrade, open a console/terminal and navigate to the authoring tool root fold
 - then remove the `node_modules` directory;
 - run `npm install --production` to install dependencies;
 - run `node upgrade.js` to install the latest adapt framework; A prompt will ask you if you'd like to continue. If you would, simply press the enter/return key to accept the default of "(Y)".
-- run `grunt build:prod`;
+- run `grunt build:prod` to build the web application;
 - run `node server` launch the server; or if it is already running, refresh the page in the browser.  
 
 ###Authoring Tool Versions 0.0.1 and Earlier
