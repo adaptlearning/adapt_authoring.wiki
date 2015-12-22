@@ -4,7 +4,7 @@ When you launch the authoring tool by running `node server`, the authoring tool 
 
 To upgrade, open a console/terminal and navigate to the authoring tool root folder&mdash;the same directory where you run `node server`. 
 
-Make sure you're using node version at least v4.2.2**, run the following commands:  
+**Make sure you're using node version at least v4.2.2**, run the following commands:  
 - `git pull` to pull the latest code to your local machine;
 - then remove the `node_modules` directory;
 - run `npm install --production` to install dependencies;
