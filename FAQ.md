@@ -3,6 +3,7 @@
 - [What's the difference between a component, an extension, a theme, a menu, and a plug-in?](#cetp)    
 - [What distinguishes a "core" plug-in from any other plug-in?](#cpop) 
 - [How can I find other plug-ins besides the core plug-ins?](#hfop) 
+- [How do I delete an installed plug-in?](#hdap) 
 
 -----------------------------
 ####<a name="afat"></a>What's the difference between the Adapt framework and the Adapt authoring tool?  
@@ -64,4 +65,13 @@ To install a plug-in while using the Adapt framework, run the "adapt install" co
 `adapt install adapt-contrib-hotgraphic`
 
 To install a plug-in in the Authoring tool, download the plug-in's source code ("Download ZIP") from GitHub. Then use the authoring tool's Plugin Management to upload the zipped source code file.  
+<div float align=right><a href="#top">Back to Top</a></div>
+
+-----------------------------
+
+####<a name="hdap"></a>How do I delete an installed plug-in?
+Unfortunately, this isn't possible using the UI at the moment (although it is [something that we're looking to fix](https://github.com/adaptlearning/adapt_authoring/issues/928) soon). To manually remove a plugin, you can follow these steps:
+
+1. Remove the folder containing your component from `/temp/{id}/adapt_authoring/src/{plugin-type}/`
+1. Remove the offending record for the plugin from the database (*We recommend you use something like [RoboMongo](http://robomongo.org/) to do this*). Depending on the type of plugin, you'll need to go to the relevant collection (`componenttypes`, `extensiontypes`, `menutypes`, `themetypes`).
 <div float align=right><a href="#top">Back to Top</a></div>
