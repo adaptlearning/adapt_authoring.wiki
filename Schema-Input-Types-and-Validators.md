@@ -32,12 +32,13 @@ Adapt authoring tool utilizes https://github.com/powmedia/backbone-forms. The li
 - `"inputType": "Asset:other"` (for use with PDFs, docs, etc.)  
 - `"inputType": "QuestionButton"` (Custom editor provided by Adapt. If a button is needed, use the *properties.schema* from one of the core question components as a model.)  
 
->Adapt code for `"type": "Boolean"` and `"_supportedLayout"` requires `"enum"`; other `"Select"`s do not.
+>Adapt code for `"type": "Boolean"` and `"_supportedLayout"` requires `"enum"`; other `"Select"`s do not.  
+<div float align=right><a href="#top">Back to Top</a></div>
  
 
 ###Options for Data Validation  
 
-Validators are maintained in *frontend\src\core\libraries\backbone-forms.js*  
+Validators are maintained in *frontend/src/core/libraries/backbone-forms.js*  
 Custom validators may be registered by using `Origin.scaffold.addCustomValidator(name, validatorMethod)` per *scaffold.js*  
 
 Built-in validators:  
