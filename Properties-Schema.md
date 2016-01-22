@@ -13,7 +13,8 @@
 
 In the Adapt *framework,* the course author configures plug-ins (extensions, components, menu, theme) by assigning values in the following course JSON files: *config.json*, *course.json*, *componentObjects.json*, *articles.json*, *blocks.json*, and *components.json*. In which file the property resides is determined largely by the type of plug-in and the scope of its effects. The plug-in’s *example.json* provides a model of its configurable properties. If necessary, the *example.json* also specifies which course JSON file the properties should be added to.  (maybe an image with a snippet of example.json.)  
 
-In the Adapt *authoring tool,* the course author does not directly edit these course JSON files. The tool uses an interface&mdash;based on *properties.schema*&mdash;to capture values for the same properties specified in *example.json.* For this reason, it is highly recommended that you reference an accurate *example.json* of your plug-in while constructing its *properties.schema.*
+In the Adapt *authoring tool,* the course author does not directly edit these course JSON files. The tool uses an interface&mdash;based on *properties.schema*&mdash;to capture values for the same properties specified in *example.json.* For this reason, it is highly recommended that you reference an accurate *example.json* of your plug-in while constructing its *properties.schema.*  
+<div float align=right><a href="#top">Back to Top</a></div>
  
 ####Schemas for primitives  
 
@@ -49,7 +50,8 @@ In the example above, `"body"` is modeled as an object. Some of its properties d
 
 **validators** (string array): One or more string constants representing the kinds of validation that should be performed on the data when it is submitted. Most common values values include `"required"`, `"number"`, `"match"`, `"email"`, `"url"`, and `"regexp"`. Separate multiple values with a comma. Use `[]` to represent an empty array when no validators are necessary. Further explanation and descriptions are found in [Schema Input Types and Validators](Schema-Input-Types-and-Validators#options-for-input-types).     
 
-**help** (string): Brief text intended to guide the course author in specifying configuration values. It is displayed below the *Title*.
+**help** (string): Brief text intended to guide the course author in specifying configuration values. It is displayed below the *Title*.  
+<div float align=right><a href="#top">Back to Top</a></div>
 
 ####Schemas for objects  
 
@@ -88,7 +90,8 @@ In *properties.schema* it is typically described like this:
 }
 ```
 
-The list of key/value pairs that describe `“_graphic”` is terminated by the key `“properties”` which holds object descriptions of `"_graphic"`’s two properties. Because `"src"` and `"alt"` are primitive data-types (string), their descriptions employ the model used above for [`"body"`](#schemas-for-primitives).  
+The list of key/value pairs that describe `“_graphic”` is terminated by the key `“properties”` which holds object descriptions of `"_graphic"`’s two properties. Because `"src"` and `"alt"` are primitive data-types (string), their descriptions employ the model used above for [`"body"`](#schemas-for-primitives).   
+<div float align=right><a href="#top">Back to Top</a></div>
 
 ####Schemas for arrays  
 
@@ -173,7 +176,8 @@ Unlike the object explored previously, the array does not have a `"properties"` 
 
 The value of `"items"` is determined by the data type of the item. If each item is simply a word or phrase, it can follow the model set in [Schemas for primitives](#schemas-for-primitives). Most likely the item will be an object and should be described according to the model set in [Schemas for  objects](#schemas-for-objects). In the code example above, `"items"` is indeed an object. Its `"properties"` key identifies two string properties (`"title"` and `"body"`) and one object property (`"_graphic"`). `"_graphic"`, as an object itself, provides a description of its properties, too.   
 
-The nesting involved with these descriptions can get confusing. Remember that `"type": "object"` is paired with `"properties"` and `"type": "array"` with `"items"`. And remember that no description is complete until complex data types have been described by their primitive components.
+The nesting involved with these descriptions can get confusing. Remember that `"type": "object"` is paired with `"properties"` and `"type": "array"` with `"items"`. And remember that no description is complete until complex data types have been described by their primitive components.  
+<div float align=right><a href="#top">Back to Top</a></div>
   
 
 ###Constructing a *properties.schema*  
@@ -201,7 +205,8 @@ The value of `“$ref”` depends on the [type of plug-in](https://github.com/ad
 - component:  `"http://localhost/plugins/content/component/model.schema"`
 - menu: `"http://localhost/plugins/content/contentobject/model.schema"`
 - theme: `"http://localhost/plugins/content/theme/model.schema"`
-- extension: None. Omit the entire `“$ref”` key/value pair. Replace it with `"required": false,`. The Boolean value you supply, `true` or `false`, reflects whether or not the extension must be configured by the course author. 
+- extension: None. Omit the entire `“$ref”` key/value pair. Replace it with `"required": false,`. The Boolean value you supply, `true` or `false`, reflects whether or not the extension must be configured by the course author.  
+<div float align=right><a href="#top">Back to Top</a></div>
 
 ####"globals"    
 
@@ -242,6 +247,7 @@ After `"globals"` the schema lists the configurable properties of the plug-in.
       "help": "This is the instruction text"
     },
 ```  
+<div float align=right><a href="#top">Back to Top</a></div>
 The first property, `"_supportedLayout"`, is required by the authoring tool. It is associated with the `"_layout"` property that appears in the Adapt framework. The values listed in the `"enum"` determine the layout options presented to the course author. `"full-width"` allows the author to position the component to span the width of the page. `"half-width"` gives the author the option of positioning it either on the left or right side. And `"both"` provides the author with all three options. The developer specifies values only for `"enum"` and `"default"`; all other keys and values must remain as presented above.
 
 `"_supportedLayout"` is followed by the schema for `"instruction"`, if applicable, then by the schemas for all the configurable properties of the plug-in.  
