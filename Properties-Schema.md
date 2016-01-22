@@ -252,7 +252,7 @@ The first property, `"_supportedLayout"`, is required by the authoring tool. It 
 
 `"_supportedLayout"` is followed by the schema for `"instruction"`, if applicable, then by the schemas for all the configurable properties of the plug-in.  
 
-The plug-in's properties are described using the models outlined above in [Schemas for primitives](), [Schemas for objects](), and [Schemas for arrays](). More information about input types and validators is provided in [Schema-Input-Types-and-Validators].
+The plug-in's properties are described using the models outlined above in [Schemas for primitives](#schemas-for-primitives), [Schemas for objects](#schemas-for-objects), and [Schemas for arrays](#schemas-for-arrays). More information about input types and validators is provided in [Schema-Input-Types-and-Validators].
 
 
 ####What about extensions, menus, and themes  
