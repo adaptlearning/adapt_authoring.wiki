@@ -24,7 +24,8 @@ For Developers
 * [The Frontend](The-Frontend)
 * [The `lib` Folder](the-lib-folder)
 * [Application Module Architecture](Application-Module-Architecture)
-* [Web Security Audit](Web-Security-Audit)
+* [Web Security Audit](Web-Security-Audit)  
+* [Properties Schema](Properties-Schema)
 
 ###API
 &nbsp;&nbsp;&nbsp;**Core**
