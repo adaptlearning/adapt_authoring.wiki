@@ -53,3 +53,5 @@ At this point you do not need to keep your terminal/command prompt window open.
 - Some module dependencies will report an error and then resolve them. Please do not conclude too quickly that the installation has failed.
 - If after running the `vagrant up` command the installation freezes or terminates with an error, run `vagrant halt` to ensure the VM is no longer running. If the command line prompt is inaccessible, press `Ctrl+c` to regain the prompt, then run `vagrant halt`.
 - To clear out a failed installation, use one of the following commands as appropriate to your situation: [`vagrant destroy`](https://docs.vagrantup.com/v2/cli/destroy.html) or [`vagrant box remove NAME`](https://docs.vagrantup.com/v2/cli/box.html).
+- On a clean install of Windows 10 you may get this error: `The box 'ubuntu/trusty64' could not be found or
+could not be accessed in the remote catalog.` To resolve this you may need to install [Microsoft Visual C++ Redistributable](https://www.microsoft.com/en-us/download/details.aspx?id=8328).
