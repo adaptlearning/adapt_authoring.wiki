@@ -1,13 +1,29 @@
 Notify is the authoring tool's notifications API, and has been designed to simplify the process of presenting information to the user at runtime.
 
-## API
+### Contents
+- [The Notify Object](#the-notify-object)
+- [Events](events)
+- [The Plugins](the-plugins)
+  - [Notify.alert()](notifyalert)
+  - [Notify.confirm()](notifyconfirm)
+  - [Notify.console()](notifyconsole)
+- [Extending Notify](extending-notify)
+
+## The Notify Object
+
+The Notify object itself is just a simple wrapper for other plugins to interface with - the functionality comes from these plugins.
+
+Notify is accessible straight from the Origin object using `Origin.Notify`. The plugins themselves are functions stored on the Notify object. As such, they are called using `Origin.Notify.PLUGIN_NAME()` (passing any parameters needed).
+
+## Events 
+
+[NOT YET IMPLEMENTED]
+
+## The Plugins
 
 All Notify plugins should adhere to a very straightforward API, so you don't need to learn how to use each one individually (with the exception of custom configuration settings).
 
-All Notify plugins are stored on the Notify object, and referenced as follows: `Origin.Notify.PLUGIN_NAME(DATA_OBJECT)`, where `PLUGIN_NAME` is the plugin you want to call (e.g. `alert`, `console`), and `DATA_OBJECT` is an object that defines the configuration data for your alert.
-
-As a minimum, all Notify plugins support the following:
-
+All Notify plugins are stored on the Notify object, and referenced as follows: Origin.Notify.PLUGIN_NAME(DATA_OBJECT) -- where `PLUGIN_NAME` is the plugin you want to call (e.g. `alert`, `console`), and `DATA_OBJECT` is an object that defines the configuration data for your alert. As a minimum, all Notify plugins support the following data object attributes:
 ```
 {
   type: String // Varies per plugin, but usually values like error, info etc.
@@ -16,17 +32,23 @@ As a minimum, all Notify plugins support the following:
 }
 ```
 
-## Notification Types
+### Notify.alert()
 
-By default, Notify comes with two types: alert and console.
-
-### Alert
-
-Notify's alert is intended as a replacement for `window.alert` and `window.confirm`, giving you a nicely styled dialogue box with a plethora of configurable options, most notably the ability to categorise your alert into a number of different sub-types.
+Notify's alert is intended as a replacement for `window.alert`, giving you a nicely styled dialogue box with a plethora of configurable options, most notably the ability to categorise your alert into a number of different sub-types.
 
 As it's **powered by SweetAlert**, you're able to use any settings that are defined in the [SweetAlert documentation](http://t4t5.github.io/sweetalert/). Just set these on the **data** object you pass when calling Notify.
 
-#### Model Data
+#### Alert Types
+
+The Sweetalert library allows us to categorise alerts into a number of different types:
+
+If no type is set on the config object, the user is shown a simple popup with a single button to dismiss it (comparable to the `window.alert` function). The popup can have a title, description, and callback function.
+ 
+In addition to the plain alert popups, you can also set the `type` to: **success**, **info**, or **error** to add some more appropriate styling. All other functionality remains the same as the standard alert.
+
+See below for more advanced configuration options.
+
+#### Configuration Options
 
 In addition to the defaults specified above, all alerts can be passed the following attributes in the data object:
 
@@ -52,55 +74,28 @@ In addition to the defaults specified above, all alerts can be passed the follow
 }
 ```
 
-### Aliases
-
-To make the process of displaying the SweetAlert popups a bit more straightforward, we've created a number of aliases, which specify certain default options. These aliases are as follows:
-
-#### alert
-
-This is the basic alert, and comparable to the `window.alert`. If no type is specified, the user is shown a simple popup with a single button to dismiss it. The popup can have a title, description, and callback function.
-
-Can also be called by passing a string, rather than the data object: `Origin.Notify.alert("Hello world!");`
-
-##### Alert sub-types
-
-In addition to the plain alert popups, you can also set the `type` to: **success**, **info**, or **error** to add some more appropriate styling. All other functionality remains the same as the standard alert.
-
-#### confirm
-
-A straight replacement for `window.confirm`, displaying a simple popup with an 'are you sure'-type title, and 'yes'/'no' buttons (all text values can be localised).
-
-#### warning
-
-An extension of confirm, this provides the same functionality, with the exception of the title, which must be specifically set (does also work without a title). The styling for this type also differs from the generic confirm type.
-
-#### Console
-
-This plugin just provides a hook into the 'window.console' object, so should be familiar. Its purpose is to allow for other code to listen out for logging events (still TODO).
-
-### Example Usage
-
-#### Example alerts
-
+#### Usage
+Basic alert:
 ```
 Origin.Notify.alert({
   title: "Popup title",
   text: "Main popup message."
 });
 ```
-
-or using the shorthand:
+or the shorthand:
 ```
 Origin.Notify.alert("Main popup message.");
 ```
-
+Success message:
 ```
 Origin.Notify.alert({
   type: "success",
   title: "Plugin uploaded",
   text: "The plugin was uploaded successfully!"
 });
-
+```
+Error message:
+```
 Origin.Notify.alert({
   type: "error",
   title: "Oops!",
@@ -108,31 +103,45 @@ Origin.Notify.alert({
 });
 ```
 
-#### Example confirm
+### Notify.confirm()
 
+This is just a quicker way of creating an alert (see above) which resembles the window.confirm 'yes/no'-type dialogue box. You can use any of the configuration options in the preceding section to customise a confirm.
+
+As with alert, a string can be passed rather than an object.
+
+#### Custom Confirm Types
+
+**Warning**:  Offers different styling more appropriate to warning messages than the default. Note that the title must be specifically set with this type (although does also work without a title).
+
+An extension of confirm, this provides the same functionality, with the exception of the . The styling for this type also differs from the generic confirm type.
+
+
+#### Usage
+Basic confirm
 ```
 Origin.Notify.confirm({
   title: "This will override the default title",
   text: "Leaving now will discard any unsaved data."
 });
 ```
-
-Shorthand:
+or the shorthand version:
 ```
 Origin.Notify.confirm("Leaving now will discard any unsaved data.");
 ```
-
-### Example warning
-
+Warning confirm:
 ```
-Origin.Notify.alert({
+Origin.Notify.confirm({
   type: "warning",
   title: "This will override the default title",
   text: "Leaving now will discard any unsaved data."
 });
 ```
 
-### Extending Notify
+### Notify.console()
+
+This plugin just provides a hook into the 'window.console' object, so should be familiar. Its purpose is to allow for other code to listen out for logging events (still TODO).
+
+## Extending Notify
 
 Notify comes with a few handy plugins from the get-go, but it's been designed with pluggability in mind, so you can easily write your own plugin to meet your own needs.
 
