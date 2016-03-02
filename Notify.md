@@ -2,12 +2,12 @@ Notify is the authoring tool's notifications API, and has been designed to simpl
 
 ### Contents
 - [The Notify Object](#the-notify-object)
-- [Events](events)
-- [The Plugins](the-plugins)
-  - [Notify.alert()](notifyalert)
-  - [Notify.confirm()](notifyconfirm)
-  - [Notify.console()](notifyconsole)
-- [Extending Notify](extending-notify)
+- [Events](#events)
+- [The Plugins](#the-plugins)
+  - [Notify.alert()](#notifyalert)
+  - [Notify.confirm()](#notifyconfirm)
+  - [Notify.console()](#notifyconsole)
+- [Extending Notify](#extending-notify)
 
 ## The Notify Object
 
