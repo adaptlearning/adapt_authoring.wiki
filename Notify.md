@@ -2,7 +2,7 @@ Notify is the authoring tool's notifications API, and has been designed to simpl
 
 ## API
 
-All Notify plugins adhere to a very straightforward API, so you don't need to learn how to use each one individually (with the exception of some custom configuration settings).
+All Notify plugins should adhere to a very straightforward API, so you don't need to learn how to use each one individually (with the exception of custom configuration settings).
 
 All Notify plugins are stored on the Notify object, and referenced as follows: `Origin.Notify.PLUGIN_NAME(DATA_OBJECT)`, where `PLUGIN_NAME` is the plugin you want to call (e.g. `alert`, `console`), and `DATA_OBJECT` is an object that defines the configuration data for your alert.
 
