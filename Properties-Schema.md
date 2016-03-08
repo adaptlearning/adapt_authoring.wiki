@@ -259,5 +259,6 @@ The plug-in's properties are described using the models outlined above in [Schem
 [To come: `"pluginLocations"`]
 
 ####Oh and don't forget bower.json  
-[To come.]
+[To come.]  
+`_targetAttribute`
 
