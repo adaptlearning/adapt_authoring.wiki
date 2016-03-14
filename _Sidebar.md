@@ -3,7 +3,8 @@ For End Users
 ###Getting Started
 * [Installation](Installing-the-Authoring-Tool)  
 * [Upgrading](Upgrading-the-Adapt-Authoring-Tool)
-* [Creating a Course](Creating-a-Course)
+* [Creating a Course](Creating-a-Course)  
+* [Configuration Settings](Configuration-settings)
 * [Asset Manager](Asset-Manager)
 * [Plug-in Manager](Plugin-Manager)
 * [FAQ](FAQ)
