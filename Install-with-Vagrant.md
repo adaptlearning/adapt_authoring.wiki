@@ -7,7 +7,7 @@ If you would prefer to manually install the authoring tool and its prerequisites
 *If you're unfamiliar with using a terminal or command prompt window, have a look at our [Just Enough Command Line for Installing](https://github.com/adaptlearning/adapt_authoring/wiki/Just-Enough-Command-Line-for-Installing) page first.*
 
 1. Install [Vagrant](https://docs.vagrantup.com/v2/installation/).
-    - After installing, ensure that Vagrant appears in the PATH. For Windows, in command prompt window type `PATH`. For Mac, in terminal type `echo $PATH`. If not Vagrant is not present in the PATH, restart your computer and check again. Reinstall Vagrant if still not present.
+    - After installing, ensure that Vagrant appears in the PATH. For Windows, in command prompt window type `PATH`. For Mac, in terminal type `echo $PATH`. If Vagrant is not present in the PATH, restart your computer and check again. Reinstall Vagrant if still not present.
 2. Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) the platform packages (the extension pack is not needed).
     - Concerned about the warning about Oracle VM VirtualBox 5.0.12 Networking feature? Read  https://forums.virtualbox.org/viewtopic.php?f=3&t=15769  
     - Uncheck "Start Oracle VM VirtualBox after installation". Vagrant will start VirtualBox at the appropriate time.
