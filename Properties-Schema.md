@@ -2,7 +2,7 @@
 * [Constructing a *properties.schema*](#constructing-a-propertiesschema)
 * [Options for Input Types](Schema-Input-Types-and-Validators#options-for-input-types)
 * [Options for Data Validation](Schema-Input-Types-and-Validators#options-for-data-validation)
-* [Oh and don't forget *bower.json*](#Oh-and-dont-forget-bowerjson)
+* [Oh and don't forget *bower.json*](#oh-and-dont-forget-bowerjson)
 
 ###What is *properties.schema?*  
 
@@ -183,7 +183,7 @@ The nesting involved with these descriptions can get confusing. Remember that `"
 
 ###Constructing a *properties.schema*  
 
-This section focuses on creating a *properties.schema* for a component. It is applicable to other types of plug-ins. The [following section](#Properties-Schema#what-about-extensions-menus-and-themes) addresses the unique needs of extensions, themes, and menus.  
+This section focuses on creating a *properties.schema* for a component. It is applicable to other types of plug-ins. The [following section](#what-about-extensions-menus-and-themes) addresses the unique needs of extensions, themes, and menus.  
 
 Keep two objectives in mind when creating a *properties.schema*: 
 - constructing the nested descriptions that ultimately terminate in definitions of primitive data types
@@ -300,7 +300,7 @@ An empty *properties.shema* file for an extension looks like this:
 
 This structure has a `pluginLocations` element with objects representing each of the course JSON files. Properties of the plug-in are added to one or more of these objects depending on where the plug-in's code expects to find them.  
 
-A plug-in's properties must be contained within an element specifically identified with the plug-in. By convention use the plug-in's short name in camel case and preceded by an underscore (e.g., `_tutor`). Within this element, properties of the plug-in are described in the same way as for components, as explained above for [primitives](#Schemas-for-primitives), [objects](#Schemas-for-objects), and [arrays](#Schemas-for-arrays).
+A plug-in's properties must be contained within an element specifically identified with the plug-in. By convention use the plug-in's short name in camel case and preceded by an underscore (e.g., `_tutor`). Within this element, properties of the plug-in are described in the same way as for components, as explained above for [primitives](#schemas-for-primitives), [objects](#schemas-for-objects), and [arrays](#schemas-for-arrays).
 
 For example, the Tutor extension has only one property, `isEnabled`, and it is defined within *config.json*. In this snippet of [Tutor's *properties.schema*](https://github.com/adaptlearning/adapt-contrib-tutor/blob/master/properties.schema) it is described like this:
 ```json
