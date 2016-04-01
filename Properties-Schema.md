@@ -2,6 +2,7 @@
 * [Constructing a *properties.schema*](#constructing-a-propertiesschema)
 * [Options for Input Types](Schema-Input-Types-and-Validators#options-for-input-types)
 * [Options for Data Validation](Schema-Input-Types-and-Validators#options-for-data-validation)
+* [Oh and don't forget *bower.json*](#Oh-and-dont-forget-bowerjson)
 
 ###What is *properties.schema?*  
 
@@ -38,7 +39,7 @@ In *properties.schema* it is typically described like this:
 
 In the example above, `"body"` is modeled as an object. Some of its properties describe the data value (metadata), and some describe how it will be captured by the authoring tool. This is the model used with JavaScript primitives: numbers, strings, and Booleans.  
 
-**type** (string): The JavaScript data-type of the expected value. One of `"string"`, `"number"`,   `"boolean"`, `'object"`, or `"array"`.  
+**type** (string): The JavaScript data-type of the expected value. One of `"string"`, `"number"`,   `"boolean"`, `"object"`, or `"array"`.  
 
 **required** (boolean): Whether or not this property must have a value. If set to `true`, the user interface forces the course author to provide input. If set to `false`, no input is required from the author; the default value will be used.  
 
@@ -182,7 +183,7 @@ The nesting involved with these descriptions can get confusing. Remember that `"
 
 ###Constructing a *properties.schema*  
 
-This section focuses on creating a *properties.schema* for a component. All of it is applicable to other types of plug-ins. The following section will addresses the unique needs for extensions, themes, and menus.  
+This section focuses on creating a *properties.schema* for a component. It is applicable to other types of plug-ins. The [following section](#Properties-Schema#what-about-extensions-menus-and-themes) addresses the unique needs of extensions, themes, and menus.  
 
 Keep two objectives in mind when creating a *properties.schema*: 
 - constructing the nested descriptions that ultimately terminate in definitions of primitive data types
@@ -252,13 +253,114 @@ The first property, `"_supportedLayout"`, is required by the authoring tool. It 
 
 `"_supportedLayout"` is followed by the schema for `"instruction"`, if applicable, then by the schemas for all the configurable properties of the plug-in.  
 
-The plug-in's properties are described using the models outlined above in [Schemas for primitives](#schemas-for-primitives), [Schemas for objects](#schemas-for-objects), and [Schemas for arrays](#schemas-for-arrays). More information about input types and validators is provided in [Schema-Input-Types-and-Validators].
-
+The plug-in's properties are described using the models outlined above in [Schemas for primitives](#schemas-for-primitives), [Schemas for objects](#schemas-for-objects), and [Schemas for arrays](#schemas-for-arrays). More information about input types and validators is provided in [Schema-Input-Types-and-Validators].  
+<div float align=right><a href="#top">Back to Top</a></div>  
 
 ####What about extensions, menus, and themes  
-[To come: `"pluginLocations"`]
 
-####Oh and don't forget bower.json  
-[To come.]  
-`_targetAttribute`
+Properties of extensions, menus, and themes may be placed in any of the course JSON files (reference adapt-contrib-pageLevelProgress's [example.json](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress/blob/master/example.json)). Because of this, the structure of the *properties.schema* file used with extensions, menus, and themes differs from the structure used with components. 
 
+An empty *properties.shema* file for an extension looks like this:
+```json
+{
+  "type":"object",
+  "$schema": "http://json-schema.org/draft-04/schema",
+  "id": "http://jsonschema.net",
+  "required":false,
+  "globals": {
+  },
+  "properties":{
+    "pluginLocations": {
+      "type":"object",
+      "required":true,
+      "properties":{
+        "config": {
+          "type":"object"
+        },
+        "course": {
+          "type":"object"
+        },
+        "contentobject": {
+          "type":"object"
+        },
+        "article": {
+          "type":"object"
+        },
+        "block": {
+          "type":"object"
+        },
+        "component": {
+          "type":"object"
+        }
+      }
+    }
+  }
+}
+```  
+
+This structure has a `pluginLocations` element with objects representing each of the course JSON files. Properties of the plug-in are added to one or more of these objects depending on where the plug-in's code expects to find them.  
+
+A plug-in's properties must be contained within an element specifically identified with the plug-in. By convention use the plug-in's short name in camel case and preceded by an underscore (e.g., `_tutor`). Within this element, properties of the plug-in are described in the same way as for components, as explained above for [primitives](#Schemas-for-primitives), [objects](#Schemas-for-objects), and [arrays](#Schemas-for-arrays).
+
+For example, the Tutor extension has only one property, `isEnabled`, and it is defined within *config.json*. In this snippet of [Tutor's *properties.schema*](https://github.com/adaptlearning/adapt-contrib-tutor/blob/master/properties.schema) it is described like this:
+```json
+"config": {
+  "type":"object",
+  "properties":{
+    "_tutor": {
+      "legend" : "Tutor",
+      "type":"object",
+      "required":false,
+      "properties": {
+        "_isEnabled": {
+          "type":"boolean",
+          "required":true,
+          "title": "Enabled",
+          "inputType": { "type": "Boolean", "options": [false, true]},
+        }
+      }
+    }
+  }
+}
+```
+
+For an example of a plug-in that sets properties in multiple locations (multiple course JSON files), reference pageLevelProgress's [*properties.schema*](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress/blob/master/properties.schema).
+
+>**Important:**  The authoring tool currently supports properties for **extensions only**.  
+
+<div float align=right><a href="#top">Back to Top</a></div>
+
+###Oh and don't forget *bower.json*  
+
+In addition to the *properties.schema* file, a plug-in must have a correctly defined *bower.json* file. The *bower.json* file contains properties that are specific to the plug-in and plug-in type (component, extension, menu, theme).
+
+All plug-ins should contain a `displayName` and `description` attribute. These will be displayed in the authoring tool and will help identify your plug-in. 
+
+If a minimum framework version is defined in *bower.json*, it will be used by the authoring tool to determine if the plug-in is compatible with the installed framework version. The minimum framework version is described like this:
+```json
+"framework": "^2.0.0",
+```
+
+An extension, menu, or theme must also define a `_targetAttribute` (components are exempt). The `_targetAttribute` property must match the value used to identify the plug-in within `pluginLocations`. Using `_tutor` in *properties.schema* requires you to use it as the value of `_targetAttribute`.
+
+Tutor's *bower.json* looks like this:  
+```json
+{
+  "name": "adapt-contrib-tutor",
+  "version": "2.0.3",
+  "framework": "^2.0.0",
+  "homepage": "https://github.com/adaptlearning/adapt-contrib-tutor",
+  "issues": "https://adaptlearning.atlassian.net/secure/CreateIssueDetails!init.jspa?pid=10100&issuetype=1&priority=6&components=10521",
+  "displayName" : "Tutor",
+  "extension" : "tutor",
+  "description": "An extension which provides a basic feedback overlay for question components",
+  "main": "/js/adapt-contrib-tutor.js",
+  "keywords": [
+    "adapt-plugin",
+    "adapt-extension"
+  ],
+  "license": "GPLv3",
+  "targetAttribute": "_tutor"
+}
+```  
+<div float align=right><a href="#top">Back to Top</a></div>
