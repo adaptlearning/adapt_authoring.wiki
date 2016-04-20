@@ -24,6 +24,10 @@ The purpose of the authoring tool is to bring the power of the framework to pers
 **Limitations:** System configuration can impact the ease and success of installation.   
 **Instructions:** [Install on a Server](Install-on-Server) (detailed); [INSTALL.md](Developer's-Install) (succinct)  
 
+#### Install using third party services
+In addition to the methods above, there are a whole host of services out there which offer hosting of Node.js servers (some even for free!). See below for a list of **confirmed working** services, along with installation instructions for each:
+- [Install on Heroku](https://github.com/adaptlearning/adapt_authoring/wiki/Install-on-Heroku)
+
 ### Troubleshooting  
 
 If you experience difficulties during installation, please visit the [Adapt community technical forum](https://community.adaptlearning.org/mod/forum/view.php?id=4) for assistance. Please begin by searching the posts for possible resolutions. When requesting help, please provide relevant information such your computer's operating system, what steps you took before trouble was encountered, and any error messages that were displayed.
