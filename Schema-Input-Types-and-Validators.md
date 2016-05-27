@@ -33,8 +33,26 @@ Adapt authoring tool utilizes https://github.com/powmedia/backbone-forms. The li
 - `"inputType": "QuestionButton"` (Custom editor provided by Adapt. If a button is needed, use the *properties.schema* from one of the core question components as a model.)  
 
 >Adapt code for `"type": "Boolean"` and `"_supportedLayout"` requires `"enum"`; other `"Select"`s do not.  
-<div float align=right><a href="#top">Back to Top</a></div>
+
+<div float align=right><a href="#top">Back to Top</a></div>  
  
+####Need  a Custom InputType?
+
+The inputTypes listed above are those that are built into the Adapt authoring tool. Three are custom editors created by Adapt developers: Boolean, Asset:image, and QuestionButton. Before creating your own, recognize that deploying it requires access to the application code of your authoring tool. If you do not have such access, consider submitting your custom inputType as a [pull request (PR) to the Adapt authoring tool project](https://github.com/adaptlearning/adapt_authoring/pulls) on GitHub.  
+
+It is recommended to use the code files of these custom editors as models for your code. They can be found in the authoring tool source code at `/frontend/src/core/scaffold/views`.   
+
+```javascript
+//snippet from scaffoldBooleanView.js  
+Origin.scaffold.addCustomField('Boolean', ScaffoldBooleanView);
+```
+In the example above, `'Boolean'` is the `string` that is assigned to `type` below:  
+```javascript
+"inputType": {"type": "Boolean", "options": [true, false]}   
+```
+And `ScaffoldBooleanView` is the name of your custom editor view class.  
+
+For more help, consult the documentation at https://github.com/powmedia/backbone-forms
 
 ###Options for Data Validation  
 
