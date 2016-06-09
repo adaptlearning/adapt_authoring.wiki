@@ -1,4 +1,4 @@
-# How the frontend is stuctured
+# How the frontend is structured
 
 The main source for the frontend app is contained in `frontend/src/core/`. The frontend is build on top of [BackboneJS](http://backbonejs.org), an MV* web application framework which is **awesome**. Some knowledge of how BackboneJS works will be very helpful in understanding the layout of the frontend app.
 
