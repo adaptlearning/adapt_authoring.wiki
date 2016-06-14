@@ -1,16 +1,16 @@
-The Adapt Builder Authoring Tool is an online environment for creating responsive e-learning content. At heart, the tool is a multi-tenanted, multi-user CMS and content creation tool based on the [express](https://github.com/visionmedia/express) web framework for Node.js. This document covers only the server-side aspect of the tool; the client side app, which is a Backbone.js Single Page App (SPA), is currently in the very early stages of development. Pages for the client-side app will be added as development progresses.
+The Adapt Authoring Tool is an online environment for creating responsive e-learning content. At heart, the tool is a multi-tenanted, multi-user CMS and content creation tool based on the [express](https://github.com/visionmedia/express) web framework for Node.js. This document covers only the server-side aspect of the tool; the client side app, which is a Backbone.js Single Page App (SPA), is currently in the very early stages of development. Pages for the client-side app will be added as development progresses.
 
-## <a name="adaptBuilder"></a> AdaptBuilder
+## <a name="adaptat"></a> Adapt Authoring Tool
 
-The core of the Authoring Tool is a node application that wraps an express server and exposes a pluggable interface for various classes of functionality. It exists in `lib/application.js`, though it might be more appropriately named `adaptbuilder.js`. The main constructor is `AdaptBuilder` and it inherits from `EventEmitter`. The object itself does not contain much functionality, but gathers together the subsystems, loads them and then runs the express server. 
+The core of the Authoring Tool is a node application that wraps an express server and exposes a pluggable interface for various classes of functionality. It exists in `lib/application.js`, though it might be more appropriately named `origin.js`. The main constructor is `Origin` and it inherits from `EventEmitter`. The object itself does not contain much functionality, but gathers together the subsystems, loads them and then runs the express server. 
 
 Before running the app, you need to add a config.json file, and you need have an mongodb service running.
 
-The application is run with the command `node server.js`. This file simply "requires" the `lib/application` module, instantiates the builder and calls the `start` method. The `start` method loads the subsystems, listens for a `modulesReady` event, and then configures and starts the express server. Finally, a `serverStarted` event is fired. 
+The application is run with the command `node server.js`. This file simply "requires" the `lib/application` module, instantiates the tool and calls the `start` method. The `start` method loads the subsystems, listens for a `modulesReady` event, and then configures and starts the express server. Finally, a `serverStarted` event is fired. 
 
-Most of the modules are loaded via the AdaptBuilder's `preloadModule` method. If the module exposes a `preload` method, it is called and passed the AdaptBuilder instance as an argument. Each module is responsible for it's own loading behaviour, may attach itself to the AdaptBuilder instance as an attribute, and, if the module does something asynchronously at load time, it can tell the AdaptBuilder to wait for a `moduleReady` event. The AdaptBuilder tracks the number of modules that are awaiting load, and once it has received a `moduleReady` event from all of those modules, the `modulesReady` event is fired.
+Most of the modules are loaded via the authoring tool's `preloadModule` method. If the module exposes a `preload` method, it is called and passed the authoring tool instance as an argument. Each module is responsible for it's own loading behaviour, may attach itself to the authoring tool instance as an attribute, and, if the module does something asynchronously at load time, it can tell the authoring tool to wait for a `moduleReady` event. The authoring tool tracks the number of modules that are awaiting load, and once it has received a `moduleReady` event from all of those modules, the `modulesReady` event is fired.
 
-For convenience, the AdaptBuilder object exposes the express servers `head`, `get`, `post`, `put`, and `delete` methods as methods of itself. In most cases, routes should be added using the `lib/rest` module. 
+For convenience, the Origin object exposes the express servers `head`, `get`, `post`, `put`, and `delete` methods as methods of itself. In most cases, routes should be added using the `lib/rest` module. 
 
 The structure of the project looks like this:
 
