@@ -12,6 +12,11 @@ Most of the modules are loaded via the authoring tool's `preloadModule` method. 
 
 For convenience, the Origin object exposes the express servers `head`, `get`, `post`, `put`, and `delete` methods as methods of itself. In most cases, routes should be added using the `lib/rest` module. 
 
+The below diagram illustrates the main units in the backend, as well as their relationship with the central Origin object.
+*Straight lines denote stored references (i.e. variables), dotted lines represent definitions (i.e. objects defined within the 'parent'), and 'arrow-ed' lines show inheritance.*
+
+![](https://raw.githubusercontent.com/adaptlearning/documentation/master/02_authoring_tool/05_architecture/structural-1.jpg)
+
 The structure of the project looks like this:
 
 ```
