@@ -56,6 +56,8 @@ To install the [Grunt](https://www.npmjs.com/package/grunt-cli) and [Adapt](http
 ><a href="" target="_blank">Robomongo</a> is not required, but you might find it helpful in your work with MongoDB.
 
 ##<a name="2"></a>2. Clone the Adapt_Authoring Project
+
+We recommend cloning the code using git (rather than just grabbing a zip), because it not only allows you to very easily pull in the latest updates non-destructively, but it also makes it easy to contribute changes back to the project! 🎁 
   
 > **Note:**  
 > Although it is usual to copy the Master branch of repositories on GitHub, the authoring tool is still in pre-release development and testing. The Develop branch is currently the default branch. That's the branch you want and will get using the `git clone` command below.
