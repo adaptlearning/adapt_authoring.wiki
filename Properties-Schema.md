@@ -8,6 +8,8 @@
 
 *properties.schema* is a JSON file that is provided by a plug-in. It is the point of contact between the authoring tool, the plug-in, and the course author who configures it. It tells the Adapt authoring tool what configuration data is required from the course author in order to make the plug-in work. It specifies the type of field input the authoring tool should use to gather that data. And in some cases, it directs the type of data validation should be performed upon submit. Every property that appears in the plug-in's model *that is intended to be configured by the course author* must appear in the *properties.schema.* If a model attribute is not configured by the course author using the authoring tool, the plug-in’s JavaScript code must assign to the attribute a default value.  
 
+*properties.schema* is also used by the Adapt framework to facilitate the localisation of courses. When a field is marked `"translatable": true`, its text can be exported for translation. Read more about this in [Course Localisation](https://github.com/adaptlearning/adapt_framework/wiki/Course-Localisation).
+
 >*properties.schema* is based on [Backbone forms](https://github.com/powmedia/backbone-forms) and [JSON Schema draft-04](http://json-schema.org/). Neither are explained here thoroughly, but both should be referenced for more detail or for situations not covered in this article. Adapt's *properties.schema* departs from JSON Schema draft-04 in how required fields are identified.
 
 ####The value of a quality *example.json*
@@ -33,7 +35,8 @@ In *properties.schema* it is typically described like this:
     "title": "Item Body",
     "default": "",
     "validators": ["required"],
-    "help": "This is the item body text that is hidden until the item title is clicked on"
+    "help": "This is the item body text that is hidden until the item title is clicked on",
+    "translatable": true
 }
 ```
 
@@ -51,7 +54,9 @@ In the example above, `"body"` is modeled as an object. Some of its properties d
 
 **validators** (string array): One or more string constants representing the kinds of validation that should be performed on the data when it is submitted. Most common values values include `"required"`, `"number"`, `"match"`, `"email"`, `"url"`, and `"regexp"`. Separate multiple values with a comma. Use `[]` to represent an empty array when no validators are necessary. Further explanation and descriptions are found in [Schema Input Types and Validators](Schema-Input-Types-and-Validators#options-for-input-types).     
 
-**help** (string): Brief text intended to guide the course author in specifying configuration values. It is displayed below the *Title*.  
+**help** (string): Brief text intended to guide the course author in specifying configuration values. It is displayed below the *Title*. 
+
+**translatable** (boolean): Set to `true` if this property has text that should be localised when the course is translated. Defaults to `false`.  
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ####Schemas for objects  
@@ -85,7 +90,8 @@ In *properties.schema* it is typically described like this:
             "default": "",
             "inputType": "Text",
             "validators": [],
-            "help": "Alternative text for this image read by screen readers"
+            "help": "Alternative text for this image read by screen readers",
+            "translatable": true
         }
     }
 }
@@ -132,7 +138,8 @@ In *properties.schema* it is typically described like this:
                 "title": "Item Title",
                 "default": "",
                 "validators": ["required"],
-                "help": "This is the item title"
+                "help": "This is the item title",
+                "translatable": true
             },
             "body": {
                 "type": "string",
@@ -141,7 +148,8 @@ In *properties.schema* it is typically described like this:
                 "title": "Item Body",
                 "default": "",
                 "validators": ["required"],
-                "help": "This is the item body text that is hidden until the item title is clicked on"
+                "help": "This is the item body text that is hidden until the item title is clicked on",
+                "translatable": true
             },
             "_graphic": {
                 "type": "object",
@@ -154,7 +162,8 @@ In *properties.schema* it is typically described like this:
                         "default": "",
                         "inputType": "Text",
                         "validators": [],
-                        "help": "The alternative text for this image"
+                        "help": "The alternative text for this image",
+                        "translatable": true
                     },
                     "src": {
                         "type": "string",
@@ -220,7 +229,8 @@ Accessibility is an important issue in the world today, and Adapt has embraced a
       "required": true,
       "default": "This component is an accordion comprised of collapsible content panels containing display text. Select the item titles to toggle the visibility of these content panels.",
       "inputType": "Text",
-      "validators": []
+      "validators": [],
+      "translatable": true
     }
   },
 ```
@@ -245,7 +255,8 @@ After `"globals"` the schema lists the configurable properties of the plug-in.
       "default": "",
       "inputType": "Text",
       "validators": [],
-      "help": "This is the instruction text"
+      "help": "This is the instruction text",
+      "translatable": true
     },
 ```  
 <div float align=right><a href="#top">Back to Top</a></div>
