@@ -3,6 +3,9 @@
 ### The Dashboard
 The dashboard is the main page. It displays every course and has options to filter and sort them, along with the option to create a new course.
 
+##### Shared courses
+Shared courses are accessible to all the members of your team that are connected on the same server. You can edit a setting on a course to make it accessible to others or just to your own account.
+
 ### Adding a Course
 To begin, click the "Add new course" button on the dashboard. 
 
