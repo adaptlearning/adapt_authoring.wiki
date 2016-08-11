@@ -14,7 +14,7 @@ The purpose of the authoring tool is to bring the power of the framework to pers
 **Summary:** This method requires you to install Git, Vagrant, and VirtualBox before proceeding. Installation creates a virtual machine that has been provisioned with the authoring tool and all its dependencies.  
 **Recommended for:** Persons who are inexperienced with node applications, trouble-shooting install processes, and configuring modules. Systems with unusual configurations.  
 **Advantages:** Fewer pieces to install and configure. The authoring tool and its dependencies have been configured in advance to work on the virtual machine.   
-**Limitations:** Installation uses default values.     
+**Limitations:** Installation uses default values. **Not recommended for production use!**    
 **Instructions:** [Install with Vagrant](Install-with-Vagrant)  
 
 #### Install manually  
