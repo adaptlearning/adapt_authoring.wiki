@@ -16,6 +16,8 @@ If you would prefer to manually install the authoring tool and its prerequisites
     - Use [git](https://git-scm.com/) to clone the repository:
          1. `cd` to the desired folder.  
          2. Run `git clone https://github.com/adaptlearning/adapt_authoring.git`  
+**Note:** To [upgrade the Adapt Authoring Tool](https://github.com/adaptlearning/adapt_authoring/wiki/Upgrading-the-Adapt-Authoring-Tool) to a newer version, you must use the git clone option.
+
 4. Launch a terminal window (or command prompt) and `cd` into the `adapt_authoring` directory you have just downloaded.  (**Windows users**: it is essential that you launch command prompt as an Administrator.)  
 5. Run the command `vagrant up`.  (**Windows users**: during this process you may receive prompts from your firewall software, to which you must allow access, as installation will fail if the VM cannot access the internet to download the required dependencies.) Installation times will vary according to the quality of your internet connection and system hardware. Please allow up to 30 minutes for setup to complete. [Errors reported during set-up](https://github.com/adaptlearning/adapt_authoring/wiki/Install-with-Vagrant#troubleshooting-installation) are not always an indication of a failed installation.
 6. Installation has successfully completed when you see the following:  
