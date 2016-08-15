@@ -11,19 +11,3 @@ The Adapt authoring tool is an application to allow you to quickly build content
 |----------------------------|---------------------------------|-------------------------------|
 | [Install Guide](Installing-the-Authoring-Tool) | [Project & Community](https://www.adaptlearning.org) |  [The Node App](https://github.com/adaptlearning/adapt_authoring/wiki/the-node-app) | 
 | A step-by-step guide to installing and running Adapt Authoring Tool | About the open-source project, our community and how to contribute | Detailed technical documentation on Adapt Authoring Tool |
-
-
-To Do:
-
-answer these questions
-
-- why is there a plugins folder?
-- what are the files in the root directory
-- what are each of the folders
-- what is dml
-- the routes folder (lang in particular)
-- where does data go
-- frontend/
-    - why src no build?
-    - src/core/app
-    - modules
