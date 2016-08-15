@@ -1,4 +1,6 @@
-## Must
+See below for the full list of requirements (including the *should*s and *could*s). 
+
+# Mandatory requirements
 
 ### Super Administrator
 - [ ] SPR-TEN-001: Able to CRUD tenancies
@@ -78,6 +80,7 @@
 - [ ] AUTH-REV-008: Able to launch content in preview mode (moved from reviewer)
 
 
+# Non-mandatory requirements
 
 ## Should
 
