@@ -22,7 +22,7 @@ The purpose of the authoring tool is to bring the power of the framework to pers
 **Recommended for:** Persons with a technical background who want more control over configuration options. Developers who want to contribute code to the Adapt authoring tool project. The authoring tool is intended to be installed on a server for use by a team. Nonetheless, it may be installed on a stand-alone computer for use by an individual.   
 **Advantages:** Control over configuration variables and MongoDB. Does not require the use of a virtual machine.  
 **Limitations:** System configuration can impact the ease and success of installation.   
-**Instructions:** [Install on a Server](Install-on-Server) (detailed); [INSTALL.md](Developer's-Install) (succinct)  
+**Instructions:** [Install on a Server](Install-on-Server) (detailed); [Developer's Install](Developer's-Install) (succinct)  
 
 #### Install using third party services
 In addition to the methods above, there are a whole host of services out there which offer hosting of Node.js servers (some even for free!). See below for a list of **confirmed working** services, along with installation instructions for each:
