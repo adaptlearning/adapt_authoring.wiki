@@ -11,8 +11,10 @@
 - [ ] SPR-POL-003: Able to define system role creation options for tenancies
 
 ### All users
-- [ ] ALL-LGN-003: Able to reset my password securely
+- [x] ALL-LGN-003: Able to reset my password securely
 - [ ] ALL-PRO-001: Able to set and change my personal details
+  - [x] Name
+  - [ ] e-mail
 - [ ] ALL-COL-001: Able to invite collaborators to projects I own (or have sufficient permissions to)
 - [ ] Fine grained permissions + giving users the ability to control that we consider this applies to system accounts
 - [ ] ALL-COL-002: Able to see all collaborators on a course/project
@@ -32,8 +34,8 @@
 ### Content Creator
 
 #### Look and feel
-- [ ] CCR-LF-001: Able to choose a standard theme from a range of options
-- [ ] CCR-LF-002: Able to choose a custom theme
+- [x] CCR-LF-001: Able to choose a standard theme from a range of options
+- [x] CCR-LF-002: Able to choose a custom theme
 - [ ] CCR-LF-003: Able to modify basic theme colour settings
 - [ ] CCR-LF-004: Able to modify high-level padding and spacing settings
 - [ ] CCR-LF-005: Able to set standard font face for the course
@@ -42,23 +44,23 @@
 - [ ] CCR-LF-010: Able to choose background images for menus
 - [ ] CCR-LF-011: Able to choose background images for pages
 - [ ] CCR-LF-012: Able to choose background images for articles
-- [ ] CCR-LF-013: Able to insert a transparent placeholder which allows learners to see the background graphic
+- [x] CCR-LF-013: Able to insert a transparent placeholder which allows learners to see the background graphic **TT:** blank component??
 
 #### Asset management
-- [ ] CCR-AMGMT-016: Able to upload themes
-- [ ] CCR-AMGMT-017: Able to change (re-upload) themes
+- [x] CCR-AMGMT-016: Able to upload themes
+- [x] CCR-AMGMT-017: Able to change (re-upload) themes
 - [ ] CCR-AMGMT-019: Able to delete themes
 
 #### Navigation
-- [ ] CCR-MEN-001: Able to choose a generic menu from a range of options (eExcludes multiple standard options)
-- [ ] CCR-MEN-003: Able to upload a custom menu
+- [x] CCR-MEN-001: Able to choose a generic menu from a range of options (excludes multiple standard options)
+- [x] CCR-MEN-003: Able to upload a custom menu
 
 #### Data entry / editing
-- [ ] CCR-WOW-001: Able to build content quickly without advanced technical expertise
+- [x] CCR-WOW-001: Able to build content quickly without advanced technical expertise
 - [ ] CCR-WOW-020: Able to immediately preview my changes via providing a link on the server *on multiple devices*
 
 #### Learner support
-- [ ] CCR-LSUP-001: Able to add/remove file resources (not in Framework 1.0 release)
+- [x] CCR-LSUP-001: Able to add/remove file resources (not in Framework 1.0 release)
 
 #### Overrides
 - [ ] CCR-OVR-001: Able to add a ZIP archive, which will be extracted as part of the publishing process and override core Adapt code files
@@ -67,7 +69,7 @@
 ### Developer
 - [ ] AUTH-DEV-001: Able to upload files to override core code (similar to: CCR-OVR-001 + 002)
 - [ ] AUTH-DEV-002: Able to test the effect of overrides in preview
-- [ ] AUTH-DEV-003: Able to turn debugging of the authoring tool on / off
+- [x] AUTH-DEV-003: Able to turn debugging of the authoring tool on / off
 
 ### Guest User
 - [ ] AUTH-GST-001: Able to enter the system without having to create a system account
@@ -86,8 +88,8 @@
 - [ ] SPR-PLG-007: Able to run a system health-check
 
 ### All users
-- [ ] ALL-WOW-004: Able to have context sensitive help available throughout the system
-- [ ] ALL-ROL-001: Able to hold multiple roles across multiple tenancies
+- [ ] ALL-WOW-004: Able to have context sensitive help available throughout the system **TT:** partly -- have input-field-specific help
+- [x] ALL-ROL-001: Able to hold multiple roles across multiple tenancies
 - [ ] ALL-ROL-005: Able to see a history of projects worked on:
     - Most recently used, e.g. recent docs in Word.
     - History covered by system logs -> visible to the user?
@@ -102,12 +104,13 @@
 ### Content Creator
 
 #### Course creation / management
-- [ ] CCR-CRS-001: Able to CRUD categories
-- [ ] CCR-CRS-002: Able to CRUD subcategories at any level
-- [ ] CCR-CRS-004: Able to assign courses to categories
-- [ ] CCR-CRS-005: Able to remove courses from categories
+**TT:** assumption that categories === tags
+- [x] CCR-CRS-001: Able to CRUD categories
+- [x] CCR-CRS-002: Able to CRUD subcategories at any level
+- [x] CCR-CRS-004: Able to assign courses to categories
+- [x] CCR-CRS-005: Able to remove courses from categories
 - [ ] CCR-CRS-007: Able to set the status and workflow stage
-- [ ] CCR-CRS-019: Able to filter and search for courses/projects using search terms
+- [x] CCR-CRS-019: Able to filter and search for courses/projects using search terms
 
 #### Data entry / editing
 - [ ] CCR-WOW-012: Able to resize images (ties in with 013 and 014)
@@ -116,11 +119,11 @@
 - [ ] CCR-WOW-022: Able to lock a content item to prevent further changes (audit / page level locking)
 
 #### Assessment
-- [ ] CCR-ASSM-013: Able to group questions into banks around subject areas
-- [ ] CCR-ASSM-014: Able to configure how many questions will be displayed per bank
-- [ ] CCR-ASSM-015: Able to configure mandatory questions for each bank
-- [ ] CCR-ASSM-016: Able to randomise the display order of questions
-- [ ] CCR-ASSM-017: Able to randomise the order and choice of questions
+- [x] CCR-ASSM-013: Able to group questions into banks around subject areas
+- [x] CCR-ASSM-014: Able to configure how many questions will be displayed per bank
+- [x] CCR-ASSM-015: Able to configure mandatory questions for each bank
+- [x] CCR-ASSM-016: Able to randomise the display order of questions
+- [x] CCR-ASSM-017: Able to randomise the order and choice of questions
 - [ ] CCR-ASSM-018: Able to signpost to the learner which subject areas they need to revisit as part of the post assessment feedback
 
 #### System validation
@@ -128,7 +131,6 @@
 
 #### Publishing
 - [ ] CCR-PUB-003: Able to publish my project as a Tin Can package
-
 
 ### Developer
 - [ ] AUTH-DEV-007: Able to see a technical log of course actions in preview mode (including tracking)
