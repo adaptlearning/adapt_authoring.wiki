@@ -13,12 +13,11 @@ In the Authoring Tool open the course you wish to export by double-clicking it i
 The exported course will download as a ZIP.  Use the program of your choice to extract the files into a folder for the course.
 
 ### Install Dependencies
-Open a console interface (e.g. Git Bash, Terminal on OSX, Powershell or CMD.exe) and navigate to the course folder.
-With the extracted folder as your current working directory, run the following command.     
+Open a console interface (e.g. Git Bash, Terminal on OSX, Powershell or CMD.exe) and navigate to folder you extracted the files into. With the extracted folder as your current working directory, run the following command:     
 `npm install`
 
 ### Build and run the course
-You can now build your standalone course by running the following command:
+You can now build your standalone course by running the following command:   
 `grunt build`
 
 Start a server by running the following command:   
