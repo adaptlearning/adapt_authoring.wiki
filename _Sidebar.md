@@ -34,7 +34,6 @@ For Developers
 * [Modal](Modal)
 * [Router](Router)
 * [Scaffold](Scaffold)
-* [Sockets](Sockets)
 
 &nbsp;&nbsp;&nbsp;**Submodules**
 * [Asset Manager](Asset-Manager)
