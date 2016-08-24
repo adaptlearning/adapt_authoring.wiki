@@ -6,10 +6,10 @@ This is ideal if you want to test out plugins that not yet available for the Aut
 ### Prerequisites
 Ensure that you have all the necessary [prerequisites](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework#1-install-prerequisites) installed.
 
-### Export your Course
+### Export the Course
 In the Authoring Tool open the course you wish to export by double-clicking it in the Dashboard.  Then click the "Export source code" option in the menu bar.
 
-### Unzip your Course
+### Unzip the Course
 The exported course will download as a ZIP.  Use the program of your choice to extract the files into a folder for the course.
 
 ### Install Dependencies
@@ -17,7 +17,7 @@ Open a console interface (e.g. Git Bash, Terminal on OSX, Powershell or CMD.exe)
 With the extracted folder as your current working directory, run the following command.     
 `npm install`
 
-### Build and run your course
+### Build and run the course
 You can now build your standalone course by running the following command:
 `grunt build`
 
