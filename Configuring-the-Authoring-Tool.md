@@ -1,34 +1,54 @@
-#### Configuration options
-##### Basic options
-- root
-- dataRoot
-- outputPlugin
-- auth
-- useffmpeg
-- isProduction
+This article aims to give you a run-down of the configuration options available to you in the authoring tool, what they mean and how to use them.
 
-##### Server options
-- serverName
-- serverPort
+The global tool configuration settings live in `conf/config.json`. This file is created and populated during install (see `install.js` for specifics). Any of the settings listed below can be added to the `config.json`. You can see an example `config.json` file [here](https://github.com/adaptlearning/adapt_authoring/blob/master/conf/config-sample.json). 
+- _Required fields are marked with a `*`_
+- _Where specific values are expected for a given setting, these are listed in the **Expected values** column (a `-` here signifies any reasonable value)._
 
-##### Database options 
-- dbType
-- dbHost
-- dbName
-- dbPort
-- dbUser
-- dbPass
+### Quick links
+- [Basic options](#basic-options)
+- [Server options](#server-options)
+- [Database options](#database-options)
+- [SMTP/Mail options](#smtpmail-options)
+- [Master tenant options](#master-tenant-options)
 
-##### SMTP/Mail options
-- smtpService
-- smtpUsername
-- smtpPassword
-- fromAddress
+# General options
+| Name | Type | Expected values | Description |
+| ---- | ---- | --------------- | ----------- |
+| `root`* | *String* | - | Path to the server root |
+| `dataRoot`* | *String* | - | Path to the 'data' folder, relative to the server root |
+| `rootUrl` | *String* | - | URL of the authoring tool |
+| `sessionSecret`* | *String* | - | Session cookies are signed with this 'secret' to prevent tampering |
+| `outputPlugin`* | *String* | `adapt` | Which plugin to use for course output |
+| `auth`* | *String* | `local` (i.e. username/password) | Which plugin to use for authentication |
+| `useffmpeg` | *Boolean* | `true`/`false` | Whether to use the FFmpeg library for the asset library (**note**: FFmpeg must be installed) |
+| `isProduction` | *Boolean* | `true`/`false` | Whether the server is used in production |
 
-##### Tenant options
-- masterTenantName
-- masterTenantID
+# Server options
+| Name | Type | Expected values | Description |
+| ---- | ---- | --------------- | ----------- |
+| `serverName`* | *String* | - | The URL of the tool's host server |
+| `serverPort`* | *Number* | - | Port number the tool is accessed at |
 
-##### ???
-- rootUrl
-- sessionSecret
+# Database options 
+| Name | Type | Expected values | Description |
+| ---- | ---- | --------------- | ----------- |
+| `dbType`* | *String* | `mongoose` | The type of database used for the authoring tool instance |
+| `dbHost`* | *String* | - | The URL of the database's host server |
+| `dbName`* | *String* | - | Name of the database |
+| `dbPort`* | *Number* | - | Port number the database is accessed at |
+| `dbUser` | *String* | - | Username for accessing the database |
+| `dbPass` | *String* | - | Password for the above user |
+
+# SMTP/Mail options
+| Name | Type | Expected values | Description |
+| ---- | ---- | --------------- | ----------- |
+| `smtpService` | *String* | See [list of supported services](http://nodemailer.com/2-0-0-beta/setup-smtp/well-known-services/) | Name of the service to use for sending mail |
+| `smtpUsername` | *String* | - | Username for the SMTP service account |
+| `smtpPassword` | *String* | - | Password for the above |
+| `fromAddress` | *String* | - | Email address to user as the sender on any emails |
+
+# Master tenant options
+| Name | Type | Expected values | Description |
+| ---- | ---- | --------------- | ----------- |
+| `masterTenantName`* | *String* | - | Name of the tool's master tenant |
+| `masterTenantID`* | *String* | - | ID of the master tenant. |
