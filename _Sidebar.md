@@ -4,11 +4,13 @@ For End Users
 * [Installation](Installing-the-Authoring-Tool)  
 * [Configuration](Configuring-the-Authoring-Tool)  
 * [Upgrading](Upgrading-the-Adapt-Authoring-Tool)
+* [FAQ](FAQ)
+
+###Authoring courses
 * [Creating a Course](Creating-a-Course)  
 * [Configuration Settings](Configuration-settings)
 * [Asset Manager](Asset-Manager)
 * [Plug-in Manager](Plugin-Manager)
-* [FAQ](FAQ)
 
 ###Plug-ins
 * [Components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#components)
