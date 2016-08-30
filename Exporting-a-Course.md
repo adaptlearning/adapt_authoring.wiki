@@ -1,7 +1,7 @@
 ## Exporting a Course
 The [Adapt Authoring Tool](https://github.com/adaptlearning/adapt_authoring/wiki) allows you to export any course you have developed within it to a standalone [Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki).
 
-This is ideal if you want to test out plugins that not yet available for the Authoring Tool or develop and test your own plugins.
+This is ideal if you want to test out plug-ins that not yet available for the Authoring Tool or develop and test your own plug-ins.
 
 ### Prerequisites
 Ensure that you have all the necessary [prerequisites](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework#1-install-prerequisites) installed.
