@@ -11,6 +11,7 @@ For End Users
 * [Configuration Settings](Configuration-settings)
 * [Asset Manager](Asset-Manager)
 * [Plug-in Manager](Plugin-Manager)
+* [Exporting Course Source Code](https://github.com/adaptlearning/adapt_authoring/wiki/Exporting-Course-Source-Code)
 
 ###Plug-ins
 * [Components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#components)
