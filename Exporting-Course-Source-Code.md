@@ -1,16 +1,14 @@
-## Exporting a Course
-The [Adapt Authoring Tool](https://github.com/adaptlearning/adapt_authoring/wiki) allows you to export any course you have developed within it to a standalone [Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki).
-
-This is ideal if you want to test out plug-ins that not yet available for the Authoring Tool or develop and test your own plug-ins.
+## Exporting Course Source Code
+For any course you have developed in the [Adapt Authoring Tool](https://github.com/adaptlearning/adapt_authoring/wiki) you can export the source code to a standalone [Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki). This is ideal if you want to test out plug-ins that not yet available for the Authoring Tool or develop and test your own plug-ins.
 
 ### Prerequisites
 Ensure that you have all the necessary [prerequisites](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework#1-install-prerequisites) installed.
 
-### Export the Course
+### Export the Course Source Code
 In the Authoring Tool open the course you wish to export by double-clicking it in the Dashboard.  Then click the "Export source code" option in the menu bar.
 
 ### Unzip the Course
-The exported course will download as a ZIP.  Use the program of your choice to extract the files into a folder for the course.
+The exported course source code will download as a ZIP.  Use the program of your choice to extract the files into a folder for the course.
 
 ### Install Dependencies
 Open a console interface (e.g. Git Bash, Terminal on OSX, Powershell or CMD.exe) and navigate to folder you extracted the files into. With the extracted folder as your current working directory, run the following command:     
