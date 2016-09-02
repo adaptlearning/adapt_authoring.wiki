@@ -1,0 +1,1 @@
+The authoring tool comes with a module called Mailer which makes sending emails in the application easy.
