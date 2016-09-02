@@ -27,9 +27,7 @@ ____________
 
 The authoring tool will not run without the following:
 * git <a href="http://git-scm.com/downloads" target="_blank">git-scm.com/downloads</a>
-* Node.js <a href="http://nodejs.org/" target="_blank">nodejs.org</a>
-* grunt-cli <a href="http://gruntjs.com/" target="_blank">gruntjs.com/getting-started</a>
-* adapt-cli <a href="https://github.com/adaptlearning/adapt-cli" target="_blank">github.com/adaptlearning/adapt-cli</a>
+* Node.js (and NPM) <a href="http://nodejs.org/" target="_blank">nodejs.org</a>
 * MongoDB <a href="http://docs.mongodb.org/manual/" target="_blank">docs.mongodb.org/manual</a>
 
 The following is optional but makes life more enjoyable:
