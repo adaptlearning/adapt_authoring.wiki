@@ -7,7 +7,7 @@ The global tool configuration settings live in `conf/config.json`. This file is 
 - _Where specific values are expected for a given setting, these are listed in the **Expected values** column (a `-` here signifies any reasonable value)._
 
 ### Quick links
-- [Basic options](#basic-options)
+- [General options](#general-options)
 - [Server options](#server-options)
 - [Database options](#database-options)
 - [SMTP/Mail options](#smtpmail-options)
