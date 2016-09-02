@@ -44,6 +44,7 @@ For Developers
 * [Context Menu](Context-Menu)
 * [Global Menu](GlobalMenu)
 * [Location](Location)
+* [Mailer](Mailer)
 * [Navigation](Navigation)
 * [Notify](Notify)
 * [Plug-in Manager](Plugin-Manager)
@@ -63,3 +64,4 @@ For Developers
 * [Just Enough Command Line for Installing](Just-Enough-Command-Line-for-Installing)
 * [Installing FFmpeg](Installing-FFmpeg) 
 * [Upgrading to v0.1.0](Upgrade-to-v0.1.0)
+* [Setting up SMTP](Setting-up-SMTP)
