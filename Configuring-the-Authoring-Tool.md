@@ -1,4 +1,4 @@
-This article aims to give you a run-down of the configuration options available to you in the authoring tool, what they mean and how to use them.
+This article aims to give you a run-down of the different configuration options available for your authoring tool installation, what they mean and how to use them. If you're looking for **course** configuration options, you're in the wrong place -- go [here](https://github.com/adaptlearning/adapt_authoring/wiki/Configuration-settings).
 
 The global tool configuration settings live in `conf/config.json`. This file is created and populated during install (see `install.js` for specifics). Any of the settings listed below can be added to the `config.json`. You can see an example `config.json` file [here](https://github.com/adaptlearning/adapt_authoring/blob/master/conf/config-sample.json). 
 - _Required fields are marked with a `*`_
