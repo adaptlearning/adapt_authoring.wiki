@@ -41,6 +41,7 @@ The global tool configuration settings live in `conf/config.json`. This file is 
 
 # SMTP/Mail options
 For more on configuring a mail server, go to [this page](https://github.com/adaptlearning/adapt_authoring/wiki/Setting-up-SMTP).
+
 | Name | Type | Expected values | Description |
 | ---- | ---- | --------------- | ----------- |
 | `smtpService` | *String* | See [list of supported services](http://nodemailer.com/2-0-0-beta/setup-smtp/well-known-services/) | Name of the service to use for sending mail |
