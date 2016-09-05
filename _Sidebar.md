@@ -9,8 +9,8 @@ For End Users
 ###Authoring courses
 * [Creating a Course](Creating-a-Course)  
 * [Configuration Settings](Configuration-settings)
-* [Asset Management](Asset-Manager)
-* [Plug-in Management](Plugin-Manager)
+* [Asset Management](Asset-Management)
+* [Plug-in Management](Plugin-Management)
 * [Exporting Course Source Code](https://github.com/adaptlearning/adapt_authoring/wiki/Exporting-Course-Source-Code)
 
 ###Plug-ins
