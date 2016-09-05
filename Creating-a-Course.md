@@ -1,10 +1,14 @@
 # Creating a Course
 
-### The Dashboard
-The dashboard is the main page. It displays every course and has options to filter and sort them, along with the option to create a new course.
+## The Dashboard
+When you first load up the authoring tool, you'll see the dashboard; a display showing every course that's been created. You can organise the view of courses using the onscreen filters and search controls. 
+
+Also notice the button to create a new course in the dashboard's sidebar.
 
 ##### Shared courses
-Shared courses are accessible to all the members of your team that are connected on the same server. You can edit a setting on a course to make it accessible to others or just to your own account.
+The shared courses section will give you a list of courses others have created and shared within the system. In addition to being able to view these courses, you can also edit them (depending on your user account privileges). 
+
+To make a course you've authored yourself viewable in this section, you must enable the relevant configuration setting.
 
 ### Adding a Course
 To begin, click the "Add new course" button on the dashboard. 
