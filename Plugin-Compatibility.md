@@ -2,37 +2,60 @@
 
 This is a short guide to creating an plugin that is compatible with the Adapt authoring tool.
 
-Presently, the tool only supports Extension, Theme, and Component plugin types. In future, the tool will support installation and editing of all the plugins supported by the Adapt output framework.
+The tool supports **component**, **extension**, **theme**, and **menu** plugin types (although only **components** and **extensions** are currently *configurable* in the tool).
 
 # Developing a compatible plugin
 
-You can follow the guide to create a standard Adapt framework plugin [here](https://github.com/adaptlearning/adapt_framework/wiki/Developing-plugins). That guide will show how to create a plugin and register it with the Adapt bower registry, which will allow users of the [adapt-cli](https://www.npmjs.org/package/adapt-cli) tool to install and use your plugin.
+The first step is to write the code (if this is your first time, it might be a good idea to follow our [guide for creating a standard Adapt framework plugin](https://github.com/adaptlearning/adapt_framework/wiki/Developing-plugins)).
 
-To allow your plugin to be installed in the authoring tool, you need to take a few extra steps.
+**To allow your plugin to be installed in the authoring tool, you need to take a few extra steps:**
 
-## Update your bower.json
+## 1. Update your bower.json
 
-Two extra attributes are required in your bower.json:
+Make sure that you define the following two attributes are in your `bower.json`:
 
-- `displayName` - this is the user friendly name for your plugin as it will appear in the editor when they user wants to select your plugin from the interface
-- `component`, `extension`, `theme` - depending on the type of plugin you have created, you will need to add the appropriate attribute from this list, and the value should be name of your plugin with the `adapt-` or `adapt-contrib-` prefix removed (for components, this is the id of the component as passed to `Adapt.register`)
+### Name
 
-## Add a properties.schema file
+You need to add a `displayName` attribute. This is the user-friendly name for your plugin as it will appear in the editor. Note that this value doesn't necessarily have to be unique, but may make the experience confusing for the end user if it matches the `displayName` of another plugin.
 
-To allow your plugin to expose attributes to the user for editing, you must define those attributes in a json-schema file named `properties.schema`. This is a standard json-schema file with a `$ref` attribute that allows your schema to inherit certain properties from pre-defined authoring tool schemas. 
+### Type
 
-The `$ref` attribute for the various plugin types are:
+The tool will need to know what type of plugin you have created (i.e. component, extension menu, or theme). 
 
- - Themes: `http://localhost/plugins/content/theme/model.schema`
+This is specified in the JSON using the **type** itself as the *key*, with your plugin's **unique name** (i.e. *not* its `displayName`) as the *value*. If you have registered your plugin using Adapt's CLI, this should be the value passed to `Adapt.register`. 
+
+For example:
+```
+"theme": "adapt-contrib-vanilla"
+```
+
+## 2. Add a properties.schema file
+
+To allow your plugin to expose attributes to the user for editing, you must define those attributes in a json-schema file named `properties.schema`. 
+
+### `$ref`
+
+To allow your schema to inherit certain properties from pre-defined authoring tool schemas, make sure you set the `$ref` value to point to the correct schema for your plugin type:
  - Components: `http://localhost/plugins/content/component/model.schema`
+ - Themes: `http://localhost/plugins/content/theme/model.schema`
+ - Menus: `http://localhost/plugins/content/menu/model.schema`
  - Extensions: (not required)
 
-Your `properties.schema` file is otherwise a standard json schema file defining the attributes that will be added to the course json output and read by your plugin.
+### Custom attributes
 
-Click on each plugin type for examples of `properties.schema` files for each of [Extension](https://github.com/adaptlearning/adapt-contrib-assessment/blob/develop/properties.schema), [Theme](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/develop/properties.schema), and [Component](https://github.com/adaptlearning/adapt-contrib-graphic/blob/master/properties.schema).
+Besides the `$ref`, your `properties.schema` file is otherwise a standard json schema file which defines the attributes that will be added to the course JSON output and read by your plugin.
+
+If you're new to `properties.schema` files, head over to our introductory [wiki page](https://github.com/adaptlearning/adapt_authoring/wiki/Properties-Schema) for an overview.
+
+See below for links to some examples of `properties.schema` files for core plugins: 
+- [Extension (Assessment)](https://github.com/adaptlearning/adapt-contrib-assessment/blob/develop/properties.schema)
+- [Theme (Vanilla)](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/develop/properties.schema)
+- [Component (Graphic)](https://github.com/adaptlearning/adapt-contrib-graphic/blob/master/properties.schema)
 
 # Publish a specific version of your plugin
 
-Finally, you must create a release for your plugin. You can do this by updating your `package.json` and `bower.json` files and updating the `version` attribute using [semver syntax](http://semver.org/), and then by either tagging your git repository with the version number and pushing the tag, or by [following the release guide](https://help.github.com/articles/creating-releases) on github
+The authoring tool uses the [Semver version syntax](http://semver.org/) to determine the release order of plugins. Therefore, if you want to upload your plugin to the tool, it must have a valid `version` attribute in both the `package.json` and `bower.json` files (and preferably also a corresponding tag attached to your git repository -- GitHub have written [some nice instructions](https://help.github.com/articles/creating-releases) on how to do this).
 
-That's all that's required to make your plugin compatible with the Adapt authoring tool!
+### Updating your plugin
+
+If you want to upload a new version of your plugin, you must make sure to bump the version number in the `package.json` and `bower.json` files, or the authoring tool will give you an error.
