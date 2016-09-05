@@ -19,10 +19,13 @@ The global tool configuration settings live in `conf/config.json`. This file is 
 | `root`* | *String* | - | Path to the server root |
 | `dataRoot`* | *String* | - | Path to the 'data' folder, relative to the server root |
 | `rootUrl` | *String* | - | URL of the authoring tool |
+| `buildServerStatusUrl` | *String* | - |  |
 | `sessionSecret`* | *String* | - | Session cookies are signed with this 'secret' to prevent tampering |
 | `outputPlugin`* | *String* | `adapt` | Which plugin to use for course output |
 | `auth`* | *String* | `local` (i.e. username/password) | Which plugin to use for authentication |
 | `useffmpeg` | *Boolean* | `true`/`false` | Whether to use the FFmpeg library for the asset library (**note**: FFmpeg must be installed) |
+| `useAnalytics` | *Boolean* | `true`/`false` | Whether to enable Google Analytics for data collection |
+| `trackingId` | *String* | - | The identifier for your Google Analytics property (see [Google's documentation](https://developers.google.com/analytics/devguides/collection/analyticsjs/) for more) |
 | `isProduction` | *Boolean* | `true`/`false` | Whether the server is used in production |
 
 # Server options
@@ -40,6 +43,8 @@ The global tool configuration settings live in `conf/config.json`. This file is 
 | `dbPort`* | *Number* | - | Port number the database is accessed at |
 | `dbUser` | *String* | - | Username for accessing the database |
 | `dbPass` | *String* | - | Password for the above user |
+| `dbReplicaset` | *Array* | - | A list of hosts and ports for the database to persist to |
+| `dbOptions` | *Object* | - | An object specifying custom options to be passed to the database driver. See the documentation for your chosen database for more (Mongoose options can be found [here](http://mongoosejs.com/docs/connections.html)). |
 
 # SMTP/Mail options
 For more on configuring a mail server, go to [this page](https://github.com/adaptlearning/adapt_authoring/wiki/Setting-up-SMTP).
