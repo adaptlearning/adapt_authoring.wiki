@@ -1,26 +1,29 @@
 ## Exporting Course Source Code
-For any course you have developed in the [Adapt Authoring Tool](https://github.com/adaptlearning/adapt_authoring/wiki) you can export the source code to a standalone [Adapt framework](https://github.com/adaptlearning/adapt_framework/wiki). This is ideal if you want to test out plug-ins that not yet available for the Authoring Tool or develop and test your own plug-ins.
+You can export the source code for any course you have developed in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki) for standalone development using the [Adapt framework's build tools](https://github.com/adaptlearning/adapt_framework/wiki/Compiling%2C-testing-and-deploying-your-Adapt-course). This is ideal if you want to test out plug-ins that aren't yet available for the authoring tool, or if you're developing your own plug-ins and want a more streamlined build process.
 
 ### Prerequisites
-Ensure that you have all the necessary [prerequisites](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework#1-install-prerequisites) installed.
+Ensure that you have all the necessary [prerequisites for the framework](https://github.com/adaptlearning/adapt_framework/wiki/Manual-installation-of-the-Adapt-framework#1-install-prerequisites) installed.
 
 ### Export the Course Source Code
-In the Authoring Tool open the course you wish to export by double-clicking it in the Dashboard.  Then click the "Export source code" option in the menu bar.
+In the authoring tool, open the course you wish to export by double-clicking it in the Dashboard.  Then click the "Export source code" option in the menu bar. The exported course source code will download to your computer as a ZIP file.
 
 ### Unzip the Course
-The exported course source code will download as a ZIP.  Use the program of your choice to extract the files into a folder for the course.
+Use the program of your choice to extract the files into a folder for the course.
 
 ### Install Dependencies
-Open a console interface (e.g. Git Bash, Terminal on OSX, Powershell or CMD.exe) and navigate to folder you extracted the files into. With the extracted folder as your current working directory, run the following command:     
-`npm install`
+Open a [command-line interface](https://github.com/adaptlearning/adapt_authoring/wiki/Just-Enough-Command-Line-for-Installing), navigate to the folder you extracted the course files into and run: 
+```
+npm install
+```
+This will install the required node modules for use by the framework's build tools.
 
 ### Build and run the course
-You can now build your standalone course by running the following command:   
-`grunt build`
 
-Start a server by running the following command:   
-`grunt server`
+The final step is to build your standalone course, and run a local web server for viewing it. To do this, run the following commands:
+```
+grunt build
+grunt server
+```
+This should open a new web page automatically. If not, point your browser to: [http://localhost:9001/](http://localhost:9001/).
 
-To view the course, open a browser to the following URL:
-[http://localhost:9001/](http://localhost:9001/)   
-To terminate the server, press ctrl+c . 
+*See [Compiling, testing and deploying your Adapt course](https://github.com/adaptlearning/adapt_framework/wiki/Compiling,-testing-and-deploying-your-Adapt-course) for more details on using Adapt's build tools.*  
