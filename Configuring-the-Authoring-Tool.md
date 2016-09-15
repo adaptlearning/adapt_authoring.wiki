@@ -49,6 +49,7 @@ For more on configuring a mail server, go to [this page](https://github.com/adap
 
 | Name | Type | Expected values | Description |
 | ---- | ---- | --------------- | ----------- |
+| `useSmtp` | *Boolean* | `true`/`false` | Whether an SMTP server should be used  |
 | `smtpService` | *String* | See [list of supported services](http://nodemailer.com/2-0-0-beta/setup-smtp/well-known-services/) | Name of the service to use for sending mail |
 | `smtpUsername` | *String* | - | Username for the SMTP service account |
 | `smtpPassword` | *String* | - | Password for the above |
