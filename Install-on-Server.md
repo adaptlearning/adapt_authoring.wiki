@@ -92,7 +92,7 @@ Including the `-g` tells npm to install the CLI globally. That means you will be
 
 <a href="http://docs.mongodb.org/manual/installation/#installation-guides" target="_blank">MongoDB Installation Guides</a>  
 >**Tip:**  
->System administrators might find <a href="" target="_blank">Robomongo</a> helpful. Adapt core developers have.
+>System administrators might find <a href="https://robomongo.org/" target="_blank">Robomongo</a> helpful. Adapt core developers have.
 
 ##<a name="2"></a>2. Clone the Adapt_Authoring Project
 
