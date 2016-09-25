@@ -48,8 +48,8 @@ Besides the `$ref`, your `properties.schema` file is otherwise a standard json s
 If you're new to `properties.schema` files, head over to our introductory [wiki page](https://github.com/adaptlearning/adapt_authoring/wiki/Properties-Schema) for an overview.
 
 See below for links to some examples of `properties.schema` files for core plugins: 
-- [Extension (Assessment)](https://github.com/adaptlearning/adapt-contrib-assessment/blob/develop/properties.schema)
-- [Theme (Vanilla)](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/develop/properties.schema)
+- [Extension (Assessment)](https://github.com/adaptlearning/adapt-contrib-assessment/blob/master/properties.schema)
+- [Theme (Vanilla)](https://github.com/adaptlearning/adapt-contrib-vanilla/blob/master/properties.schema)
 - [Component (Graphic)](https://github.com/adaptlearning/adapt-contrib-graphic/blob/master/properties.schema)
 
 # Publish a specific version of your plugin
