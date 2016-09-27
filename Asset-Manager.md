@@ -1,0 +1,1 @@
+[See Asset-Management](https://github.com/adaptlearning/adapt_authoring/wiki/Asset-Management)
