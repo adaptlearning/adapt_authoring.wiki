@@ -1,4 +1,3 @@
-## Exporting Course Source Code
 You can export the source code for any course you have developed in the [authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki) for standalone development using the [Adapt framework's build tools](https://github.com/adaptlearning/adapt_framework/wiki/Compiling%2C-testing-and-deploying-your-Adapt-course). This is ideal if you want to test out plug-ins that aren't yet available for the authoring tool, or if you're developing your own plug-ins and want a more streamlined build process.
 
 ### Prerequisites
