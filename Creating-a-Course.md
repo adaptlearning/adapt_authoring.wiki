@@ -1,5 +1,3 @@
-# Creating a Course
-
 ## The Dashboard
 When you first load up the authoring tool, you'll see the dashboard; a display showing every course that's been created. You can organise the view of courses using the onscreen filters and search controls. 
 
