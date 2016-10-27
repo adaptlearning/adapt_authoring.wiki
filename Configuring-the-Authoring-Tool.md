@@ -47,6 +47,8 @@ The global tool configuration settings live in `conf/config.json`. This file is 
 # SMTP/Mail options
 For more on configuring a mail server, go to [this page](https://github.com/adaptlearning/adapt_authoring/wiki/Setting-up-SMTP).
 
+**Note**: `rootUrl` is also required when sending out some emails. See [General options](#general-options) for more info.
+
 | Name | Type | Expected values | Description |
 | ---- | ---- | --------------- | ----------- |
 | `useSmtp` | *Boolean* | `true`/`false` | Whether an SMTP server should be used  |
