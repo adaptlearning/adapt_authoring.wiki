@@ -14,9 +14,9 @@ The global tool configuration settings live in `conf/config.json`. This file is 
 # General options
 | Name | Type | Expected values | Description |
 | ---- | ---- | --------------- | ----------- |
-| `root`* | *String* | - | Path to the server root |
+| `root`* | *String* | - | Path to the server root in the server file system |
 | `dataRoot`* | *String* | - | Path to the 'data' folder, relative to the server root |
-| `rootUrl` | *String* | - | URL of the authoring tool |
+| `rootUrl` | *String* | - | URL the authoring tool instance can be accessed at |
 | `buildServerStatusUrl` | *String* | - |  |
 | `sessionSecret`* | *String* | - | Session cookies are signed with this 'secret' to prevent tampering |
 | `outputPlugin`* | *String* | `adapt` | Which plugin to use for course output |
