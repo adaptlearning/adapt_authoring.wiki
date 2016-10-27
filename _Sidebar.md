@@ -2,7 +2,7 @@ For End Users
 -------------------
 ###Getting Started
 * [Installation](Installing-the-Authoring-Tool)  
-* [Configuration](Configuring-the-Authoring-Tool)  
+* [Configuring the tool](Configuring-the-Authoring-Tool)  
 * [Upgrading](Upgrading-the-Adapt-Authoring-Tool)
 * [FAQ](FAQ)
 
