@@ -10,16 +10,20 @@ In this step you will install the Heroku Toolbelt. This provides you access to t
 Download Heroku Toolbelt for...
 Once installed, you can use the heroku command from your command shell.
 Log in using the email address and password you used when creating your Heroku account:
-```
+
+```bash
 $ heroku login
 Enter your Heroku credentials.
 Email: zeke@example.com
 Password:
 ```
+
 Authenticating is required to allow both the heroku and git commands to operate.
 Before you continue, check that you have you have the prerequisites installed properly. Type each command below and make sure it displays the version you have installed. (Your versions might be different from the example.) If no version is returned, go back to the introduction of this tutorial and install the prerequisites.
 All of the following local setup will be required to complete the “Declare app dependencies” and subsequent steps.
 This tutorial will work for any version of Node greater than 4 or so - check that it’s there:
+
+```bash
 $ node -v
 v5.9.1
 npm is installed with Node, so check that it’s there. If you don’t have it, install a more recent version of Node:
@@ -28,25 +32,36 @@ $ npm -v
 Now check that you have git installed. If not, install it and test again.
 $ git --version
 git version 2.2.1
+```
 
 # Get the authoring tool code 
 In this step, you will prepare a simple application that can be deployed.
 Execute the following commands to clone the sample application:
+
+```bash
 $ git clone https://github.com/heroku/node-js-getting-started.git
 $ cd node-js-getting-started
+```
+
 You now have a functioning git repository that contains a simple application as well as a package.json file, which is used by Node’s dependency manager.
 
 # Deploy the Heroku app
 
 In this step you will deploy the app to Heroku.
 Create an app on Heroku, which prepares Heroku to receive your source code.
+
+```bash
 $ heroku create
 Creating sharp-rain-871... done, stack is cedar-14
 http://sharp-rain-871.herokuapp.com/ | https://git.heroku.com/sharp-rain-871.git
 Git remote heroku added
+```
+
 When you create an app, a git remote (called heroku) is also created and associated with your local git repository.
 Heroku generates a random name (in this case sharp-rain-871) for your app, or you can pass a parameter to specify your own app name.
 Now deploy your code:
+
+```bash
 $ git push heroku master
 Counting objects: 343, done.
 Delta compression using up to 4 threads.
@@ -85,6 +100,6 @@ To https://git.heroku.com/nameless-savannah-4829.git
  * [new branch]      master -> master
 The application is now deployed. Ensure that at least one instance of the app is running:
 $ heroku ps:scale web=1
+```
 
 # Install the authoring tool
-
