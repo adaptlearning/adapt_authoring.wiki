@@ -1,65 +1,73 @@
-Scaffold is used to build out all our main form editing pages. At the heart of it is Backbone Forms that enables us to use schemas to render forms with very little effort. Scaffold wraps around Backbone Forms and offers us an API that can enable fieldsets, custom views, custom fields, custom templates and custom validators. It also manages overlays opened during editing forms and pulls down new schemas when plugins are configured.
+The Scaffold module is the heart of all our editing pages, and allows us to render user-friendly HTML forms from JSON schemas with very little effort.
+
+Behind the scenes, Scaffold essentially provides a wrapper and Adapt-specific API for [Backbone Forms](https://github.com/powmedia/backbone-forms), which itself is a _flexible, customisable form framework for Backbone.js applications_. 
+
+With Scaffold, you get the following:
+- Fieldsets
+- Custom views
+- Custom fields
+- Custom templates
+- Custom validators
+
+Scaffold also manages overlays opened during editing forms and pulls down new schemas when plugins are configured.
 
 # API
 
-#### Origin.scaffold.buildForm(options)
+**Quick navigation**:
 
-This will build a form object that can be used to append and commit the Backbone Form object. To build a form:
+- [buildForm]()
+  - [Building a form]()
+  - [Committing and saving the form]()
+  - [Updating schema models]()
+- [addCustomField]()
+- [addCustomValidator]()
+- [addCustomTemplate]()
+- [getCurrentModel]()
+
+## Origin.scaffold
+
+A global Scaffold object is accessible throughout the lifespan of the application, and can be accessed from the `Origin` object.
+
+The following functions are members of this global object.
+
+### buildForm(options:Object)
+
+Builds a form object which can be used to append and commit the Backbone Form object. 
+
+#### Building a form
 
 ```
-var form = Origin.scaffold.buildForm({
-    model: contentObjectModel
-});
+// using all defaults
+var myForm = Origin.scaffold.buildForm({ model: contentObjectModel });
+```
+To use a different `schemaType` than the model's `_type` attribute, pass a `schemaType` attribute to the function:
+```
+var myForm = Origin.scaffold.buildForm({ model: contentObjectModel, schemaType: 'menuSchema' });
 ```
 
-If you would like a different schemaType from the ``_type`` attribute you can pass in a ``schemaType`` attribute when building a form.
+#### Committing and saving the form
 
+To save a form, call `commit()` on the form object returned by `Origin.scaffold.buildForm`. The commit function returns a list of errors (if there are any):
 ```
-var form = Origin.scaffold.buildForm({
-    model: contentObjectModel,
-    schemaType: 'menuSchema'
-});
-```
-
-#### Commiting and saving the form
-
-To save a form call ``commit()`` on the object returned from ``Origin.scaffold.buildForm``:
-
-```
-var myForm = Origin.scaffold.buildForm({
-    model: contentObjectModel
-});
-
-// Commit the code to the model and check for validation errors
 var errors = myForm.commit();
 
-if (errors) {
-    return;
-}
-
-contentObjectModel.save(null, {
-    error: function() {
-        // Error code here...
-    },
-    success: function() {
-        // Success code here...
-    }
-});
+if (errors) return console.error('There are errors');
 ```
 
 #### Updating schema models
 
-Schema models are cached in a collection on app initialize for speed. If you ever need to update the schema models trigger ``'scaffold:updateSchemas'``:
-
+Schema models are cached in a collection on app `initialize` for speed. If you ever need to update the schema models, use the event `scaffold:updateSchemas`:
 ```
 Origin.trigger('scaffold:updateSchemas', function() {
     // Callback function is called when new schemas have been fetched
 }, this); 
 ```
 
-#### Origin.scaffold.addCustomField(fieldName, view, overwrite)
+### addCustomField(fieldName:String, view:Backbone.View, overwrite:Boolean)
 
-To add a custom field pass in the fieldName and the view. This creates a custom view that whenever this field is present in a schema it will use this instead of a standard Backbone Form input. Passing in ``overwrite`` as a boolean will overwrite this custom view - this enables plugins to overwrite a core plugin custom view.
+To add a custom field, pass in the `fieldName` and the Backbone view. This creates a custom view which can be used by specifying its type in a schema. The `overwrite` parameter specifies that Scaffold should overwrite any existing views using this name.
+
+_**Tip**: When building a custom view it's advised to follow this template: [Backbone Forms Custom Editor](https://github.com/powmedia/backbone-forms#custom-editors)._
 
 ```
 Origin.scaffold.addCustomField('Asset:image', ScaffoldAssetView);
@@ -68,30 +76,31 @@ Origin.scaffold.addCustomField('Asset:image', ScaffoldAssetView);
 "inputType": "Asset:image"
 ```
 
-When building a custom view it's advised to follow this template: [Backbone Forms Custom Editor](https://github.com/powmedia/backbone-forms#custom-editors)
+### addCustomValidator(name, validatorMethod)
 
-#### Origin.scaffold.addCustomValidator(name, validatorMethod)
+Validators are used to ensure that a value for an input is within expected parameters. 
 
-To add a custom validator pass in the name of the validator and the function you would like to validate the form input field. Scaffold and Backbone Forms use an array of validators so it's possible to have multiple validators on one input field.
+To add a custom validator, pass in the name of the validator and the function you would like to use to validate the form input field. 
+
+Scaffold and Backbone Forms use an array of validators, so it's possible to have multiple validators for one input field.
 
 ```
 Origin.scaffold.addCustomValidator('titleLength', function(value, formValues) {
-    var err = {
+  if (value.length < 3) {
+    return {
         type: 'title',
         message: 'Titles must be at least 3 characters long'
     };
-
-    if (value.length < 3) return err;
+  };
 });
 
 // Schema property
-"validators": ["titleLength", "required"]
-// Required here is a default validator provided by Backbone Forms
+"validators": ["titleLength"]
 ```
 
-#### Origin.scaffold.addCustomTemplate(templateName, template, overwrite)
+### addCustomTemplate(templateName:String, template, overwrite:Boolean)
 
-Sometimes you might want to use a different template without a new view. This is useful when using HTML input types like password or number.
+Sometimes you might want to use a different template without a new view. This is useful when using HTML input types such as password or number.
 
 ```
 Origin.scaffold.addCustomTemplate('inputPassword', Handlebars.templates['inputPassword']);
@@ -100,12 +109,11 @@ Origin.scaffold.addCustomTemplate('inputPassword', Handlebars.templates['inputPa
 "template": "inputPassword" 
 ```
 
-#### Origin.scaffold.getCurrentModel
+### getCurrentModel
 
-Use this method to return the current model being edited in Backbone Forms. This is useful if you want attributes like the _courseId or _parentId of the current model.
+Use this method to return the current model being edited in Backbone Forms.
 
 ```
 var currentModel = Origin.scaffold.getCurrentModel();
 console.log(currentModel.get('_parentId'));
 ```
-
