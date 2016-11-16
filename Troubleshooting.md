@@ -19,9 +19,9 @@ See our [page on accessing the database](Accessing-the-database) for more inform
 ---
 #### How do I change my password?
 
-You can change the password for your account from *within* the tool by clicking on your e-mail address in the top navigation. This will bring up your user page, which contains a form for changing passwords.
+**If you're able to access the tool**, you can change the password for your account by clicking on your e-mail address in the top navigation. This will bring up your user profile page, which contains a form for changing passwords.
 
-If you can't access the tool, you'll need to edit the document for your user in the database. For steps on doing this, have a look at our [page on accessing the database](Accessing-the-database).
+**If you can't access the tool**, you'll need to edit the document for your user in the database. For steps on doing this, have a look at our [page on accessing the database](Accessing-the-database).
 
 Once you're able to successfully connect to the database, you'll need to do the following:
 
