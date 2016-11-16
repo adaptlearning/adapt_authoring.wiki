@@ -26,7 +26,8 @@ See our [page on accessing the database](Accessing-the-database) for more inform
 1. Connect to the database (see our [page on accessing the database](Accessing-the-database) for steps on doing this).
 1. Access the `users` collection.
 1. Find the document for your user.
-1. Generate a new password hash.<br>_**N.B.** In the interests of security, we only store hashed representations of user passwords version (see [this Wikipedia article](https://en.wikipedia.org/wiki/Cryptographic_hash_function#Password_verification) for some background reading), so to successfully change a password manually, you'll have to generate said hash yourself. Have a look at [this page]() for steps on how to do this (once you have the generated value, this can then be added directly to your user document)._
+1. Generate a new password hash (for steps on how to do this, have a look at [this page](https://github.com/adaptlearning/adapt_authoring/wiki/Generating-a-hashed-password-manually)). <br>_**N.B.** in the interests of security, we only store hashed representations of user passwords (see [this Wikipedia article](https://en.wikipedia.org/wiki/Cryptographic_hash_function#Password_verification) for some background reading)._ 
+1. Add the generated value to your user document.
 
 <div float align=right><a href="#top">Back to Top</a></div>
 ---
