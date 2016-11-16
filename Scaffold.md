@@ -15,14 +15,14 @@ Scaffold also manages overlays opened during editing forms and pulls down new sc
 
 **Quick navigation**:
 
-- [buildForm]()
-  - [Building a form]()
-  - [Committing and saving the form]()
-  - [Updating schema models]()
-- [addCustomField]()
-- [addCustomValidator]()
-- [addCustomTemplate]()
-- [getCurrentModel]()
+- [buildForm](#buildform)
+  - [Building a form](#building-a-form)
+  - [Committing and saving the form](#committing-and-saving-the-form)
+  - [Updating schema models](#updating-schema-models)
+- [addCustomField](#addcustomvalidator)
+- [addCustomValidator](#addCustomValidator)
+- [addCustomTemplate](#addcustomtemplate)
+- [getCurrentModel](#getcurrentmodel)
 
 ## Origin.scaffold
 
@@ -31,6 +31,7 @@ A global Scaffold object is accessible throughout the lifespan of the applicatio
 The following functions are members of this global object.
 
 ### buildForm(options:Object)
+<a name="buildForm"></a>
 
 Builds a form object which can be used to append and commit the Backbone Form object. 
 
@@ -64,6 +65,7 @@ Origin.trigger('scaffold:updateSchemas', function() {
 ```
 
 ### addCustomField(fieldName:String, view:Backbone.View, overwrite:Boolean)
+<a name="addCustomField"></a>
 
 To add a custom field, pass in the `fieldName` and the Backbone view. This creates a custom view which can be used by specifying its type in a schema. The `overwrite` parameter specifies that Scaffold should overwrite any existing views using this name.
 
@@ -77,6 +79,7 @@ Origin.scaffold.addCustomField('Asset:image', ScaffoldAssetView);
 ```
 
 ### addCustomValidator(name, validatorMethod)
+<a name="addCustomValidator"></a>
 
 Validators are used to ensure that a value for an input is within expected parameters. 
 
@@ -99,6 +102,7 @@ Origin.scaffold.addCustomValidator('titleLength', function(value, formValues) {
 ```
 
 ### addCustomTemplate(templateName:String, template, overwrite:Boolean)
+<a name="addCustomTemplate"></a>
 
 Sometimes you might want to use a different template without a new view. This is useful when using HTML input types such as password or number.
 
