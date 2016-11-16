@@ -21,10 +21,9 @@ See our [page on accessing the database](Accessing-the-database) for more inform
 
 **If you're able to access the tool**, you can change the password for your account by clicking on your e-mail address in the top navigation. This will bring up your user profile page, which contains a form for changing passwords.
 
-**If you can't access the tool**, you'll need to edit the document for your user in the database. For steps on doing this, have a look at our [page on accessing the database](Accessing-the-database).
+**If you can't access the tool**, you'll need to modify the database directly (_**Warning:** requires the command line_):
 
-Once you're able to successfully connect to the database, you'll need to do the following:
-
+1. Connect to the database (see our [page on accessing the database](Accessing-the-database) for steps on doing this).
 1. Access the `users` collection.
 1. Find the document for your user.
 1. Generate a new password hash.<br>_**N.B.** In the interests of security, we only store hashed representations of user passwords version (see [this Wikipedia article](https://en.wikipedia.org/wiki/Cryptographic_hash_function#Password_verification) for some background reading), so to successfully change a password manually, you'll have to generate said hash yourself. Have a look at [this page]() for steps on how to do this (once you have the generated value, this can then be added directly to your user document)._
