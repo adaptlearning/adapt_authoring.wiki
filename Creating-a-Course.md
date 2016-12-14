@@ -126,7 +126,7 @@ As the course runs on a simple web server, there is no cross-session tracking (a
 
 This function builds your course, and packages it as a zip file to download to your computer. 
 
-If you've enabled the Spoor extension, the downloaded package will be SCORM-compliant, and ready for uploading to your LMS of choice.
+If you've enabled the [Spoor extension](https://github.com/adaptlearning/adapt-contrib-spoor), the downloaded package will be SCORM-compliant, and ready for uploading to your LMS of choice.
 
 ### Export source code
 
