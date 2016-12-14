@@ -1,9 +1,9 @@
 When you're ready to view your course, there are a few different functions available (found at the top of the editor's sidebar).
 
 ## Preview
-Loads your course in a new window for you to view.
+Loads a fully functioning preview of your course in a new window.
 
-As the course uses a simple web server, there is no cross-session tracking (although you will get single session progress tracking). 
+As the course runs on a simple web server, there is no cross-session tracking (although you will get single session progress tracking). You will need to download your published course (see below) to fully test tracking.
 
 ## Publish (download)
 
