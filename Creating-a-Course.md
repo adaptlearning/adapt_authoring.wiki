@@ -1,73 +1,139 @@
-## The Dashboard
+### Preliminary reading
+
+Before you start to create content, it may be useful to have a read of our [**Framework in five minutes**](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes) page over in the **adapt_framework** wiki, as it gives a nice introduction to the structure of Adapt's output content (be aware that some of the content in that page is geared towards framework developers, so won't be relevant to you as an authoring tool user).
+
+If you haven't already, you might want to take a quick look at the [Adapt showcase](https://www.adaptlearning.org/index.php/adapt-showcase/) to get a feel of how Adapt content is structured (the [Adapt 2.0 Demo](https://community.adaptlearning.org/demo2/index.html) will be particularly useful, as it only contains the open-source plugins).
+
+***
+
+### Quick navigation
+
+- [Adding a course]()
+- [Editing course settings]()
+- [Editing course content]()
+- [Applying a theme]()
+- [Applying a menu]()
+- [Configuring extensions]()
+- [Viewing your course]()
+
+***
+
+## Adding a course
+
 When you first load up the authoring tool, you'll see the dashboard; a display showing every course that's been created. You can organise the view of courses using the onscreen filters and search controls. 
 
-Also notice the button to create a new course in the dashboard's sidebar.
+**Shared courses**: the default view ("My courses") will only show the courses which you have created yourself. To view any shared courses, you must click the link in the sidebar. To make a course you've authored yourself viewable in this section, you must enable the relevant option in the course's "Configuration setting" page.
 
-##### Shared courses
-The shared courses section will give you a list of courses others have created and shared within the system. In addition to being able to view these courses, you can also edit them (depending on your user account privileges). 
+To begin, click the "Add new course" button on the dashboard, give the course a title and description, choose who it should be visible to, and give it any appropriate tags (these details can be edited after the course has been created).
 
-To make a course you've authored yourself viewable in this section, you must enable the relevant configuration setting.
+Once the course has been created, it should show up on the dashboard. Double click the course, or click the gear icon and then choose "Edit". This will take you into the course editor.
 
-### Adding a Course
-To begin, click the "Add new course" button on the dashboard. 
+## Editing course content
 
-##### Course Details
-Give the course a title and description, choose who it should be visible to, and give it any appropriate tags. These details can be edited after the course has been created.
+Once in the course editor, there are two things to notice: the sidebar at the left of the screen gives you access to many top-level configuration pages ("Configuration settings" and a "Menu picker" for example) -- these are explained later, and the panel in the middle -- this is the main content area.
 
-Once the course has been created, it should show up on the dashboard. Double click the course, or click the gear icon and then choose "Edit".
+### General information
 
-### Editing Course Details
+#### Content objects
 
-##### Course Settings
-Each course has several different types of settings. They can be found under the Global Settings heading on the sidebar on the main editor page.
+This information applies to the courses on the dashboard, pages and sub-menus in the menu editor, and all content objects in the page editor:
+- Objects are draggable, to allow you to easily reposition them at will
+- Objects have an 'actions' menu, which allows you to edit, copy, copy ID and delete 
+- Objects can also be deleted using the trash icon to the right
 
-* Project settings: contains the same settings used when creating the course.
+#### Forms
 
-* Configuration settings: contains course-wide settings such as language, the weighting of each question and accessibility settings.
+You'll find that most of the editor 'form' screens follow the same layout: left sidebar with save button and filters, and the main form area in the middle.
 
-* Theme settings: contains the available themes for the course and allows one to be chosen.
+The sidebar filters allow you to hide groups of options in the current page, which is very handy for the longer pages! By default, all options are shown.
 
-* Manage extensions: contains a list of all the extensions available in the builder and allows them to be turned on or off for this course.
+##### Saving 
+Make sure you use the save button frequently to ensure you don't lose any changes!
 
-There are also buttons to preview the course in the browser, and to publish the course to a .zip folder.
+##### Common fields
+- **Display-title/title**: The display title is that which is shown in the page, while the title is only shown in the Page-level progress extension's drawer.
+- **Body**: Text usually shown below the title.
+- **Instruction**: Instruction text for the current object (shown with the body text).
+- **Classes**: adds CSS classes to the object -- handy if you want to add custom CSS to a single object.
+- **Is this optional?**: Whether the object should be tracked towards completion.
+- **Is this available?**: Whether the object should be displayed.
 
-Add a sub menu to the course by clicking the "Add sub menu" button. sub menus in this column will appear on the main page. There can be any number of sub menus, and sub menus can also be contained in other sub menus. Edit the sub menus by clicking the gear icon, then clicking "Edit". It contains the following settings:
+### Menu Editor
 
-##### Sub menu/Page Settings
+The first page you'll come to upon opening a course for editing is the menu editor. The menu editor shows you the top-level structure of your course. The only content items that will appear here are **pages** and **sub-menus**. 
 
-* Page Title: use this to set the name of the sub menu/page in the editor.
+If you add a sub-menu and single-click on it, you'll notice that an extra column is added to the right. Each column represents a single 'menu' screen, with the top-level items arranged to the far left, with child items to the immediate right, and so on. There can be any number of sub-menus, and sub-menus can also be contained in other sub-menus, allowing you to create complex content hierarchies.
 
-* Display Title: use this to give the sub menu/page a title that will be displayed on the actual site.
+**Page/sub-menu settings**: Once you've created a page or sub-menu, you can access its settings by clicking "Edit" in its cog menu. 
 
-* Page body: use this to give a description of the sub menu/page.
+### Page Editor
 
-* Graphic Alt: use this to provide alt text if the image doesn't load.
+Double-clicking on any of your pages will take you to the page editor screen, which gives you a visual 'wireframe' view of the page's structure.
 
-* Graphic Src: use this to set the image that will be displayed for this sub menu/page.
+#### Adding content objects
 
-* Link Text: use this to set the text on the button to enter this sub menu/page.
+If you're editing a new page, you'll find yourself with a single empty article with an empty block. If you try to preview now, you'll be given an error, as **the tool won't let you publish a course with empty blocks**.
 
-* Classes: use this to add CSS classes to this sub menu/page.
+Add a new component to your empty block using the "Add component" button. A sidebar will appear which allows you to select the type of component, as well as it's position within the block (i.e. left/right/full-width). Blocks can take either one full-width component, or two half-width components (one to the left and one to the right). 
 
-* Duration: use this to set how long this sub menu/page should take to complete. If left empty, no duration tag will show.
+Once added, edit your new component by double clicking on it or by selecting "Edit" from the the cog menu. Feel free to add more articles and blocks using the relevant controls.
 
-Click "Save" in the sidebar to return to the course editor. Click the sub menu once to open it, then either add another sub menu by repeating the instructions above, or add a page by clicking "Add page" in the second column. A sub menu can contain any number of sub menus or pages. The page can be edited in the same way as a sub menu as they share the settings above.
+Once the course contains at least one page with one component, you can preview it using the sidebar button.
 
-### Adding Content to the Course
-Once a page has been created, content may be added to it. To do this, double click on the page. A page must contain at least one article, block and component. Start by clicking "Add article". The article can be edited by double clicking on it or by clicking the gear icon, then "Edit". It contains the following settings:
+#### Moving/deleting content objects
 
-* Title: use this to set the name of the article/block in the editor.
+You can change the layout (i.e. left/right/full-width) of any component in your page using the layout arrows next to the component's settings cog. Certain actions may be unavailable if you have another component in the current block (e.g. you won't be able to change a component to full-width if there are two components in the block).
 
-* Display Title: use this to give an article/block a name that will be displayed on the actual site.
+If you want to move a content object to a different position in the page, you can simply drag and drop. Make sure you grab the top of the content object (i.e. where it's title is) -- the cursor will change to let you know you're in the right place.
 
-* Classes: use this to add CSS classes to this article/block.
+If you want to get rid of any content object, you can use either its trash icon, or by the "Delete" option in its settings/cog menu. Be aware that any child objects will also be deleted, so make sure you move out everything you want to keep before you do this!
 
-* Body Text: use this to give a description of the article/block.
+## Editing course settings
 
-Blocks share the same properties as articles. When the article has been created, add a block by clicking "Add block" and edit its settings.
+Each course has several different types of settings.
 
-Next, a component must be added to the block. A block can take either one full-width component, or two half-width components (one to the left and one to the right). Click the "Add component" button, select the component you want, then select its size/position and click "Save" in the sidebar.
+* **Project settings**: contains the same settings used when creating the course, and groups content-based options, such as global button labels.
 
-Edit the component by double clicking on it or by selecting the gear icon, then clicking "Edit". Components share the same general properties as articles and blocks, but also have a "Component properties" sub menu that contains properties unique to each component type.
+* **Configuration settings**: contains course-wide configuration options such as the default language, the 'weighting' of each question in the greater score progress and accessibility settings.
 
-Once the course contains at least one page with one component, it can be previewed from the sidebar.
+Head over to [this page](Configuration-settings) for more detailed information about these two pages.
+
+## Applying a theme
+
+To apply a theme to your course, you just need to go to the "Theme picker" page, choose your theme by clicking on it, and clicking save.
+
+## Applying a menu
+
+Setting the menu for your course is identical to applying a theme.
+
+## Configuring extensions
+
+By default, no extensions will be enabled for your course. To add extensions, you must go to the "Manage extensions" page in the main editor sidebar.
+
+Here you will be presented a list of the extensions you have installed, along with a brief description of what they do, and an "Add" button, which is used to add them to your course. When you add an extension to your course, it will be moved to the section at the top of the page entitled "Enabled extensions". You will notice you now have the option to "Remove" it.
+
+## Viewing your course
+
+When you're ready to view your course, there are a few different functions available (found at the top of the editor's sidebar).
+
+### Preview
+Loads a fully functioning preview of your course in a new window.
+
+As the course runs on a simple web server, there is no cross-session tracking (although you will get single session progress tracking). You will need to download your published course (see below) to fully test tracking.
+
+### Publish (download)
+
+This function builds your course, and packages it as a zip file to download to your computer. 
+
+If you've enabled the Spoor extension, the downloaded package will be SCORM-compliant, and ready for uploading to your LMS of choice.
+
+### Export source code
+
+You can also export a complete copy of all source code for your course. See [this page](https://github.com/adaptlearning/adapt_authoring/wiki/Exporting-Course-Source-Code) for more information.
+
+*** 
+
+## Further reading
+
+- Asset management
+- Plugin management
