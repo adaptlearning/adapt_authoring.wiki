@@ -8,13 +8,14 @@ If you haven't already, you might want to take a quick look at the [Adapt showca
 
 ### Quick navigation
 
-- [Adding a course]()
-- [Editing course settings]()
-- [Editing course content]()
-- [Applying a theme]()
-- [Applying a menu]()
-- [Configuring extensions]()
-- [Viewing your course]()
+- [Adding a course](#adding-a-course)
+- [Editing course content](#editing-course-content)
+- [Editing course settings](#editing-course-settings)
+- [Applying a theme](#applying-a-theme)
+- [Applying a menu](#applying-a-menu)
+- [Configuring extensions](#configuring-extensions)
+- [Viewing your course](#viewing-your-course)
+- [Further reading](#further-reading)
 
 ***
 
@@ -135,5 +136,6 @@ You can also export a complete copy of all source code for your course. See [thi
 
 ## Further reading
 
-- Asset management
-- Plugin management
+- [Asset management](Asset-Management)
+- [Plugin management](Plugin-Management)
+- [FAQ](FAQ)
