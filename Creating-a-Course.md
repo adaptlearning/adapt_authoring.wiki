@@ -120,7 +120,13 @@ When you're ready to view your course, there are a few different functions avail
 ### Preview
 Loads a fully functioning preview of your course in a new window.
 
-As the course runs on a simple web server, there is no cross-session tracking (although you will get single session progress tracking). You will need to download your published course (see below) to fully test tracking.
+As the course runs on a simple web server, there is no cross-session tracking (although you will get single session progress tracking). To fully test tracking, you need to either download a published version of your course, or use the `scorm_test_harness.html` file (see **Advanced use**).
+
+#### Advanced use
+
+If you have the [Spoor extension](https://github.com/adaptlearning/adapt-contrib-spoor) enabled, you can use a file called `scorm_test_harness.html` which uses browser cookies to allow you to test LMS specified behaviour outside of an LMS environment.
+
+To do this, you must add `scorm_test_harness.html` to the end of the preview URL in your browser's address bar and load the new page.
 
 ### Publish (download)
 
