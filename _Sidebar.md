@@ -11,6 +11,7 @@ For End Users
 * [Configuration Settings](Configuration-settings)
 * [Asset Management](Asset-Management)
 * [Plug-in Management](Plugin-Management)
+* [Viewing & Downloading courses](Viewing-&-Downloading-courses)
 * [Exporting Course Source Code](https://github.com/adaptlearning/adapt_authoring/wiki/Exporting-Course-Source-Code)
 
 ###Plug-ins
