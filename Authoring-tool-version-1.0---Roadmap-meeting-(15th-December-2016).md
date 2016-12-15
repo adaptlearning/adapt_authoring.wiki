@@ -1,5 +1,3 @@
-#Authoring tool version 1.0 - Roadmap meeting
-
 Chair: Peter Smith (PS)
 
 Attendees: Tom Taylor (TT), Dan Grey (DG), Thomas Berger (TB), Aniket Dharia (A), Simon Date (SD), Tom Greenfield (TG), Brian Quinn (BQ)
