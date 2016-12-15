@@ -31,7 +31,7 @@ For Developers
 ### Frontend app
 * [The Frontend](The-Frontend)
 
-<br>**Core**
+**Core**
 * [Core Events](Core-Events)
 * [Modal](Modal)
 * [Router](Router)
