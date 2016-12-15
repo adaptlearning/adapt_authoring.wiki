@@ -146,6 +146,6 @@ permissions.hasPermission(userid, 'actionType', permissions.buildResourceString(
 
 The rest module is used to attach routes to the rest api. This is how other components should typically add a service for the Backbone app. When adding a route, '/project/users' for example, the rest module will prepend the current api url to the route, so the actual endpoint will be 'http://hostname/api/project/users'. 
 
-### <a name="tagging"></a> Tagging (not yet implemented)
+### <a name="tagging"></a> Tagging
 
 Tagging gives us a way of grouping various resources together. This can be used to facilitate searching, but we also envision that grouping together users and setting permissions for those groupings will also be possible. We envision that entities are linked to tags with a resource string identical to those used in the policy statements used by the permissions module.
