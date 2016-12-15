@@ -43,9 +43,9 @@ For Developers
 &nbsp;&nbsp;&nbsp;**Sub-modules**
 * [Global Menu](GlobalMenu)
 * [Context Menu](Context-Menu)
-* [Asset Management](Asset-Manager)
-* [Plugin Management](Plugin-Manager)
-* [User Management](User-Manager)
+* [Asset Management](Asset-Management-API)
+* [Plugin Management](Plugin-Management-API)
+* [User Management](User-Management-API)
 * [Notify](Notify)
 
 ### Backend server
