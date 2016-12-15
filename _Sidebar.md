@@ -35,16 +35,17 @@ For Developers
 * [Core Events](Core-Events)
 * [Modal](Modal)
 * [Router](Router)
-
 * [Scaffold](Scaffold)
-* [Asset Manager](Asset-Manager)
-* [Plugin Manager](Plugin-Manager)
-* [User Manager](User-Manager)
-* [Context Menu](Context-Menu)
 * [Location](Location)
 * [Navigation](Navigation)
 * [Sidebar](Sidebar)
+
+&nbsp;&nbsp;&nbsp;**Sub-modules**
 * [Global Menu](GlobalMenu)
+* [Context Menu](Context-Menu)
+* [Asset Management](Asset-Manager)
+* [Plugin Management](Plugin-Manager)
+* [User Management](User-Manager)
 * [Notify](Notify)
 * [Mailer](Mailer)
 
