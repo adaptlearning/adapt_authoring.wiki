@@ -80,40 +80,17 @@ filestorage.getStorage('localfs', function (error, localfs) {
 });
 ```
 
-A filestorage plugin should return valid stream objects from the `createWriteStream` and `createReadStream` methods, or at least on object which conforms to the [nodejs stream object interface](http://nodejs.org/api/stream.html)
+A filestorage plugin should return valid stream objects from the `createWriteStream` and `createReadStream` methods, or at least an object which conforms to the [nodejs stream object interface](http://nodejs.org/api/stream.html)
 
-### <a name="content"></a>Content (not yet implemented)
+### <a name="content"></a>Content
 
-Content plugins represent the kind of content objects that can be added to an Adapt project. The interface for this module is not yet defined, but is expected to be tightly coupled to the architecture of the output framework. There are some things that can be said about how this is expected to work, however. 
+Content plugins represent not only the content object types found in the framework (Content Object, Article, Block, Config etc.), but also some data-types that are used internally to the system such as tags and clipboard data. 
 
-Several of the Adapt content types will be bundled with the MVP (Minimal Viable Product) of the Authoring Tool. These will include Navigation components and some Content components, such as mcq (multichoice quiz), text, graphic and a number of others. These components will largely be concerned with behaviour after a project has been published, but there a `config.json` file is required to define how the component behaves in the context of the Authoring Tool. This file will be schema-like, listing the attributes of the component, for example:
+### <a name="output"></a> Output
 
-```
-// a graphic component
-{
- ...
-  "editableAttributes" : {
-    "name": "String",
-    "width": "Number",
-    "height": "Number"
-    ...
-  },
-  "customEditor" : "GraphicEditor.js"
- ...
-}
-```
+Output plugins are used to allow exporting or importing of content in popular formats. The most common output, and the first plugin, will of course be the Adapt Output Framework, but we forsee the possibility of other output plugins, such as export to word doc, pdf, or plaintext.
 
-The Authoring Tool will provide default UI editor components for editing common attribute types, such as Strings and Numbers, but it is also expected that a component plugin can provide it's own custom editor implementation which should inherit from the standard UIEditor implementation of the Authoring Tool. 
-
-### <a name="output"></a> Output (not yet implemented)
-
-Output plugins are used to allow exporting or importing of content in popular formats. The most common output, and the first plugin, will of course be the Adapt Output Framework, but we forsee the possibility of other output plugins, such as export to word doc, pdf, or plaintext as well as a format compatible with the Learning Pool mobile apps.
-
-It is expected that this interface will have two important methods "Publish" and "Import" that should be implemented in all output plugins. In the case of the Adapt Output plugin, "Publish" will allow a user to download a zipped package compatible with most major LMSs or to preview their work live in the browser.
-
-### <a name="workflow"></a> Workflow (not yet implemented)
-
-Workflow plugins will provide a framework for organising tasks around a project within the Authoring Tool. 
+The interface so far consists of two important methods "Publish" and "Export" that should be implemented in all output plugins. In the case of the Adapt Output plugin, "Publish" allows users to download a zipped package compatible with most major LMSes or to preview their work live in the browser, while "Export" allows users to download a zip containing all source code for a course, thus allowing standalone development using Adapt's [command-line tools](https://github.com/adaptlearning/adapt_authoring/wiki/Exporting-Course-Source-Code). 
 
 ## <a name="primarySubsystems"></a> Primary Subsystems
 
@@ -121,17 +98,17 @@ Workflow plugins will provide a framework for organising tasks around a project 
 
 Users, tenants and permissions are closely related, in that each user (with the exception of super admin) belongs exclusively to a tenant. Users are uniquely identified by email. In future, we may allow users to jump between tenants in an [mnet](http://docs.moodle.org/22/en/MNet) like manner. The usermanager is mainly responsible for user CRUD, and also exposes serialize/deserialize methods to be used by passportjs for managing authenticated user sessions.
 
-New users should not generally be created by using the methods of this module directly, but should be created using an authentication plugin instead. These plugins should take care of mapping a user to a tenant and may also perform other necessary tasks. The present user schema in `lib/dml/schema/User.schema` is quite sparse in terms of attributes, further fields may be added to this schema, but we might also consider using a UserProfile.schema.
+New users should not generally be created by using the methods of this module directly, but should be created using an authentication plugin instead. These plugins should take care of mapping a user to a tenant and may also perform other necessary tasks.
 
 ### <a name="tenantManager"></a> TenantManager
 
 Tenants are groupings of entities and are separated from each-other via the use of an individual database per tenant. When a user logs in to the system, their email is checked against the global user collection, their tenant is determined and their tenant information is saved in the session, which is used by the database module to determine the context in which queries are made. Further information on the multi-tenancy approach can be found [here](https://github.com/adaptlearning/documentation/blob/master/02_authoring_tool/05_architecture/multitenancy.md). Presently this subsystem is really only used for CRUD. REST api routes may be added here in future.
 
-### <a name="contentManager"></a> ContentManager (partially implemented)
+### <a name="contentManager"></a> ContentManager
 
-The ContentManager module should be used for CRUD of courses and course content. Presently, it scans the `lib/contentSchema` directory during startup, and adds the schema it finds there to the database. The module adds routes to the REST api for CRUD of these schemas.
+The ContentManager module should be used for CRUD of courses and course content. Presently, it scans the for content schemas (`plugins/content`) during startup, and adds the schema it finds there to the database. The module adds routes to the REST api for CRUD of these schemas.
 
-Adding a new content type is as simple as adding a new schema to the `lib/contentSchema` directory and restarting the app. For example, I might add a schema for managing `foo` objects:
+Adding a new content type is as simple as adding a new schema to the above directory and restarting the app. For example, I might add a schema for managing `foo` objects:
 
 ````
 # foo schema
@@ -149,18 +126,18 @@ Adding a new content type is as simple as adding a new schema to the `lib/conten
 }
 ````
 
-A client can then create a new foo with a `PUT` request to http://hostname/api/foo with an appropriate json payload. You can retrieve a single foo with a `GET` request to http://hostname/api/foo/id or retrieve all foos with a `GET` request to http://hostname/api/foos. Updates and deletes are achieved with requests to http://hostname/api/foo/id using `POST` and `DELETE` respectively.
+A client can then create a new foo with a `POST` request to http://hostname/api/content/foo with an appropriate json payload. You can retrieve a single foo with a `GET` request to http://hostname/api/content/foo/id or retrieve all foos with a `GET` request to http://hostname/api/content/foos. Updates and deletes are achieved with requests to http://hostname/api/foo/id using `PUT` and `DELETE` respectively.
 
 ### <a name="permissions"></a> Permissions
 
-Permissions are used to allow/deny a user certain actions in relation to a resource or a tenant. Permissions are described in policy documents that look very like Amazon's [Access Policy Language](http://docs.aws.amazon.com/AmazonS3/latest/dev/AccessPolicyLanguage_KeyConcepts.html). A broad phase permission assessment is made when a request is made to a particular URL, but router functions may also use the permissions module to do more fine grained checking.
+Permissions are used to allow/deny a user certain actions in relation to a resource or a tenant. Permissions are described in policy documents that look very like Amazon's [Access Policy Language](http://docs.aws.amazon.com/AmazonS3/latest/dev/AccessPolicyLanguage_KeyConcepts.html). A broad-phase permission assessment is made when a request is made to a particular URL, but router functions may also use the permissions module to do more fine grained checking.
 
 The permissions module contains a middleware function to determine if the currently authenticated user has access to a particular resource. The resource is inferred from the URL and the action is inferred from the HTTP method. If the user does not have the required access, a 403 Forbidden response results. 
 
-Finer grained checking can be performed by requiring the permissions module and using the `hasPermission` method:
+Finer-grained checking can be performed by requiring the permissions module and using the `hasPermission` method:
 
 ````
-permissions.hasPermission(userid, 'actionType', permissions.buildResourceString(tenantid, '/api/projects'), function (error, allowed) {
+permissions.hasPermission(userid, 'actionType', permissions.buildResourceString(tenantid,'/api/projects'), function (error, allowed) {
   // do something if allowed is true
 });
 ````
