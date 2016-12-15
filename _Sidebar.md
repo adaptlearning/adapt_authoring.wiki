@@ -24,33 +24,36 @@ For End Users
 For Developers
 --------------
 * [Developer's Install](Developer's-Install)
-* [The Node App](The-Node-App)
-* [Backend Overview](Backend-Overview)
-* [The Frontend](The-Frontend)
-* [The `lib` Folder](the-lib-folder)
 * [Application Module Architecture](Application-Module-Architecture)
 * [Web Security Audit](Web-Security-Audit)  
 * [Properties Schema](Properties-Schema)
 
-###API
-&nbsp;&nbsp;&nbsp;**Core**
+### Frontend app
+* [The Frontend](The-Frontend)
+
+<br>**Core**
 * [Core Events](Core-Events)
 * [Modal](Modal)
 * [Router](Router)
+
 * [Scaffold](Scaffold)
-
-&nbsp;&nbsp;&nbsp;**Submodules**
 * [Asset Manager](Asset-Manager)
+* [Plugin Manager](Plugin-Manager)
+* [User Manager](User-Manager)
 * [Context Menu](Context-Menu)
-* [Global Menu](GlobalMenu)
 * [Location](Location)
-* [Mailer](Mailer)
 * [Navigation](Navigation)
-* [Notify](Notify)
-* [Plug-in Manager](Plugin-Manager)
 * [Sidebar](Sidebar)
+* [Global Menu](GlobalMenu)
+* [Notify](Notify)
+* [Mailer](Mailer)
 
-###Developing Plug-ins
+### Backend server
+* [The Node App](The-Node-App)
+* [Backend Overview](Backend-Overview)
+* [The `lib` Folder](the-lib-folder)
+
+### Developing Plug-ins
 * [Plug-in Compatibility](Plugin-Compatibility)
 * [Developer's Guide: Components](https://github.com/adaptlearning/adapt_framework/wiki/Developers-guide:-components)
 * [Developer's Guide: Themes](https://github.com/adaptlearning/adapt_framework/wiki/Developers-Guide:-Theme)
