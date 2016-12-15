@@ -47,12 +47,14 @@ For Developers
 * [Plugin Management](Plugin-Manager)
 * [User Management](User-Manager)
 * [Notify](Notify)
-* [Mailer](Mailer)
 
 ### Backend server
 * [The Node App](The-Node-App)
 * [Backend Overview](Backend-Overview)
 * [The `lib` Folder](the-lib-folder)
+
+&nbsp;&nbsp;&nbsp;**Sub-modules**
+* [Mailer](Mailer)
 
 ### Developing Plug-ins
 * [Plug-in Compatibility](Plugin-Compatibility)
