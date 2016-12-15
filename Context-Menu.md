@@ -1,66 +1,55 @@
-## Description
+The Context Menu module adds the ability to attach an in-situe pop-up menu with a list of arbitrary commands to the different content types (course, menu, page, article, block, component).
 
-The Context Menu module enables the user to access commands on an object, by clicking the 'cog' icon.
+For ease of use, the module is accessible from the 'Origin' object.
 
-## API
+### Adding items
 
-``Origin.contextMenu.addItem([contextMenuType], [options])`` - Adds an item to the Context Menu. The options argument can either be an object or an array of objects to set multiple Context Menu items.
+The `addItem` function is used to add further commands to the list, and expects to be passed a `[TYPE]` (string), which can be any of: `course`, `menu`, `page`, `article`, `block`, `component`, and `[OPTIONS]` (object/array of objects):
 
-When a Context Menu item is clicked it triggers an event with this syntax:
-
-``"contextMenu:[page]:[callbackEvent]"``
-
-So a Context Menu item on a block with a ``callbackEvent`` of 'delete' would trigger the following, passing out the view as an argument:
-
-``Adapt.trigger('contextMenu:block:delete', [view]);``
-
-The context menu items can specify on which object they would like appear, these are listed below:
-
-``course``
-
-``menu``
-
-``page``
-
-``article``
-
-``block``
-
-``component``
-
-### Add an item to the Context Menu
+Single item:
 ```
-// Add edit item to Context Menu on an article
-
-// Set options object
-var options = {
+Origin.contextMenu.addItem('course', { 
+  "text": 'Delete', 
+  "callbackEvent": 'delete' 
+});
+```
+Multiple items
+```
+Origin.contextMenu.addItem('block', [
+  {
     "text": "Edit",
     "callbackEvent": "edit"
-};
-// Add item to contextMenu
-Origin.contextMenu.addItem('article', options);
+  },
+  {
+    "text": "Save",
+    "callbackEvent": "save" 
+  }
+]);
 ```
 
-### Add multiple items to the Context Menu
-```
-// To add multiple items pass in an array of objects to the options argument
-var multipleItems = [
-    {
-        "text": "Edit",
-        "callbackEvent": "edit"
-    },
-    {
-        "text": "Delete",
-        "callbackEvent": "delete"
-    }
-];
+### Displaying the context menu
 
-// Add items to Context Menu
-Origin.contextMenu.addItem('component', multipleItems);
+It's possible to control the visibility of the context menu using the events system.
+
+#### Show
+
+To show the menu, you must trigger the open event and pass the view (which is used to determine which menu is shown -- the view.model's type is used for this).
+```
+Adapt.trigger('contextMenu:open', [VIEW]);
+```
+#### Hide
+To hide the menu:
+```
+Adapt.trigger('contextMenu:closeContextMenu', [VIEW]);
 ```
 
-### Show ContextMenu
+### Events
 
-To show the Context Menu trigger the following:
-
-``Adapt.trigger('contextMenu:block:open', [view]);`` - By passing in the view as an argument the Context Menu is able to affect the correct view and model.
+When a Context Menu item is clicked it triggers an event (string) with the following syntax, and passes the current view to any listener functions.
+```
+contextMenu:[type]:[callbackEvent]
+```
+An example of a block delete listener:
+```
+Adapt.on('contextMenu:block:delete', function(blockView) { ... });
+```
