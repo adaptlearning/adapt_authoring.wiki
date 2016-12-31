@@ -9,8 +9,9 @@ Be sure to alter the command so that ``path\to`` reflects the folder path from y
 
 ##<a name="mac"></a>Installing FFmpeg in OS X  
 Here are a couple of links to instructions:  
-<a href="http://www.renevolution.com/how-to-install-ffmpeg-on-mac-os-x/" target="_blank">http://www.renevolution.com/how-to-install-ffmpeg-on-mac-os-x/</a>  
-<a href="http://sangatpedas.com/20140218/installing-ffmpeg-osx-mavericks/" target="_blank">http://sangatpedas.com/20140218/installing-ffmpeg-osx-mavericks/</a>
+<a href="http://www.renevolution.com/ffmpeg/2013/03/16/how-to-install-ffmpeg-on-mac-os-x.html" target="_blank">http://www.renevolution.com/ffmpeg/2013/03/16/how-to-install-ffmpeg-on-mac-os-x.html</a>  
+<a href="http://www.idiotinside.com/2016/05/01/ffmpeg-mac-os-x/" target="_blank">http://www.idiotinside.com/2016/05/01/ffmpeg-mac-os-x/</a>  
+<a href="http://macappstore.org/ffmpeg/" target="_blank">http://macappstore.org/ffmpeg/</a>
 
 ##<a name="ubu"></a>Installing FFmpeg in Ubuntu
     sudo add-apt-repository ppa:mc3man/trusty-media  
