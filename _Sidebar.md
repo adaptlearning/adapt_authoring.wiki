@@ -29,7 +29,6 @@ For Developers
 * [Properties Schema](Properties-Schema)
 
 ### Frontend app
-* [The Frontend](The-Frontend)
 
 &nbsp;&nbsp;&nbsp;**Core**
 * [Core Events](Core-Events)
