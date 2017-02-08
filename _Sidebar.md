@@ -29,7 +29,7 @@ For Developers
 
 ### Frontend app
 
-* [Application Architecture](Application-Module-Architecture)
+* [Application Architecture](Application-Front-end-Architecture)
 
 &nbsp;&nbsp;&nbsp;**Core**
 * [Core Events](Core-Events)
