@@ -26,6 +26,7 @@ For Developers
 * [Developer's Install](Developer's-Install)
 * [Web Security Audit](Web-Security-Audit)  
 * [Properties Schema](Properties-Schema)
+* [Regression Testing](Regression-testing)
 
 ### Frontend app
 
