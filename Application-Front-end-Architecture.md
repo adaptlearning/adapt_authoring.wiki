@@ -26,7 +26,9 @@ Using the `assetManagement` folder/module as an example, you'll find several sub
 | templates/ | This folder contains any Handlebars templates used in the module. | `.hbs` |
 | views/ | Any Backbone views go here. | `.js` |
 
-In addition to the above folders, you'll also find a single Javascript file: `assetManagement.js`. This is the entry point for the module, and usually loads in the relevant Javascript files when needed (usually triggered by a specific event). This is usually the place to go if you're looking for where a specific module starts executing.
+In addition to the above folders, you'll also find a single Javascript file (in our example, `assetManagement.js`). 
+
+This is the entry point for the module, and usually loads in the relevant Javascript files when needed (usually triggered by a specific event). This is usually the place to go if you're looking for where a specific module starts executing.
 
 ## Further reading
 - [Transcript from a Skype chat discussing architecture](https://github.com/adaptlearning/adapt_authoring/wiki/Front-end-architecture-discussion-transcript-%5B07-02-2014%5D)
