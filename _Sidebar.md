@@ -24,11 +24,12 @@ For End Users
 For Developers
 --------------
 * [Developer's Install](Developer's-Install)
-* [Application Module Architecture](Application-Module-Architecture)
 * [Web Security Audit](Web-Security-Audit)  
 * [Properties Schema](Properties-Schema)
 
 ### Frontend app
+
+* [Application Architecture](Application-Module-Architecture)
 
 &nbsp;&nbsp;&nbsp;**Core**
 * [Core Events](Core-Events)
