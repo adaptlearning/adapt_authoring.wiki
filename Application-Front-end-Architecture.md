@@ -7,7 +7,7 @@ The top-level folder (i.e. `frontend/src/`) contains five sub-folders:
 | Name | Description |
 | ---- | ----------- |
 | adaptbuilder/ | This folder contains the 'build' files, such as the compiled Javascript, LESS, Handlebars templates, and any assets required by the front-end application. _**Important:** Any changes you make in this folder will be overwritten by the `grunt build` task._ |
-| core/ | This folder contains all of the 'core' files which are required for the app to run. See the section [Modular core approach](#Modular-core-approach) for more info. |
+| core/ | This folder contains all of the 'core' files which are required for the app to run. See the section [Modular core approach](#modular-core-approach) for more info. |
 | less/ | This folder contains any LESS overrides. If you want to apply custom styling to the front-end app, this is where you should place your files. |
 | plugins/ | This folder contains any front-end plugins you've added (it will be empty by default). |
 
