@@ -16,6 +16,14 @@ npm install
 ```
 This will install the required node modules for use by the framework's build tools.
 
+### Remove the `includes` array from the configuration file
+The Authoring Tool adds an `includes` array to the `build` object in src/course/config.json - you need to remove this completely so that you're left with an empty `build` object e.g.: 
+```
+"build": {}
+```
+
+Note: you can safely do this whilst the `npm install` command is running
+
 ### Build and run the course
 
 The final step is to build your standalone course, and run a local web server for viewing it. To do this, run the following commands:
