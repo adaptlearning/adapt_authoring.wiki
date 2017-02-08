@@ -10,7 +10,7 @@
 
 *properties.schema* is also used by the Adapt framework to facilitate the localisation of courses. When a field is marked `"translatable": true`, its text can be exported for translation. Read more about this in [Course Localisation](https://github.com/adaptlearning/adapt_framework/wiki/Course-Localisation).
 
->*properties.schema* is based on [Backbone forms](https://github.com/powmedia/backbone-forms) and [JSON Schema draft-04](http://json-schema.org/). Neither are explained here thoroughly, but both should be referenced for more detail or for situations not covered in this article. Adapt's *properties.schema* departs from JSON Schema draft-04 in how required fields are identified.
+>*properties.schema* is based on [Backbone forms](https://github.com/powmedia/backbone-forms) and [JSON Schema draft-03](http://json-schema.org/). Neither are explained here thoroughly, but both should be referenced for more detail or for situations not covered in this article. Adapt's *properties.schema* departs from JSON Schema draft-03 in how required fields are identified.
 
 ####The value of a quality *example.json*
 
