@@ -24,9 +24,15 @@ For End Users
 For Developers
 --------------
 * [Developer's Install](Developer's-Install)
+* [Contributing to the Adapt Project](https://github.com/adaptlearning/adapt_framework/wiki/Contributing-to-the-Adapt-Project)
+* [Git flow](https://github.com/adaptlearning/adapt_framework/wiki/Git-flow)
+* [Regression Testing](Regression-testing)
+* [Peer Code Review](https://github.com/adaptlearning/adapt_framework/wiki/Peer-Code-Review)
+
+***
+
 * [Web Security Audit](Web-Security-Audit)  
 * [Properties Schema](Properties-Schema)
-* [Regression Testing](Regression-testing)
 
 ### Frontend app
 
