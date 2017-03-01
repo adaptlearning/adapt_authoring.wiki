@@ -26,6 +26,7 @@ For Developers
 * [Developer's Install](Developer's-Install)
 * [Contributing to the Adapt Project](https://github.com/adaptlearning/adapt_framework/wiki/Contributing-to-the-Adapt-Project)
 * [Git flow](https://github.com/adaptlearning/adapt_framework/wiki/Git-flow)
+* [Semantic version numbers](https://github.com/adaptlearning/adapt_framework/wiki/Semantic-Version-numbers)
 * [Regression Testing](Regression-testing)
 * [Peer Code Review](https://github.com/adaptlearning/adapt_framework/wiki/Peer-Code-Review)
 
