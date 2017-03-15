@@ -6,9 +6,15 @@ The tool supports **component**, **extension**, **theme**, and **menu** plugin t
 
 # Developing a compatible plugin
 
-The first step is to write the code (if this is your first time, it might be a good idea to follow our [guide for creating a standard Adapt framework plugin](https://github.com/adaptlearning/adapt_framework/wiki/Developing-plugins)).
+It is not recommended that you develop new plug-ins directly in the authoring tool. However, if you are well-acquainted with the backend of the authoring tool, you can try this alternative approach.  Upload a basic scaffold of the plug-in along with a well defined *properties.schema* file. Locate your plug-in by name in the *temp/adapt_framework* folder, and develop your code there. 
 
-**To allow your plugin to be installed in the authoring tool, you need to take a few extra steps:**
+Most developers find it more efficient to take a two-step approach: 
+1. develop the plug-in using the Adapt framework  
+2. test and tweak within the authoring tool  
+
+The first step is to write the code. If this is your first time, it might be a good idea to follow our [guide for creating a standard Adapt framework plugin](https://github.com/adaptlearning/adapt_framework/wiki/Developing-plugins). 
+
+**To allow your plug-in to be installed in the authoring tool, you need to take a few extra steps:**
 
 ## 1. Update your bower.json
 
