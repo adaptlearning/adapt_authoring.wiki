@@ -4,7 +4,7 @@
 * [Options for Data Validation](Schema-Input-Types-and-Validators#options-for-data-validation)
 * [Oh and don't forget *bower.json*](#oh-and-dont-forget-bowerjson)
 
-###What is *properties.schema?*  
+### What is *properties.schema?*  
 
 *properties.schema* is a JSON file that is provided by a plug-in. It is the point of contact between the authoring tool, the plug-in, and the course author who configures it. It tells the Adapt authoring tool what configuration data is required from the course author in order to make the plug-in work. It specifies the type of field input the authoring tool should use to gather that data. And in some cases, it directs the type of data validation should be performed upon submit. Every property that appears in the plug-in's model *that is intended to be configured by the course author* must appear in the *properties.schema.* If a model attribute is not configured by the course author using the authoring tool, the plug-in’s JavaScript code must assign to the attribute a default value.  
 
@@ -12,14 +12,14 @@
 
 >*properties.schema* is based on [Backbone forms](https://github.com/powmedia/backbone-forms) and [JSON Schema draft-03](http://json-schema.org/). Neither are explained here thoroughly, but both should be referenced for more detail or for situations not covered in this article. Adapt's *properties.schema* departs from JSON Schema draft-03 in how required fields are identified.
 
-####The value of a quality *example.json*
+#### The value of a quality *example.json*
 
 In the Adapt *framework,* the course author configures plug-ins (extensions, components, menu, theme) by assigning values in the following course JSON files: *config.json*, *course.json*, *componentObjects.json*, *articles.json*, *blocks.json*, and *components.json*. In which file the property resides is determined largely by the type of plug-in and the scope of its effects. The plug-in’s *example.json* provides a model of its configurable properties. If necessary, the *example.json* also specifies which course JSON file the properties should be added to.  (maybe an image with a snippet of example.json.)  
 
 In the Adapt *authoring tool,* the course author does not directly edit these course JSON files. The tool uses an interface&mdash;based on *properties.schema*&mdash;to capture values for the same properties specified in *example.json.* For this reason, it is highly recommended that you reference an accurate *example.json* of your plug-in while constructing its *properties.schema.*  
 <div float align=right><a href="#top">Back to Top</a></div>
  
-####Schemas for primitives  
+#### Schemas for primitives  
 
 In JSON, JavaScript primitives such as number, string, and Boolean are represented by a single key/value pair. Both the key and its value are represented by *properties.schema*. `"body"` is a typical attribute of an Adapt component. Its value is always string data. In *example.json* it look like this:   
  ```javascript
@@ -59,7 +59,7 @@ In the example above, `"body"` is modeled as an object. Some of its properties d
 **translatable** (boolean): Set to `true` if this property has text that should be localised when the course is translated. Defaults to `false`.  
 <div float align=right><a href="#top">Back to Top</a></div>
 
-####Schemas for objects  
+#### Schemas for objects  
 
 In JSON, objects and arrays are represented by **nesting** a key/value pair within a value. Likewise *properties.schema* makes use of **nested** descriptions&mdash; or schemas and subschemas. `"_graphic"` is a typical object that is used to collect properties of a component’s image. In *example.json* it looks like this:    
 ```javascript
@@ -100,7 +100,7 @@ In *properties.schema* it is typically described like this:
 The list of key/value pairs that describe `“_graphic”` is terminated by the key `“properties”` which holds object descriptions of `"_graphic"`’s two properties. Because `"src"` and `"alt"` are primitive data-types (string), their descriptions employ the model used above for [`"body"`](#schemas-for-primitives).   
 <div float align=right><a href="#top">Back to Top</a></div>
 
-####Schemas for arrays  
+#### Schemas for arrays  
 
 Some components, such as the core Text and Graphic components, are comprised of non-repeating attributes. Other core plug-ins, such as Accordion and Narrative, have elements that repeat. Each of its repeating items has the same set of properties. The schema is not concerned with how many items the course author might want. It is only concerned with the properties of the repeating item and with the array that stores them. 
 
@@ -190,7 +190,7 @@ The nesting involved with these descriptions can get confusing. Remember that `"
 <div float align=right><a href="#top">Back to Top</a></div>
   
 
-###Constructing a *properties.schema*  
+### Constructing a *properties.schema*  
 
 This section focuses on creating a *properties.schema* for a component. It is applicable to other types of plug-ins. The [following section](#what-about-extensions-menus-and-themes) addresses the unique needs of extensions, themes, and menus.  
 
@@ -200,7 +200,7 @@ Keep two objectives in mind when creating a *properties.schema*:
 
 >**Note:** Presenting a complete schema as a universal example is problematic. Instead you are encouraged to reference the *properties.schema* of the [core Adapt plug-ins](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework).
 
-####Header  
+#### Header  
 
 The document begins with the following lines:  
 ```javascript
@@ -218,7 +218,7 @@ The value of `“$ref”` depends on the [type of plug-in](https://github.com/ad
 - extension: None. Omit the entire `“$ref”` key/value pair. Replace it with `"required": false,`. The Boolean value you supply, `true` or `false`, reflects whether or not the extension must be configured by the course author.  
 <div float align=right><a href="#top">Back to Top</a></div>
 
-####"globals"    
+#### "globals"    
 
 Accessibility is an important issue in the world today, and Adapt has embraced accessibility solutions within its core modules. We hope every developer of Adapt plug-ins will do so, too. 
 
@@ -235,7 +235,7 @@ Accessibility is an important issue in the world today, and Adapt has embraced a
   },
 ```
 
-####"properties"  
+#### "properties"  
 The Adapt framework requires that plug-ins have certain properties based on the plug-in's type: component, extension, theme, or menu. These required properties are presented to the course author by the authoring tool itself. (`"_supportedLayout"` is an exception that will be addressed shortly.) The plug-in developer does not need to include the following component properties in the *properties.schema*: `"_componentType"`, `"_type"`, `"_component"`, `"_layout"`, `"_classes"`, `"_isOptional"`, `"_parentId"`, `"_courseId"`, `"title"`, `"displayTitle"`, and `"body"`. The most current list is maintained in code in [*component/model.schema*](https://github.com/adaptlearning/adapt_authoring/blob/master/plugins/content/component/model.schema). Properties for other plug-in types can be found by investigating [*extension/extensiontype.schema*](https://github.com/adaptlearning/adapt_authoring/blob/master/plugins/content/extension/extensiontype.schema), [*menu/menutype.schema*](https://github.com/adaptlearning/adapt_authoring/blob/master/plugins/content/menu/menutype.schema), and [*theme/model.schema*](https://github.com/adaptlearning/adapt_authoring/blob/master/plugins/content/theme/model.schema).  
 
 After `"globals"` the schema lists the configurable properties of the plug-in.   
@@ -267,7 +267,7 @@ The first property, `"_supportedLayout"`, is required by the authoring tool. It 
 The plug-in's properties are described using the models outlined above in [Schemas for primitives](#schemas-for-primitives), [Schemas for objects](#schemas-for-objects), and [Schemas for arrays](#schemas-for-arrays). More information about input types and validators is provided in [Schema-Input-Types-and-Validators].  
 <div float align=right><a href="#top">Back to Top</a></div>  
 
-####What about extensions, menus, and themes  
+#### What about extensions, menus, and themes  
 
 Properties of extensions, menus, and themes may be placed in any of the course JSON files (reference adapt-contrib-pageLevelProgress's [example.json](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress/blob/master/example.json)). Because of this, the structure of the *properties.schema* file used with extensions, menus, and themes differs from the structure used with components. 
 
@@ -341,7 +341,7 @@ For an example of a plug-in that sets properties in multiple locations (multiple
 
 <div float align=right><a href="#top">Back to Top</a></div>
 
-###Oh and don't forget *bower.json*  
+### Oh and don't forget *bower.json*  
 
 In addition to the *properties.schema* file, a plug-in must have a correctly defined *bower.json* file. The *bower.json* file contains properties that are specific to the plug-in and plug-in type (component, extension, menu, theme).
 
