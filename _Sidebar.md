@@ -1,19 +1,19 @@
 For End Users
 -------------------
-###Getting Started
+### Getting Started
 * [Installation](Installing-the-Authoring-Tool)  
 * [Configuring the tool](Configuring-the-Authoring-Tool)  
 * [Upgrading](Upgrading-the-Adapt-Authoring-Tool)
 * [FAQ](FAQ)
 
-###Authoring courses
+### Authoring courses
 * [Creating a Course](Creating-a-Course)  
 * [Configuration Settings](Configuration-settings)
 * [Asset Management](Asset-Management)
 * [Plug-in Management](Plugin-Management)
 * [Exporting Course Source Code](https://github.com/adaptlearning/adapt_authoring/wiki/Exporting-Course-Source-Code)
 
-###Plug-ins
+### Plug-ins
 * [Components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#components)
 * [Extensions](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#extensions)
 * [Menu](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#menus)
@@ -71,7 +71,7 @@ For Developers
 
 ----------------
 
-###Resources
+### Resources
 * [Adapt Community Home](https://community.adaptlearning.org/)
 * [FAQ](FAQ)
 * [Troubleshooting](Troubleshooting)
