@@ -28,10 +28,7 @@ For Developers
 * [Git flow](https://github.com/adaptlearning/adapt_framework/wiki/Git-flow)
 * [Semantic version numbers](https://github.com/adaptlearning/adapt_framework/wiki/Semantic-Version-numbers)
 * [Regression Testing](Regression-testing)
-* [Peer Code Review](https://github.com/adaptlearning/adapt_framework/wiki/Peer-Code-Review)
-
-***
-
+* [Peer Code Review](https://github.com/adaptlearning/adapt_framework/wiki/Peer-Code-Review)  
 * [Web Security Audit](Web-Security-Audit)  
 * [Properties Schema](Properties-Schema)
 
