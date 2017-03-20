@@ -16,6 +16,7 @@ See our [page on accessing the database](Accessing-the-database) for more inform
 1. Change the `failedLoginCount` value to 0.
 
 <div float align=right><a href="#top">Back to Top</a></div>
+
 ---
 #### How do I change my password?
 
@@ -30,7 +31,8 @@ See our [page on accessing the database](Accessing-the-database) for more inform
 1. Add the generated value to your user document.
 
 <div float align=right><a href="#top">Back to Top</a></div>
----
+
+---  
 #### How do I change my e-mail address?
 
 To do this, you'll need to change the user's document in the database.
@@ -42,4 +44,5 @@ See our [page on accessing the database](Accessing-the-database) for more inform
 1. Update the `email` value with the new address.
 
 <div float align=right><a href="#top">Back to Top</a></div>
+
 ---
