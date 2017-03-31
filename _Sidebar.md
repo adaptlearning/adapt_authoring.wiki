@@ -40,6 +40,7 @@ For Developers
 * [Core Events](Core-Events)
 * [Modal](Modal)
 * [Router](Router)
+* [Permissions](Permissions)
 * [Scaffold](Scaffold)
 * [Location](Location)
 * [Navigation](Navigation)
