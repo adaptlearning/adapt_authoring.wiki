@@ -1,11 +1,11 @@
-##Introduction  
+## Introduction  
 The Adapt authoring tool is a node app that provides a user interface for the Adapt framework.  
 
 This version of instructions contains only the essential details. [A more detailed set of installation instructions is also provided.](Installing-Adapt-Origin) If you need assistance troubleshooting, consult the Adapt community's <a href="https://community.adaptlearning.org/mod/forum/view.php?id=4" target="_blank">Technical Discussion Forum</a>.  
 
 ____________
 
-##1. Install Prerequisites  
+## 1. Install Prerequisites  
 
 The authoring tool requires the following:
 * git <a href="http://git-scm.com" target="_blank">git-scm.com</a>
