@@ -32,7 +32,7 @@ For your convenience...
  
 
 
-##Install Guides  
+## Install Guides  
 | software |download  |installation  |
 |:---|:---|:---|
 |<a href="http://git-scm.com" target="_blank">git</a>|<a href="http://git-scm.com/downloads" target="_blank">downloads</a>|<a href="http://git-scm.com/book/en/v2/Getting-Started-Installing-Git" target="_blank">Getting Started: Installing Git</a>|
@@ -55,7 +55,7 @@ To install the [Grunt](https://www.npmjs.com/package/grunt-cli) and [Adapt](http
 >**Tip:**  
 ><a href="" target="_blank">Robomongo</a> is not required, but you might find it helpful in your work with MongoDB.
 
-##<a name="2"></a>2. Clone the Adapt_Authoring Project
+## <a name="2"></a>2. Clone the Adapt_Authoring Project
 
 We recommend cloning the code using git (rather than just grabbing a zip), because it not only allows you to very easily pull in the latest updates non-destructively, but it also makes it easy to contribute changes back to the project! 🎁 
   
@@ -64,7 +64,7 @@ We recommend cloning the code using git (rather than just grabbing a zip), becau
 
 `git clone https://github.com/adaptlearning/adapt_authoring.git`
 
-##<a name="3"></a>3. Run the Install Script
+## <a name="3"></a>3. Run the Install Script
 
 It is essential that you verify that the MongoDB service has started and is running. Installation will fail if the MongoDB service has stopped.
 
@@ -86,7 +86,7 @@ If the script succeeds, you'll receive the following message:
 And you'll be instructed to  
 `Run the command 'node server' (or 'foreman start' if using heroku toolbelt) to start your instance.`  
 
-##<a name="4"></a>4. Run the Application  
+## <a name="4"></a>4. Run the Application  
 1. Verify MongoDB service is running.  
 
 2. Run the following command.  
