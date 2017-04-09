@@ -7,6 +7,8 @@ ____________
 
 ## 1. Install Prerequisites  
 
+[Install Prerequisites on Windows](Install Pre requisites on Windows Systems (Developer's Install))
+
 The authoring tool requires the following:
 * git <a href="http://git-scm.com" target="_blank">git-scm.com</a>
 * Node.js <a href="http://nodejs.org/" target="_blank">nodejs.org</a>. The authoring tool supports Node.js v4.2.2. Node version managers, such as [nodist (Windows)](https://github.com/marcelklehr/nodist) or [nvm (OS X, Linux)](https://github.com/creationix/nvm), make it easy to switch between versions of node.
