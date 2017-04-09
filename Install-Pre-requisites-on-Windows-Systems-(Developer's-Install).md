@@ -42,4 +42,5 @@ As we have Chocolatey, you just have to write in the **cmd**:
 
 `npm install -g adapt-cli`
 
-# That's it the pre-requisites!
+# That's all the pre-requisites!
+Now, you can continue to [Step 2](https://github.com/adaptlearning/adapt_authoring/wiki/Developer's-Install)
