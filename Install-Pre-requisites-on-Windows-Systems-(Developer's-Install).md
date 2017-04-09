@@ -33,9 +33,6 @@ As we have Chocolatey, you just have to write in the **cmd**:
 
 `nodist global 4.2.2`
 
-[Nodist](https://github.com/marcelklehr/nodist)
-
-
 ## 5. Install grunt-cli and adapt-cli
 
 `npm install -g grunt-cli`
