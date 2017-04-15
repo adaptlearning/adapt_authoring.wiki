@@ -84,7 +84,6 @@ See below for the full list of requirements (including the *should*s and *could*
 
 ## Should
 
-
 ### Super Administrator
 - [ ] SPR-TEN-002: Able to manage cross-tenancy user access (should as can do multiple user accounts)
 - [ ] SPR-POL-004: Able to define plug-in management options for tenancies
@@ -152,9 +151,7 @@ See below for the full list of requirements (including the *should*s and *could*
 - [ ] AUTH-REV-012: Able to see all the textual content in sequence (not in published form)
 
 
-
 ## Could
-
 
 ### Super Administrator
 - [ ] SPR-QUO-001: Able to set number of users quota for tenancies
@@ -210,7 +207,7 @@ See below for the full list of requirements (including the *should*s and *could*
 - [ ] CCR-SVAL-001: Able to run a system validation over my course/project content files and see a log of any system readable errors (e.g. JSON checker)
 - [ ] CCR-SVAL-003: Able to generate a diagnostic report of my project (length, level of interactions etc)
 
-####Translation
+#### Translation
 - [ ] CCR-TRAN-001: Able to export all language content in a packaged format suitable for translation agencies to work with
 - [ ] CCR-TRAN-003: Able to import a translated language content package as a new course
 
