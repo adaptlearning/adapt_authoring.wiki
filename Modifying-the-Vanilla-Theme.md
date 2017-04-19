@@ -38,6 +38,7 @@ Be sure to visit [Styling Your Course](https://github.com/adaptlearning/adapt_fr
 #### 4. Override the templates.  
 
 [TBC: Some text about copying the templates from core/templates/ into theme/templates/ folder enabling overrides]
+<div float align=right><a href="#top">Back to Top</a></div>
 
 #### 5. Zip up the folder.  
 The name the Zip file will not affect the name of the theme within the authoring tool, so feel free to change it if desired. Zip from the root of your theme folder, like this:      
