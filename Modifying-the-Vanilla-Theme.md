@@ -35,7 +35,11 @@ Adapt also uses [Handlebars](http://handlebarsjs.com/). The name of these HTML t
 Be sure to visit [Styling Your Course](https://github.com/adaptlearning/adapt_framework/wiki/Styling-your-course) in the Adapt framework wiki for more insights, especially about the most Less significant variables.  
 <div float align=right><a href="#top">Back to Top</a></div>
 
-#### 4. Zip up the folder.  
+#### 4. Override the templates.  
+
+[TBC: Some text about copying the templates from core/templates/ into theme/templates/ folder enabling overrides]
+
+#### 5. Zip up the folder.  
 The name the Zip file will not affect the name of the theme within the authoring tool, so feel free to change it if desired. Zip from the root of your theme folder, like this:      
 ```
 folder.zip/
@@ -57,10 +61,10 @@ folder.zip/
 where *my-custom-theme-name* is an arbitrary name for the zip file and *my-custom-theme-folder* is the actual name of the folder you want to zip.  
 <div float align=right><a href="#top">Back to Top</a></div>
   
-#### 5. Upload your theme  
+#### 6. Upload your theme  
 Because your theme is a plug-in, use the authoring tool's Plugin Management feature to upload your Zip file. 
 
-#### 6. Select your theme 
+#### 7. Select your theme 
 Once the upload completes successfully, your theme will be appear as a selection alongside Vanilla.  
 
 ### Updating Your Theme  
