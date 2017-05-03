@@ -341,6 +341,18 @@ For an example of a plug-in that sets properties in multiple locations (multiple
 
 <div float align=right><a href="#top">Back to Top</a></div>
 
+### Properties.schema best practises
+
+#### Is Enabled
+
+Most extensions will have a "Is Enabled?" attribute to enable or disable an extension quickly. If they are target config or course they should be enabled by default as it means the course creator will instantly be able to use it when they turn it on. For extension that target Article, Block or Component level they should be disabled by default so the course creator can opt-in to where they want to apply it. 
+
+#### Checkbox
+
+For a boolean value such as a "Is enabled?" attribute you can use a checkbox input to reduce the number of clicks the user will need. Just use:
+
+`"inputType": "Checkbox"`
+
 ### Oh and don't forget *bower.json*  
 
 In addition to the *properties.schema* file, a plug-in must have a correctly defined *bower.json* file. The *bower.json* file contains properties that are specific to the plug-in and plug-in type (component, extension, menu, theme).
