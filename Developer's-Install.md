@@ -7,7 +7,7 @@ ____________
 
 ## 1. Install Prerequisites  
 
-[Install Prerequisites on Windows](https://github.com/adaptlearning/adapt_authoring/wiki/Install-Pre-requisites-on-Windows-Systems)
+> **Tip**: for advice on installing the prerequisites on Windows, check out [this page](https://github.com/adaptlearning/adapt_authoring/wiki/Install-Pre-requisites-on-Windows-Systems).
 
 The authoring tool requires the following:
 * git <a href="http://git-scm.com" target="_blank">git-scm.com</a>
