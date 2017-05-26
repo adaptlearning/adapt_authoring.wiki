@@ -1,9 +1,9 @@
-##Introduction
+## Introduction
 Installing the authoring tool is getting easier and easier; however, it still requires the installer to take steps that are typically hidden within a packaged installer. If you’re not intimidated by techie things, following these directions will get you up and running the authoring tool. And that’s when the fun starts.
 
 *A more succinct version of installation instructions is available on this wiki page: [Developer's Install](Developer's-Install).*
 
-##Installation Overview
+## Installation Overview
 1. **<a href="#1">Install prerequisites.</a>**  
 The authoring tool and the Adapt framework depend on other software to run. We’ve got to make sure these are in place first.
 
@@ -21,7 +21,7 @@ The install script will use the prerequisite software you installed to find inst
 
 ____________
 
-##<a name="1"></a>1. Install Prerequisites
+## <a name="1"></a>1. Install Prerequisites
 
 > **Tip:**  
 > Some of these prerequisites come preinstalled with certain operating systems. Before installing, verify if it is already installed by [checking for its version.](Just-Enough-Command-Line-for-Installing#check-version)
@@ -38,7 +38,7 @@ The following is optional but makes life more enjoyable:
 
 **Using the command line.** If you are new to using the command line or if your command line skills are rusty, [read this explanation][cmd-line] before proceeding.
 
-###Install Git
+### Install Git
 *<a href="http://git-scm.com" target="_blank">Git</a> is a free source code versioning and control program. It also facilitates downloading software that is hosted on <a href="https://github.com" target="_blank">GitHub.com</a>.*  
 
 Adapt source code and most of the code it depends on is hosted here on GitHub. Git makes it easy download and update source code. The Adapt code will use it later during installation.  
@@ -51,7 +51,7 @@ If you are installing Git for the first time, don't forget to configure it:
 `git config --global user.name "Your Name"`  
 `git config --global user.email "youremail@domain.com"`
 
-###Install Node.js
+### Install Node.js
 *[Node](https://nodejs.org/) plays two important roles: it gives us the node package manager (npm) that will download and install other modules & plugins that the authoring tool requires; and it provides a light-weight web server that will run the tool’s code.*
 
 [Open a terminal window.][cmd-line] Check if node is already installed by entering the following command.  
@@ -64,21 +64,21 @@ Node version managers, such as [nodist (Windows)](https://github.com/marcelklehr
 
 If you prefer not to use a version manager, the <a href="https://github.com/joyent/node/wiki/Community" target="_blank">community wiki of Node.js</a> provides <a href="https://github.com/joyent/node/wiki/Installation" target="_blank">installation instructions for various operating systems</a> and <a href="https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager" target="_blank">various package managers</a>.
 
-###Verify npm is installed
+### Verify npm is installed
 *The node package manager (npm) is used to download and install the stuff the authoring tool depends on. It comes with Node.js, so we simply want to make sure that nothing prevented it from installing.*
 
 [Open a terminal window.][cmd-line] Check if npm is installed by entering the following command.  
 `npm -v`  
 If npm is installed, a version number will be displayed. If not, you’ll need to troubleshoot. Because npm is installed along with Node.js, it is likely that node did not install correctly. Consider reinstalling node.
 
-###Install FFmpeg
+### Install FFmpeg
 *Using FFmpeg with the authoring tool is not required, but it will produce nice thumbnails for the images and video assets you upload to the tool.*
 
 [Installing FFmpeg in Windows](installing-ffmpeg#win).  
 [Installing FFmpeg in OS X](installing-ffmpeg#mac).  
 [Installing FFmpeg in Ubuntu](installing-ffmpeg#ubu).  
 
-###Install the Grunt and Adapt Command Line Tools
+### Install the Grunt and Adapt Command Line Tools
 
 > **Tip:**  
 > Windows Users Note: Run these commands in GIT Bash if you installed GIT using default settings
@@ -90,21 +90,21 @@ To install:
 `npm install -g adapt-cli`  
 Including the `-g` tells npm to install the CLI globally. That means you will be able to issue commands to these programs no matter what folder is your current working directory. If the command fails, try [running it again with elevated permissions](Just-Enough-Command-Line-for-Installing#elev-perm). 
 
-###Install MongoDB
+### Install MongoDB
 *When you make selections in the authoring tool and enter course content, all of it is saved in a database called MongoDB.* 
 
 <a href="http://docs.mongodb.org/manual/installation/#installation-guides" target="_blank">MongoDB Installation Guides</a>  
 >**Tip:**  
 >System administrators might find <a href="" target="_blank">Robomongo</a> helpful. Adapt core developers have.
 
-##<a name="2"></a>2. Clone the Adapt_Authoring Project
+## <a name="2"></a>2. Clone the Adapt_Authoring Project
 
 The Adapt authoring tool is hosted [here](https://github.com/adaptlearning/adapt_authoring) on GitHub. You need a copy of it on your computer.   
 
 Running the following command will create a folder named "adapt_authoring" that will contain the project source code. Using the [command prompt, navigate to a folder][cmd-line] where you want this to be created. Then run the following command.  
 `git clone https://github.com/adaptlearning/adapt_authoring.git`
 
-##<a name="3"></a>3. Install the Required npm Packages
+## <a name="3"></a>3. Install the Required npm Packages
 
 It is essential that you verify that the MongoDB service has started and is running. Installation will fail if the MongoDB service has stopped. (If you installed on Linux, the service should automatically start. OSX users may have to manually run mongod from a terminal. Windows users may have to start it manually; verify using the Services tab of the Task Manager.)
 
@@ -114,7 +114,7 @@ It is essential that you verify that the MongoDB service has started and is runn
 
 Be patient; it can take a few minutes to complete. If any error occurs, read the output. Determine if you forgot to install one of the prerequisites or if one failed to install properly. If you need assistance troubleshooting, consult the Adapt community's <a href="https://community.adaptlearning.org/mod/forum/view.php?id=4" target="_blank">Technical Discussion Forum</a>. If this script completes successfully, you get to run the install script. 
 
-##<a name="4"></a>4. Run the Install Script
+## <a name="4"></a>4. Run the Install Script
 
 The final script will help you configure the authoring tool. Most configuration questions will appear with a default answer already in place. And most times you can just accept the default values by pressing the Enter key. The only input you are required to provide are an email address and password for the super user account. (The questions about the super user account is not the same as the SMTP service or the master tenant.) The super user's email address and password will be used to login to the authoring tool. 
 >**Note:**  
@@ -131,7 +131,7 @@ If all goes well, you'll receive the following message:
 And you'll be instructed to  
 `Run the command 'node server' (or 'foreman start' if using heroku toolbelt) to start your instance.`  
 
-##<a name="5"></a>5. Run the Application
+## <a name="5"></a>5. Run the Application
 First you're going to start the web server that comes with Node; and then you're going to use a browser to access the authoring tool.
 
 1. [Run the following command.][cmd-line] 
