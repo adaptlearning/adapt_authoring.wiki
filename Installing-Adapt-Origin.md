@@ -117,7 +117,7 @@ Be patient; it can take a few minutes to complete. If any error occurs, read the
 ## <a name="4"></a>4. Run the Install Script
 
 >**Note:**  
->Make sure MongoDB is correctly installed and running, as it will be needed during this step.
+>It is essential that you verify that the MongoDB service has started and is running. Installation will fail if the application cannot connect to MongoDB.
 
 The final script will help you configure the authoring tool. Most configuration questions will appear with a default answer already in place. And most times you can just accept the default values by pressing the Enter key. The only input you are required to provide are an email address and password for the super user account. (The questions about the super user account is not the same as the SMTP service or the master tenant.) The super user's email address and password will be used to login to the authoring tool. 
 
