@@ -3,8 +3,7 @@ TODO: NEEDS FINISHING
 
 Heroku offer cloud hosting for Node.js applications.
 
-# 1. Create an account
-# 2. Install prerequisites
+# Install prerequisites
 
 In this step you will install the Heroku Toolbelt. This provides you access to the Heroku Command Line Interface (CLI), which can be used for managing and scaling your applications and add-ons. A key part of the toolbelt is the heroku local command, which can help in running your applications locally.
 Download Heroku Toolbelt for...
@@ -33,6 +32,7 @@ Now check that you have git installed. If not, install it and test again.
 $ git --version
 git version 2.2.1
 ```
+# Add a MongoDB service
 
 # Get the authoring tool code 
 In this step, you will prepare a simple application that can be deployed.
