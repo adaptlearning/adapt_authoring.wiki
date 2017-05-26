@@ -68,7 +68,8 @@ We recommend cloning the code using git (rather than just grabbing a zip), becau
 
 ## <a name="3"></a>3. Run the Install Script
 
-It is essential that you verify that the MongoDB service has started and is running. Installation will fail if the MongoDB service has stopped.
+>**Note:**  
+>It is essential that you verify that the MongoDB service has started and is running. Installation will fail if the application cannot connect to MongoDB.
 
 Navigate to the folder where you cloned adapt_authoring and run the following command:  
 `npm install`  
