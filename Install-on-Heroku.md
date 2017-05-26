@@ -1,5 +1,6 @@
 TODO: NEEDS FINISHING
 ---
+These instructions are incomplete and in some places invalid. Do not attempt to use these instructions in their current state.
 
 Heroku offer cloud hosting for Node.js applications.
 
