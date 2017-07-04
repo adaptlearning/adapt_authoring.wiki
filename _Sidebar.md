@@ -7,7 +7,7 @@ For End Users
 * [FAQ](FAQ)
 
 ### Authoring courses
-* [The Dashboard](The-dashboard)
+* [The Dashboard](The-Dashboard)
 * [Creating a Course](Creating-a-Course)  
 * [Configuration Settings](Configuration-settings)
 * [Asset Management](Asset-Management)
