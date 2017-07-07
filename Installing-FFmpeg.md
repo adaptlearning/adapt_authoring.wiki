@@ -1,4 +1,4 @@
-##<a name="win"></a>Installing FFmpeg in Windows
+## <a name="win"></a>Installing FFmpeg in Windows
 1. Download a static build from [here](http://ffmpeg.zeranoe.com/builds/).
 2. Use [7-Zip](http://7-zip.org/) to unpack it in the folder of your choice.
 3. [Open a command prompt with administrator's rights](Just-Enough-Command-Line-for-Installing).
@@ -7,13 +7,13 @@
 Be sure to alter the command so that ``path\to`` reflects the folder path from your root to ``ffmpeg\bin``.  
 (<a href="http://www.wikihow.com/Install-FFmpeg-on-Windows" target="_blank">Here's another explanation with pictures.</a>)
 
-##<a name="mac"></a>Installing FFmpeg in OS X  
+## <a name="mac"></a>Installing FFmpeg in OS X  
 Here are a couple of links to instructions:  
 <a href="http://www.renevolution.com/ffmpeg/2013/03/16/how-to-install-ffmpeg-on-mac-os-x.html" target="_blank">http://www.renevolution.com/ffmpeg/2013/03/16/how-to-install-ffmpeg-on-mac-os-x.html</a>  
 <a href="http://www.idiotinside.com/2016/05/01/ffmpeg-mac-os-x/" target="_blank">http://www.idiotinside.com/2016/05/01/ffmpeg-mac-os-x/</a>  
 <a href="http://macappstore.org/ffmpeg/" target="_blank">http://macappstore.org/ffmpeg/</a>
 
-##<a name="ubu"></a>Installing FFmpeg in Ubuntu
+## <a name="ubu"></a>Installing FFmpeg in Ubuntu
 
     sudo add-apt-repository ppa:mc3man/trusty-media  
     sudo apt-get update  
