@@ -14,6 +14,7 @@ Here are a couple of links to instructions:
 <a href="http://macappstore.org/ffmpeg/" target="_blank">http://macappstore.org/ffmpeg/</a>
 
 ##<a name="ubu"></a>Installing FFmpeg in Ubuntu
+
     sudo add-apt-repository ppa:mc3man/trusty-media  
     sudo apt-get update  
     sudo apt-get install ffmpeg  
