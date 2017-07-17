@@ -132,7 +132,9 @@ To do this, you must add `scorm_test_harness.html` to the end of the preview URL
 
 This function builds your course, and packages it as a zip file to download to your computer. 
 
-If you've enabled the [Spoor extension](https://github.com/adaptlearning/adapt-contrib-spoor), the downloaded package will be SCORM-compliant, and ready for uploading to your LMS of choice.
+If you've enabled the [Spoor extension](https://github.com/adaptlearning/adapt-contrib-spoor), the downloaded package will be SCORM 1.2 conformant, ready for uploading to the Learning Management System of your choice.
+
+If you are not using Spoor/SCORM, the contents of the zip file will need to be uploaded to (and run from) a [web server](https://en.wikipedia.org/wiki/Web_server).
 
 ### Export source code
 
