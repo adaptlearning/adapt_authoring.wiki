@@ -20,7 +20,7 @@ Adapt authoring tool utilizes https://github.com/powmedia/backbone-forms. The li
 - `"inputType": "TextArea"`  
 - `"inputType": "Number"`  
 - `"inputType": "Password"`  
-- `"inputType": {"type": "Date", "yearStart": "YYYY", "yearEnd": "YYYY"}` 
+- `"inputType": {"type": "Date", "yearStart": YYYY, "yearEnd": YYYY}` 
 - `"inputType": {"type": "Boolean", "options": [true, false]}` (Custom editor provided by Adapt.)  
 - `"inputType": {"type": "Select", "options": ["document", "media", "link"]}`  
 - `"inputType": {"type": "Select", "options": ["inview", "allItems"]}`  
