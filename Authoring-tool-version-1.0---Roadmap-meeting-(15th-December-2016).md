@@ -4,7 +4,7 @@ Attendees: Tom Taylor (TT), Dan Grey (DG), Thomas Berger (TB), Aniket Dharia (AD
 
 Date/time: 12:00 noon, 15th December 2016
 
-#Topics for discussion
+# Topics for discussion
 1. [Multi-tenancy](#1-multi-tenancy)
 2. [Import/export](#2-importexport)
 3. [Menu customisation/settings](#3-menu-customisationsettings)
@@ -24,20 +24,20 @@ Date/time: 12:00 noon, 15th December 2016
 * Questions outstanding around separation of data. [TT]
 * Let's see how things settle after the user management release. [BQ]
 
-#2. Import/export
+# 2. Import/export
 * Export source code currently works.  There is a branch for import functionality, where progress has been made, though it may be 6 months out-of-date -- PR required.  This code so far has a very minimal UI element and does not follow Mark Lynch's proposed spec. [TT]
 * Import from framework complicates things, e.g. what if the plugin does not exist?  Support only an import from the authoring tool for version 1.0. [BQ]
 
-#3. Menu customisation/settings
+# 3. Menu customisation/settings
 * Work in progress branch available in Kineo fork -- TT to raise PR.  BQ to seek resources to assist from Learning Pool.
 
-#4. Multi-language support
+# 4. Multi-language support
 1. Support for the creation of multi-language courses.  TB to create spec and take lead on implementation.
 2. Support in the authoring tool for multiple languages (localisation), i.e. changes to properties.schema.  
 
 The first item is more of a priority [PS], and essential for version 1.0. [BQ]
 
-#5. UI Enhancements
+# 5. UI Enhancements
 * Input from designs has been incomplete.  The previous UI refresh ended up taking more time than expected. [TT]
 * Suggest going for an iterative approach, concentrating on specific screens or pain points. [BQ]
 * No 'Big Bang' style UI refresh. [TT]
@@ -46,15 +46,15 @@ The first item is more of a priority [PS], and essential for version 1.0. [BQ]
 * Suggest improving help via prompts, a walkthrough, etc.  This was also suggested as a new extension for the Adapt framework roadmap. [BQ]
 * Tablet support, should be achievable with fairly little work, but it requires a minimum resolution of 1024px. [AD/BQ]
 
-#6. Accessibility
+# 6. Accessibility
 * This would be a complicated piece of work and requires a lot of analysis around instruction text, etc. [TT]
 * No commitment to address for version 1.0 but tab order and keyboard navigation could be looked at. [PS/TT]
  
-#7. Theme customisation
+# 7. Theme customisation
 * Ability to update theme LESS variables (colours, fonts, images, etc.) via the UI would be a useful features. [TB]
 * There is some overlap with menu customisation. [TT]
 
-#8. Vagrant
+# 8. Vagrant
 * Too difficult to maintain, often breaks between OS version. [TB]
 * Docker is an alternative option. [BQ]
 * Re-visit the installation script, to ensure it works as expected in all environments. [TT]
