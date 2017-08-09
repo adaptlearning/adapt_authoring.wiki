@@ -1,7 +1,5 @@
 The Adapt authoring tool is intended to be installed on a server for use by an e-learning team. It may also be installed on personal computers and laptops for use by individuals. This installation method requires the user to manually install and configure software including git, node, and MongoDB. It requires the installer to take steps that are typically hidden within a packaged installer. A more succinct version of installation instructions is available on this wiki page: [Developer's Install](Developer's-Install).  
 
-If you would prefer an installation method that requires less interaction, please reference [Install with Vagrant](Install-with-Vagrant).  
-
 ## Installation Overview
 1. **<a href="#1">Install prerequisites.</a>**  
 The authoring tool and the Adapt framework depend on other software to run. We’ve got to make sure these are in place first.
