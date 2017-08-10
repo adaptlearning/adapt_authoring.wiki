@@ -12,7 +12,7 @@ Adapt authoring tool utilizes https://github.com/powmedia/backbone-forms. The li
 - Every input must supply a default, though String can be an empty string.  
   
   
-####A short list of common input fields  
+#### A short list of common input fields  
 - `"inputType": "Text"`  
 - `"inputType": {"type": "Text", "dataType": "email"}`  
 - `"inputType": {"type": "Text", "dataType": "url"}`  
@@ -36,7 +36,7 @@ Adapt authoring tool utilizes https://github.com/powmedia/backbone-forms. The li
 
 <div float align=right><a href="#top">Back to Top</a></div>  
  
-####Need  a Custom InputType?
+#### Need  a Custom InputType?
 
 The inputTypes listed above are those that are built into the Adapt authoring tool. Three are custom editors created by Adapt developers: Boolean, Asset:image, and QuestionButton. Before creating your own, recognize that deploying it requires access to the application code of your authoring tool. If you do not have such access, consider submitting your custom inputType as a [pull request (PR) to the Adapt authoring tool project](https://github.com/adaptlearning/adapt_authoring/pulls) on GitHub.  
 
@@ -54,7 +54,7 @@ And `ScaffoldBooleanView` is the name of your custom editor view class.
 
 For more help, consult the documentation at https://github.com/powmedia/backbone-forms
 
-###Options for Data Validation  
+### Options for Data Validation  
 
 Validators are maintained in *frontend/src/core/libraries/backbone-forms.js*  
 Custom validators may be registered by using `Origin.scaffold.addCustomValidator(name, validatorMethod)` per *scaffold.js*  
