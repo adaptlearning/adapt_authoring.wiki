@@ -341,7 +341,7 @@ For an example of a plug-in that sets properties in multiple locations (multiple
 
 <div float align=right><a href="#top">Back to Top</a></div>
 
-### Properties.schema best practises
+### Properties.schema best practices
 
 #### Is Enabled
 
