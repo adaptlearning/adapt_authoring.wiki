@@ -13,6 +13,7 @@ Date/time: 12:00 noon, 15th December 2016
 6. [Accessibility](#6-accessibility)
 7. [Theme customisation](#7-theme-customisation)
 8. [Vagrant](#8-vagrant)
+8. [Sandpit install](#9-sandpit)
 
 # 1. Multi-tenancy
 * Ability required to archive tenants, remove them, restore them, and add new ones [PS]
@@ -58,11 +59,11 @@ The first item is more of a priority [PS], and essential for version 1.0. [BQ]
 * Too difficult to maintain, often breaks between OS version. [TB]
 * Docker is an alternative option. [BQ]
 * Re-visit the installation script, to ensure it works as expected in all environments. [TT]
-* Sandpit site is out of data. [TT]
-* Link to sandpit site on documentation, provide social logins for easy access and wipe database at a scheduled interval. [BQ]
 * Drop support for Vagrant in upcoming user management release. [All agreed]
 
-
+# 9. Sandpit install
+* Sandpit site is out of date. [TT]
+* Link to sandpit site on documentation, provide social logins for easy access and wipe database at a scheduled interval. [BQ]
 
 
 
