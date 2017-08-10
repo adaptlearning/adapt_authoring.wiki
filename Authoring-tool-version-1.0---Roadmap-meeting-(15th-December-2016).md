@@ -1,8 +1,8 @@
-Chair: Peter Smith (PS)
+**Chair**: Peter Smith (PS)
 
-Attendees: Tom Taylor (TT), Dan Grey (DG), Thomas Berger (TB), Aniket Dharia (AD), Simon Date (SD), Tom Greenfield (TG), Brian Quinn (BQ)
+**Attendees**: Tom Taylor (TT), Dan Grey (DG), Thomas Berger (TB), Aniket Dharia (AD), Simon Date (SD), Tom Greenfield (TG), Brian Quinn (BQ)
 
-Date/time: 12:00 noon, 15th December 2016
+**Date/time**: 12:00 noon, 15th December 2016
 
 # Topics for discussion
 1. [Multi-tenancy](#1-multi-tenancy)
