@@ -76,5 +76,5 @@ For Developers
 * [FAQ](FAQ)
 * [Troubleshooting](Troubleshooting)
 * [Just Enough Command Line for Installing](Just-Enough-Command-Line-for-Installing)
-* [Installing FFmpeg](Installing-FFmpeg) 
-* [Upgrading to v0.1.0](Upgrade-to-v0.1.0)
+* [Installing FFmpeg](Installing-FFmpeg)
+* [Community Discussions](https://github.com/adaptlearning/adapt_authoring/wiki/Community-Discussions)
