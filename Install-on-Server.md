@@ -124,7 +124,7 @@ The final script will help you configure the authoring tool. Most configuration 
 If all goes well, you'll receive the following message:  
 `Done, without errors.`  
 And you'll be instructed to  
-`Run the command 'node server' (or 'foreman start' if using heroku toolbelt) to start your instance.`  
+`Run the command 'node server'`  
 
 ## <a name="5"></a>5. Run the Application
 First you're going to start the web server that comes with Node; and then you're going to use a browser to access the authoring tool.
