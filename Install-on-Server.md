@@ -73,16 +73,15 @@ If npm is installed, a version number will be displayed. If not, you’ll need t
 [Installing FFmpeg in OS X](installing-ffmpeg#mac).  
 [Installing FFmpeg in Ubuntu](installing-ffmpeg#ubu).  
 
-### Install the Grunt and Adapt Command Line Tools
+### Install the Grunt
 
 > **Tip:**  
 > Windows Users Note: Run these commands in GIT Bash if you installed GIT using default settings
 
-*A command line interface (CLI) allows us to issue commands to a particular program using the command line of a terminal window. Grunt.js is used to build the course. The Adapt CLI is used for a variety of tasks.*
+*A command line interface (CLI) allows us to issue commands to a particular program using the command line of a terminal window. Grunt.js is used to build the course.*
 
 To install:  
 `npm install -g grunt-cli`  
-`npm install -g adapt-cli`  
 Including the `-g` tells npm to install the CLI globally. That means you will be able to issue commands to these programs no matter what folder is your current working directory. If the command fails, try [running it again with elevated permissions](Just-Enough-Command-Line-for-Installing#elev-perm). 
 
 ### Install MongoDB
