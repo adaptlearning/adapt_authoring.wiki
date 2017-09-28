@@ -2,7 +2,6 @@
 The Adapt authoring tool is a node app that provides a user interface for the Adapt framework.  
 
 This version of instructions contains only the essential details. [A more detailed set of installation instructions is also provided.](Installing-Adapt-Origin) If you need assistance troubleshooting, consult the Adapt community's <a href="https://community.adaptlearning.org/mod/forum/view.php?id=4" target="_blank">Technical Discussion Forum</a>.  
-
 ____________
 
 ## 1. Install Prerequisites  
@@ -14,7 +13,6 @@ The authoring tool requires the following:
 * Node.js <a href="http://nodejs.org/" target="_blank">nodejs.org</a>. The authoring tool supports the [current LTS release](https://github.com/nodejs/LTS) of Node.js. Node version managers, such as [nodist (Windows)](https://github.com/marcelklehr/nodist) or [nvm (OS X, Linux)](https://github.com/creationix/nvm), make it easy to switch between versions of node.
 * npm <a href="https://www.npmjs.com/" target="_blank">npmjs.com</a>
 * grunt-cli <a href="http://gruntjs.com/" target="_blank">gruntjs.com/getting-started</a>
-* adapt-cli <a href="https://github.com/adaptlearning/adapt-cli" target="_blank">github.com/adaptlearning/adapt-cli</a>
 * MongoDB <a href="http://docs.mongodb.org/manual/" target="_blank">docs.mongodb.org/manual</a>
 
 The following is optional, but can be used to provide thumbnails for image and video assets:
@@ -28,10 +26,7 @@ For your convenience...
 `npm -v`  
 `ffmpeg -version`  
 `mongod --version`  
-`grunt --version`  
-`adapt --version`  
-
- 
+`grunt --version`
 
 
 ## Install Guides  
@@ -46,13 +41,11 @@ For your convenience...
 |<a href="http://robomongo.org/" target="_blank">Robomongo</a>|<a href="http://robomongo.org/" target="_blank">installation packages</a>|<a href="https://github.com/paralect/robomongo" target="_blank">GitHub</a>|
 |<a href="https://www.ffmpeg.org/" target="_blank">FFmpeg</a>|<a href="http://ffmpeg.zeranoe.com/builds/" target="_blank">download</a>|<a href="https://github.com/adaptlearning/adapt_authoring/wiki/Installing-FFmpeg" target="_blank">installation</a>|
 |<a href="http://gruntjs.com/" target="_blank">grunt-cli</a>|<a href="http://gruntjs.com/getting-started" target="_blank">download</a>|<a href="http://gruntjs.com/getting-started#installing-the-cli" target="_blank">installation</a>|
-|<a href="https://github.com/adaptlearning/adapt-cli" target="_blank">adapt-cli</a>|<a href="https://github.com/adaptlearning/adapt-cli" target="_blank">download from GitHub</a>|<a href="https://github.com/adaptlearning/adapt-cli#installation" target="_blank">installation</a>|
 |<a href="https://github.com/adaptlearning/adapt_authoring" target="_blank">adapt_authoring</a>|<a href="https://github.com/adaptlearning/adapt_authoring" target="_blank">download from GitHub</a>|<a href="https://github.com/adaptlearning/adapt_authoring#installation" target="_blank">installation</a>|
 
 
-To install the [Grunt](https://www.npmjs.com/package/grunt-cli) and [Adapt](https://www.npmjs.com/package/adapt-cli) Command Lines globally:  
+To install the [Grunt](https://www.npmjs.com/package/grunt-cli) command-line interface globally:  
 `npm install -g grunt-cli`  
-`npm install -g adapt-cli`  
   
 >**Tip:**  
 ><a href="" target="_blank">Robomongo</a> is not required, but you might find it helpful in your work with MongoDB.
