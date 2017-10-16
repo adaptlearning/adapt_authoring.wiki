@@ -7,7 +7,7 @@ Heroku offer cloud hosting for Node.js applications.
 # Install prerequisites
 
 In this step you will install the Heroku Toolbelt. This provides you access to the Heroku Command Line Interface (CLI), which can be used for managing and scaling your applications and add-ons. A key part of the toolbelt is the heroku local command, which can help in running your applications locally.
-Download Heroku Toolbelt for...
+Download Heroku Toolbelt at https://devcenter.heroku.com/articles/heroku-cli
 Once installed, you can use the heroku command from your command shell.
 Log in using the email address and password you used when creating your Heroku account:
 
