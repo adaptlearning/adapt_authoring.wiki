@@ -1,1 +1,1 @@
-dfdfgdfg
+Vagrant is no longer supported follow the guides [here](https://github.com/adaptlearning/adapt_authoring/wiki/Installing-the-Authoring-Tool) instead.
