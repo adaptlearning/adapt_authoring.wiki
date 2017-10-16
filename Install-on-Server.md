@@ -53,7 +53,7 @@ If you are installing Git for the first time, don't forget to configure it:
 `node -v `   
 If node is installed, a version number will be displayed. 
 
-**IMPORTANT: At the time of writing, the authoring tool supports the v6.x LTS release of Node.js.**. Please do not use the 'Current' release as this is unlikely to work!
+**IMPORTANT: At the time of writing, the authoring tool supports the v6.x LTS release of Node.js.** Please do not use the 'Current' release as this is unlikely to work!
 
 Node version managers, such as [nodist (Windows)](https://github.com/marcelklehr/nodist) or [nvm (OS X, Linux)](https://github.com/creationix/nvm), make it easy to switch between versions of node. It is recommended that you use one. Follow their instructions to install.
 
