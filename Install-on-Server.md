@@ -73,12 +73,12 @@ If npm is installed, a version number will be displayed. If not, you’ll need t
 [Installing FFmpeg in OS X](installing-ffmpeg#mac).  
 [Installing FFmpeg in Ubuntu](installing-ffmpeg#ubu).  
 
-### Install the Grunt
+### Install Grunt
 
 > **Tip:**  
 > Windows Users Note: Run these commands in GIT Bash if you installed GIT using default settings
 
-*A command line interface (CLI) allows us to issue commands to a particular program using the command line of a terminal window. Grunt.js is used to build the course.*
+*A command line interface (CLI) allows us to issue commands to a particular program using the command line of a terminal window. [Grunt](https://gruntjs.com/) is a 'task runner' that handles all the necessary actions required to build the course.*
 
 To install:  
 `npm install -g grunt-cli`  
