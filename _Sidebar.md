@@ -1,9 +1,9 @@
 For End Users
 -------------------
 ### Getting Started
-* [Installation](Installing-the-Authoring-Tool)  
+* [Installing the tool](Installing-the-Authoring-Tool)
+* [Upgrading the tool](Upgrading-the-Adapt-Authoring-Tool)
 * [Configuring the tool](Configuring-the-Authoring-Tool)  
-* [Upgrading](Upgrading-the-Adapt-Authoring-Tool)
 * [Managing users](User-management)
 * [FAQ](FAQ)
 
