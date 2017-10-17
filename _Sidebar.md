@@ -4,6 +4,7 @@ For End Users
 * [Installation](Installing-the-Authoring-Tool)  
 * [Configuring the tool](Configuring-the-Authoring-Tool)  
 * [Upgrading](Upgrading-the-Adapt-Authoring-Tool)
+* [Managing users](User-management)
 * [FAQ](FAQ)
 
 ### Authoring courses
