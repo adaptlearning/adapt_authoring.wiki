@@ -1,3 +1,5 @@
+These instructions are intended for users of authoring tool versions v0.1.1 and below. If you're using a newer version, please see [this page](Upgrading-the-Adapt-Authoring-Tool) for more information.
+
 ## Upgrading from version 0.1.1 and Framework 1.x.x
 
 When you run `node upgrade.js`, node reports that there're updates available for both the authoring tool and the framework, but nothing happens when you pressed the enter key to continue. 
