@@ -42,6 +42,6 @@ Try to at least include the following information:
 
 ### Gitter
 
-We also have a very active (and friendly) community in the [Adapt Gitter rooms](https://gitter.im/adaptlearning/home). 
+We also have an active (and very friendly) community in the [Adapt Gitter rooms](https://gitter.im/adaptlearning/home). 
 
 The same rules as above apply when asking questions here. Also, please respect the users in the room and don't demand an instant response; everyone there is donating their time in addition to their full-time jobs.
