@@ -10,4 +10,4 @@ This will upgrade the app to the latest version. When the upgrade is completed, 
 
 ### Legacy upgrades
 
-If you're upgrading an installation of the authoring tool v0.1.1 or below, see [this page]() for more information.
+If you're upgrading an installation of the authoring tool v0.1.1 or below, see [this page](Upgrading-from-legacy-versions) for more information.
