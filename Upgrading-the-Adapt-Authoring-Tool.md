@@ -18,7 +18,7 @@ When finished, you'll have the latest available version of the authoring tool an
 
 If you're looking to install a specific version of the authoring tool and framework, or you're only looking to update one of the two, the manual upgrade is for you.
 
-To manually upgrade your software, specify `n` when asked if you want to update automatically. You'll then need to enter the versions you want to install. Any valid git revision is acceptable here (A git revision can be a release name - `v0.4.0` - or branch name - `develop` - among other things. See the [official git documentation](https://git-scm.com/docs/revisions) for more detail.). 
+To manually upgrade your software, specify `n` when asked if you want to update automatically. You'll then need to enter the versions you want to install. Any valid git revision is acceptable here (A git revision can be a release name - `v0.4.0` - or branch name - `develop` - among other things. See the [official git documentation](https://git-scm.com/docs/revisions) for more detail on this). 
 
 _**Tip**: you can press enter without entering a value to skip the update for that part._
 
