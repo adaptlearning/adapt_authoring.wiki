@@ -1,12 +1,12 @@
 These instructions are intended for users of authoring tool versions v0.1.1 and below. If you're using a newer version, please see [this page](Upgrading-the-Adapt-Authoring-Tool) for more information.
 
-## Upgrading from releases between 0.1.2 and 0.3.0
+## Upgrading from releases between v0.1.2 and v0.3.0
 
 Upgrading installs between v0.1.2 and v0.3.0 is usually a fairly painless process, and will just require running through the upgrade script using `node upgrade` and answering the prompts as necessary.
 
 An important thing to note with these releases is that the upgrade process has no safeguard against upgrading to breaking 'major' releases of the framework or authoring tool. For this reason, we advise that you backup first, and upgrade to v0.4.0+ asap.
 
-## Upgrading from version 0.1.1 and Framework 1.x.x
+## Upgrading from version v0.1.1 and Framework v1.x.x
 
 When you run `node upgrade.js`, node reports that there're updates available for both the authoring tool and the framework, but nothing happens when you pressed the enter key to continue. 
 
@@ -18,7 +18,7 @@ When you run `node upgrade.js`, node reports that there're updates available for
 - Run `grunt build:prod` to build the web application;
 - Run `node server` launch the server; or if it is already running, refresh the page in the browser.  
 
-## Upgrading from pre-0.1.1 versions
+## Upgrading from pre-v0.1.1 versions
 
 If `node server` does not report the versions of your authoring tool and framework, it is unlikely that you are running version 0.1.1. In this case, we encourage you to upgrade asap. Upgrading does not affect the database.
 
