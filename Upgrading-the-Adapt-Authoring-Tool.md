@@ -10,7 +10,7 @@ We also recommend you completely remove the `node_modules` folder and re-run `np
 
 ## Automatic upgrade
 
-To upgrade your authoring tool install automatically, simply run `node install`, confirm the onscreen prompts, and let the script do the rest. 
+To upgrade your authoring tool install automatically, simply run `node upgrade`, confirm the onscreen prompts, and let the script do the rest. 
 
 When finished, you'll have the latest available version of the authoring tool and framework.
 
