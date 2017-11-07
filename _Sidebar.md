@@ -13,7 +13,7 @@ For End Users
 * [Configuration Settings](Configuration-settings)
 * [Asset Management](Asset-Management)
 * [Plug-in Management](Plugin-Management)
-* [Exporting Course Source Code](https://github.com/adaptlearning/adapt_authoring/wiki/Exporting-Course-Source-Code)
+* [Exporting Course Source Code](Exporting-Course-Source-Code)
 
 ### Plug-ins
 * [Components](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework#components)
@@ -28,7 +28,7 @@ For Developers
 * [Developer's Install](Developer's-Install)
 * [Extending the authoring tool](Extending-the-authoring-tool)
 * [Contributing to the Adapt Project](https://github.com/adaptlearning/adapt_framework/wiki/Contributing-to-the-Adapt-Project)
-* [Git flow](https://github.com/adaptlearning/adapt_framework/wiki/Git-flow)
+* [Git process](Git-process)
 * [Semantic version numbers](https://github.com/adaptlearning/adapt_framework/wiki/Semantic-Version-numbers)
 * [Regression Testing](Regression-testing)
 * [Peer Code Review](https://github.com/adaptlearning/adapt_framework/wiki/Peer-Code-Review)  
@@ -78,4 +78,4 @@ For Developers
 * [Troubleshooting](Troubleshooting)
 * [Just Enough Command Line for Installing](Just-Enough-Command-Line-for-Installing)
 * [Installing FFmpeg](Installing-FFmpeg)
-* [Community Discussions](https://github.com/adaptlearning/adapt_authoring/wiki/Community-Discussions)
+* [Community Discussions](Community-Discussions)
