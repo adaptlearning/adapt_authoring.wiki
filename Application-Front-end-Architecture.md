@@ -2,18 +2,19 @@ This page goes some way in explaining the structure of the front-end application
 
 ## Top-level structure
 
-The top-level folder (i.e. `frontend/src/`) contains five sub-folders:
+You'll notice that the top-level folder (i.e. `frontend/`) contains `src` and `build`. As their names suggest, the `src` folder contains the source code for the frontend application, and the `build` folder contains the compiled/processed application files served to the user when the server is configured to run in 'production' mode.
+
+The `src` folder is what we're focussing on here, and contains the following sub-folders:
 
 | Name | Description |
 | ---- | ----------- |
-| adaptbuilder/ | This folder contains the 'build' files, such as the compiled Javascript, LESS, Handlebars templates, and any assets required by the front-end application. _**Important:** Any changes you make in this folder will be overwritten by the `grunt build` task._ |
-| core/ | This folder contains all of the 'core' files which are required for the app to run. See the section [Modular core approach](#modular-core-approach) for more info. |
-| less/ | This folder contains any LESS overrides. If you want to apply custom styling to the front-end app, this is where you should place your files. |
-| plugins/ | This folder contains any front-end plugins you've added (it will be empty by default). |
+| core/ | This folder contains files needed by the rest of the application, such as generic data models, internal libraries, and of course the main boot-loader. |
+| modules/ | This folder contains the bulk of the application, which is split into a number of parts, or 'modules'. The idea being that these can be switched out for alternatives with relatively little fuss. |
+| plugins/ | This folder contains any front-end plugins you've added (it won't exist unless you've already created it). |
 
 ## Modular core approach
 
-In the interests of making working with the code as painless as possible, we've split the front-end files into logical sections, grouped by functionality (by _files_, I'm referring to the Javascript, Handlebars templates, LESS/CSS files, and any other assets). Some example modules being: **assetManagement**, **navigation** and **notify**.
+In the interests of making working with the code as painless as possible, we've split the front-end files into logical sections, grouped by functionality (by _files_, we're referring to the Javascript, Handlebars templates, LESS/CSS files, and any other assets). Some example modules being: **assetManagement**, **navigation** and **notify**.
 
 Using the `assetManagement` folder/module as an example, you'll find several sub-folders (not all modules will contain all of these folders): 
 
