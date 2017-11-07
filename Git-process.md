@@ -36,3 +36,4 @@ We go through the following schedule prior to making a release:
 ### Releasing
 
 Once the release code has been tested, we are ready to merge the release branch into `master`. When this is done, we tag the `master` branch with the release number, and **party**! :tada::balloon::tropical_drink:
+
