@@ -6,6 +6,7 @@ The global tool configuration settings live in `conf/config.json`. This file is 
 
 ### Quick links
 - [General options](#general-options)
+- [Feature options](#feature-options)
 - [Server options](#server-options)
 - [Database options](#database-options)
 - [SMTP/Mail options](#smtpmail-options)
@@ -19,12 +20,19 @@ The global tool configuration settings live in `conf/config.json`. This file is 
 | `rootUrl` | *String* | - | URL the authoring tool instance can be accessed at |
 | `buildServerStatusUrl` | *String* | - |  |
 | `sessionSecret`* | *String* | - | Session cookies are signed with this 'secret' to prevent tampering |
+| `authoringToolRepository`* | *String* | - | A git repository to be used for the authoring tool application source |
+| `frameworkRepository`* | *String* | - | A git repository to be used for the framework source |
+| `frameworkRevision`* | *String* | - | A git revision of the above framework to be used during course publishing. Accepts any valid [git revision](https://git-scm.com/docs/revisions). |
+
+# Feature options
+| Name | Type | Expected values | Description |
+| ---- | ---- | --------------- | ----------- |
 | `outputPlugin`* | *String* | `adapt` | Which plugin to use for course output |
 | `auth`* | *String* | `local` (i.e. username/password) | Which plugin to use for authentication |
 | `useffmpeg` | *Boolean* | `true`/`false` | Whether to use the FFmpeg library for the asset library (**note**: FFmpeg must be installed) |
 | `useAnalytics` | *Boolean* | `true`/`false` | Whether to enable Google Analytics for data collection |
 | `trackingId` | *String* | - | The identifier for your Google Analytics property (see [Google's documentation](https://developers.google.com/analytics/devguides/collection/analyticsjs/) for more) |
-| `isProduction` | *Boolean* | `true`/`false` | Whether the server is used in production |
+| `isProduction` | *Boolean* | `true`/`false` | Whether the server is used in production. _Note: this is set during the grunt build process, so shouldn't generally be changed manually._ |
 
 # Server options
 | Name | Type | Expected values | Description |
