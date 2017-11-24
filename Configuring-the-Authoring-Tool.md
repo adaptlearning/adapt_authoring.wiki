@@ -22,7 +22,7 @@ The global tool configuration settings live in `conf/config.json`. This file is 
 | `sessionSecret`* | *String* | - | Session cookies are signed with this 'secret' to prevent tampering |
 | `authoringToolRepository`* | *String* | - | A git repository to be used for the authoring tool application source |
 | `frameworkRepository`* | *String* | - | A git repository to be used for the framework source |
-| `frameworkRevision`* | *String* | - | A git revision of the above framework to be used during course publishing. Accepts any valid [git revision](https://git-scm.com/docs/revisions). |
+| `frameworkRevision`* | *String* | - | A valid [git revision](https://git-scm.com/docs/revisions) for the `frameworkRepository` specified above |
 
 # Feature options
 | Name | Type | Expected values | Description |
