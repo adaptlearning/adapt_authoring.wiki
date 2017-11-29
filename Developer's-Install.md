@@ -10,7 +10,7 @@ ____________
 
 The authoring tool requires the following:
 * git <a href="http://git-scm.com" target="_blank">git-scm.com</a>
-* Node.js <a href="http://nodejs.org/" target="_blank">nodejs.org</a>. The authoring tool supports the [current LTS release](https://github.com/nodejs/LTS) of Node.js. Node version managers, such as [nodist (Windows)](https://github.com/marcelklehr/nodist) or [nvm (OS X, Linux)](https://github.com/creationix/nvm), make it easy to switch between versions of node.
+* Node.js <a href="http://nodejs.org/" target="_blank">nodejs.org</a>. The authoring tool supports **v4** and **v6** of Node.js. Node version managers, such as [nodist (Windows)](https://github.com/marcelklehr/nodist) or [nvm (OS X, Linux)](https://github.com/creationix/nvm), make it easy to switch between versions of node.
 * npm <a href="https://www.npmjs.com/" target="_blank">npmjs.com</a>
 * grunt-cli <a href="http://gruntjs.com/" target="_blank">gruntjs.com/getting-started</a>
 * MongoDB <a href="http://docs.mongodb.org/manual/" target="_blank">docs.mongodb.org/manual</a>
@@ -33,7 +33,7 @@ For your convenience...
 | software |download  |installation  |
 |:---|:---|:---|
 |<a href="http://git-scm.com" target="_blank">git</a>|<a href="http://git-scm.com/downloads" target="_blank">downloads</a>|<a href="http://git-scm.com/book/en/v2/Getting-Started-Installing-Git" target="_blank">Getting Started: Installing Git</a>|
-|<a href="http://nodejs.org/" target="_blank">Node.js</a>|<a href="https://nodejs.org/en/download/releases/" target="_blank">[download](https://nodejs.org/en/download/)</a> (LTS)|installation <a href="https://github.com/joyent/node/wiki/Installation" target="_blank">on various operating systems</a> or <a href="https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager" target="_blank">with package manager</a>|
+|<a href="http://nodejs.org/" target="_blank">Node.js</a>|<a href="https://nodejs.org/en/download/releases/" target="_blank">[download](https://nodejs.org/en/download/)</a>|installation <a href="https://github.com/joyent/node/wiki/Installation" target="_blank">on various operating systems</a> or <a href="https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager" target="_blank">with package manager</a>|
 |<a href="https://github.com/marcelklehr/nodist" target="_blank">Nodist</a>|<a href="https://github.com/marcelklehr/nodist" target="_blank">download from GitHub</a>|<a href="https://github.com/marcelklehr/nodist#installation" target="_blank">installation</a>|
 |<a href="https://github.com/creationix/nvm" target="_blank">NVM</a>|<a href="https://github.com/creationix/nvm" target="_blank">download from GitHub</a>|<a href="https://github.com/creationix/nvm#installation" target="_blank">installation</a>|
 |<a href="https://www.npmjs.com/" target="_blank">npm</a>|bundled with Node.js|bundled with Node.js|
