@@ -37,7 +37,7 @@ For Developers
 
 ### Frontend app
 
-* [Front-end Application Architecture](Application-Front-end-Architecture)
+* [Front-end Architecture](Application-Front-end-Architecture)
 
 &nbsp;&nbsp;&nbsp;**Core**
 * [Core Events](Core-Events)
@@ -59,7 +59,7 @@ For Developers
 
 ### Back-end app
 
-* [Back-end Application Architecture](Backend-Overview)
+* [Back-end Architecture](Backend-Overview)
 
 &nbsp;&nbsp;&nbsp;**Sub-modules**
 * [Mailer](Mailer)
