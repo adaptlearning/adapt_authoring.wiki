@@ -1,24 +1,30 @@
-### Overview
+Due to the modular approach we've taken for the architecture of the client application, we make heavy use of the [observer  code design pattern](https://en.wikipedia.org/wiki/Observer_pattern), and use events to keep the various parts of the application updated.
 
-Origin has been built with a module approach and to keep modules separate Origin uses events to pass information between modules and notify them of changes.
+Additionally, our chosen framework for structuring the client application ([Backbone.js](http://backbonejs.org/)) has very good support for an event-driven approach.
 
-### Backbone built-in events
+## Backbone built-in events
 
-Backbone automatically triggers an event when an attribute changes. Please look at the Backbonejs.org website for more information on Events.
+Backbone supports a wide variety of different events which we make use of extensively throughout the application. Please see the Backbone.js documentation for more information:
+- [Events](http://backbonejs.org/#Events)
+- [List of built-in events](http://backbonejs.org/#Events-catalog)
 
-### Origin built-in events
+## Adapt built-in events
 
-Origin also allows modules to plugin into events through events triggered by core views, models and collections. These events can be listened to by using the following syntax:
+In addition to the Backbone events, we've added many events which we use throughout the application, and can be listened to by any plugin code.
+
+We also allows modules to plug in to events through events triggered by core views, models and collections. These events can be listened to by using the following syntax:
 
 ````
-Origin.on('app:dataReady', function() {
-    // Triggered when everything is loaded
+Origin.on('origin:dataReady', function() {
+  // Triggered when everything is loaded
 });
 ````
 
-Below is a list of all the core events:
+### Core Events
+See below for a list of core events, and what they signal.
 
-##### Core Events
-
-* ('app:dataReady') - Triggered when data is ready just before Origin is initialized.
-* ('origin:initialize') - Triggered just before ``Backbone.history.start()`` is fired.
+- **`origin`**: the app's data has been loaded, and is about to initialise
+- **`origin:initialize`**: the app has initialised 
+- **``**
+- **``**
+- **``**
