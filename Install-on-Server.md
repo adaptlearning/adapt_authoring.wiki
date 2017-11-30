@@ -25,7 +25,7 @@ ____________
 
 The authoring tool will not run without the following:
 * git <a href="http://git-scm.com/downloads" target="_blank">git-scm.com/downloads</a>
-* Node.js (and NPM) <a href="http://nodejs.org/" target="_blank">nodejs.org</a>
+* Node.js 6.x (and NPM) <a href="http://nodejs.org/" target="_blank">nodejs.org</a>
 * MongoDB <a href="http://docs.mongodb.org/manual/" target="_blank">docs.mongodb.org/manual</a>
 
 The following is optional but makes life more enjoyable:
@@ -47,13 +47,13 @@ If you are installing Git for the first time, don't forget to configure it:
 `git config --global user.email "youremail@domain.com"`
 
 ### Install Node.js
+**IMPORTANT: At the time of writing, the authoring tool supports the v6.x LTS release of Node.js.** Please do not use the 'Current' release as this is unlikely to work!
+
 *[Node](https://nodejs.org/) plays two important roles: it gives us the node package manager (npm) that will download and install other modules & plugins that the authoring tool requires; and it provides a light-weight web server that will run the tool’s code.*
 
 [Open a terminal window.][cmd-line] Check if node is already installed by entering the following command.  
 `node -v `   
 If node is installed, a version number will be displayed. 
-
-**IMPORTANT: At the time of writing, the authoring tool supports the v6.x LTS release of Node.js.** Please do not use the 'Current' release as this is unlikely to work!
 
 Node version managers, such as [nodist (Windows)](https://github.com/marcelklehr/nodist) or [nvm (OS X, Linux)](https://github.com/creationix/nvm), make it easy to switch between versions of node. It is recommended that you use one. Follow their instructions to install.
 
