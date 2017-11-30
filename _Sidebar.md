@@ -37,7 +37,7 @@ For Developers
 
 ### Frontend app
 
-* [Application Architecture](Application-Front-end-Architecture)
+* [Front-end Application Architecture](Application-Front-end-Architecture)
 
 &nbsp;&nbsp;&nbsp;**Core**
 * [Core Events](Core-Events)
@@ -59,7 +59,7 @@ For Developers
 
 ### Backend server
 * [The Node App](The-Node-App)
-* [Backend Overview](Backend-Overview)
+* [Back-end Application Architecture](Backend-Overview)
 * [The `lib` Folder](the-lib-folder)
 
 &nbsp;&nbsp;&nbsp;**Sub-modules**
