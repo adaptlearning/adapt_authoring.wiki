@@ -40,10 +40,10 @@ We've also included some of the Window object's events for ease of use:
 
 | Event name | What it signals | Parameters passed to callback |
 | ---------- | --------------- | ----------------------------- |
-| **`key:down`** |  |  |
-| **`window:resize`** |  |  |
-| **`window:focus`** |  |  |
-| **`window:blur`** |  |  |
+| **`key:down`** | A key has been pressed down | See [MDN's keydown documentation](https://developer.mozilla.org/en-US/docs/Web/Events/keydown) |
+| **`window:resize`** | The browser window has been resized | See [MDN's resize documentation](https://developer.mozilla.org/en-US/docs/Web/Events/resize) |
+| **`window:focus`** | The browser window has been brought to the front | See [MDN's focus documentation](https://developer.mozilla.org/en-US/docs/Web/Events/focus) |
+| **`window:blur`** | The browser window is no longer at the forefront | See [MDN's blur documentation](https://developer.mozilla.org/en-US/docs/Web/Events/blur) |
 
 #### Misc events
 
