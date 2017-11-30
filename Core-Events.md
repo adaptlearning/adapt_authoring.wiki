@@ -23,8 +23,32 @@ Origin.on('origin:dataReady', function() {
 ### Core Events
 See below for a list of core events, and what they signal.
 
+#### Origin events
+
 - **`origin`**: the app's data has been loaded, and is about to initialise
 - **`origin:initialize`**: the app has initialised 
-- **``**
-- **``**
-- **``**
+- **`origin:showLoading`**
+- **`origin:hideLoading`**
+- **`origin:sessionStarted`**
+- **`remove:views`**
+
+#### Window events
+We've also included some of the Window object's events for ease of use:
+
+- **`key:down`**
+- **`window:resize`**
+- **`window:focus`**
+- **`blur`**
+
+#### Misc events
+
+- **`constants:loaded`**
+- **`l10n:loaded`**
+- **`location:change`**
+- **`router:MODULE:LOCATION1:LOCATION2:LOCATION3:LOCATION4`**
+- **`contentCollection:dataLoaded`**
+- **`VIEW:preRender`**
+- **`VIEW:postRender`**
+
+
+
