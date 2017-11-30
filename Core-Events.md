@@ -30,10 +30,10 @@ See below for a list of core events, and what they signal.
 | ---------- | --------------- | ----------------------------- |
 | **`origin:dataReady`** | The app's data has been loaded, and is about to initialise |  |
 | **`origin:initialize`** | The app has initialised |  |
-| **`origin:showLoading`** | Triggers the loading animation | N/A |
-| **`origin:hideLoading`** | Hides the loading animation | N/A |
-| **`origin:sessionStarted`** |  |  |
-| **`remove:views`** | All views should be removed/destroyed | N/A |
+| **`origin:showLoading`** | Triggers the loading animation |  |
+| **`origin:hideLoading`** | Hides the loading animation |  |
+| **`origin:sessionStarted`** | A new user session has started |  |
+| **`remove:views`** | All views should be removed/destroyed |  |
 
 #### Window events
 We've also included some of the Window object's events for ease of use:
@@ -49,13 +49,13 @@ We've also included some of the Window object's events for ease of use:
 
 | Event name | What it signals | Parameters passed to callback |
 | ---------- | --------------- | ----------------------------- |
-| **`constants:loaded`** |  |  |
-| **`l10n:loaded`** |  |  |
-| **`location:change`** |  |  |
-| **`router:MODULE:LOCATION1:LOCATION2:LOCATION3:LOCATION4`** |  |  |
-| **`contentCollection:dataLoaded`** |  |  |
-| **`VIEW:preRender`** |  |  |
-| **`VIEW:postRender`** |  |  |
+| **`constants:loaded`** | Sever configuration settings have been loaded |  |
+| **`l10n:loaded`** | The localised app data has been loaded |  |
+| **`location:change`** | The user's location in the app has changed | location:Object |
+| **`router:MODULE`** |  | location1:String<br> location2:String<br> location3:String<br> location4:String<br> |
+| **`contentCollection:dataLoaded`** | Data has been fetched from the server for a ContentCollection instance | collectionType:String |
+| **`VIEW:preRender`** | Called _before_ a view has been rendered | The Backbone.View instance |
+| **`VIEW:postRender`** | Called _after_ a view has been rendered | The Backbone.View instance |
 
 
 
