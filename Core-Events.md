@@ -12,11 +12,12 @@ Backbone supports a wide variety of different events which we make use of extens
 
 In addition to the Backbone events, we've added many events which we use throughout the application, and can be listened to by any plugin code.
 
-We also allows modules to plug in to events through events triggered by core views, models and collections. These events can be listened to by using the following syntax:
+You can listen to system events using the following syntax: `Origin.on(FUNCTION, CALLBACK_FUNCTION)`
 
+For example:
 ````
-Origin.on('origin:dataReady', function() {
-  // Triggered when everything is loaded
+Origin.on('origin:initialize', function() {
+  console.log('App is ready to go');
 });
 ````
 
