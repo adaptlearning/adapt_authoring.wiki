@@ -29,11 +29,11 @@ See below for a list of core events, and what they signal.
 | Event name | What it signals | Parameters passed to callback |
 | ---------- | --------------- | ----------------------------- |
 | **`origin:dataReady`** | The app's data has been loaded, and is about to initialise |  |
-| **`origin:initialize`** | the app has initialised |  |
-| **`origin:showLoading`** |  |  |
-| **`origin:hideLoading`** |  |  |
+| **`origin:initialize`** | The app has initialised |  |
+| **`origin:showLoading`** | Triggers the loading animation | N/A |
+| **`origin:hideLoading`** | Hides the loading animation | N/A |
 | **`origin:sessionStarted`** |  |  |
-| **`remove:views`** |  |  |
+| **`remove:views`** | All views should be removed/destroyed | N/A |
 
 #### Window events
 We've also included some of the Window object's events for ease of use:
