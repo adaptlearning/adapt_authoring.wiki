@@ -57,10 +57,9 @@ For Developers
 * [User Management](User-Management-API)
 * [Notify](Notify)
 
-### Backend server
-* [The Node App](The-Node-App)
+### Back-end app
+
 * [Back-end Application Architecture](Backend-Overview)
-* [The `lib` Folder](the-lib-folder)
 
 &nbsp;&nbsp;&nbsp;**Sub-modules**
 * [Mailer](Mailer)
