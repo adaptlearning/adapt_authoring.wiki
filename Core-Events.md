@@ -51,8 +51,8 @@ We've also included some of the Window object's events for ease of use:
 | ---------- | --------------- | ----------------------------- |
 | **`constants:loaded`** | Sever configuration settings have been loaded |  |
 | **`l10n:loaded`** | The localised app data has been loaded |  |
-| **`location:change`** | The user's location in the app has changed | location:Object |
-| **`router:MODULE`** | Same as above | location1:String<br> location2:String<br> location3:String<br> location4:String<br> |
+| **`router:MODULE`** | The user's location in the app has changed | location1:String<br> location2:String<br> location3:String<br> location4:String<br> 
+| **`location:change`** | Same as above | location:Object |
 | **`contentCollection:dataLoaded`** | Data has been fetched from the server for a ContentCollection instance | collectionType:String |
 | **`VIEW:preRender`** | Called _before_ a view has been rendered | The Backbone.View instance |
 | **`VIEW:postRender`** | Called _after_ a view has been rendered | The Backbone.View instance |
