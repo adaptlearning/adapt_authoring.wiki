@@ -1,7 +1,7 @@
 See below for an archive of documented discussions amongst the open-source core development team.
 
 ## Roadmap minutes
-- [15th December 2016](https://github.com/adaptlearning/adapt_authoring/wiki/Authoring-tool-version-1.0---Roadmap-meeting-(15th-December-2016))
+- [15th December 2016](https://github.com/adaptlearning/documentation/blob/master/02_authoring_tool/07_community_discussion/roadmap-2017-12.pdf)
 
 ## Misc
-- [Front-end-architecture](https://github.com/adaptlearning/adapt_authoring/wiki/Front-end-architecture-discussion-transcript-%5B07-02-2014%5D)
+- [Front-end-architecture](https://github.com/adaptlearning/documentation/blob/master/02_authoring_tool/07_community_discussion/architecture.pdf)
