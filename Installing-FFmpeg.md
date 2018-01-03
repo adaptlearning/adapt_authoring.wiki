@@ -1,5 +1,5 @@
 ## <a name="win"></a>Installing FFmpeg in Windows
-1. Download a static build from [here](http://ffmpeg.zeranoe.com/builds/).
+1. Download a static build from [here](http://ffmpeg.zeranoe.com/builds/). ** CAUTION!!! This seems to be a Malware link!!!**
 2. Use [7-Zip](http://7-zip.org/) to unpack it in the folder of your choice.
 3. [Open a command prompt with administrator's rights](Just-Enough-Command-Line-for-Installing).  
 <b>NOTE: Use CMD.exe, do not use Powershell!</b> The syntax for accessing environment variables is different from the command shown in Step 4 - running it in Powershell will overwrite your System PATH with a bad value.
