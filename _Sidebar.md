@@ -76,5 +76,6 @@ For Developers
 * [FAQ](FAQ)
 * [Troubleshooting](Troubleshooting)
 * [Just Enough Command Line for Installing](Just-Enough-Command-Line-for-Installing)
+* [Bug tracker filters](Bug-tracker-filters)
 * [Installing FFmpeg](Installing-FFmpeg)
 * [Community Discussions](Community-Discussions)
