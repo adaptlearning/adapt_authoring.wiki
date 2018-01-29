@@ -38,7 +38,7 @@ For your convenience...
 |<a href="https://github.com/creationix/nvm" target="_blank">NVM</a>|<a href="https://github.com/creationix/nvm" target="_blank">download from GitHub</a>|<a href="https://github.com/creationix/nvm#installation" target="_blank">installation</a>|
 |<a href="https://www.npmjs.com/" target="_blank">npm</a>|bundled with Node.js|bundled with Node.js|
 |<a href="http://www.mongodb.org/" target="_blank">MongoDB</a>|<a href="http://www.mongodb.org/downloads?_ga=1.242755403.854231756.1427374809" target="_blank">download</a>|<a href="http://docs.mongodb.org/manual/installation/#installation-guides" target="_blank">installation guides</a>|
-|<a href="http://robomongo.org/" target="_blank">Robomongo</a>|<a href="http://robomongo.org/" target="_blank">installation packages</a>|<a href="https://github.com/paralect/robomongo" target="_blank">GitHub</a>|
+|<a href="http://robomongo.org/" target="_blank">Robo 3T</a>, formerlly Robomongo|<a href="http://robomongo.org/" target="_blank">installation packages</a>|<a href="https://github.com/paralect/robomongo" target="_blank">GitHub</a>|
 |<a href="https://www.ffmpeg.org/" target="_blank">FFmpeg</a>|<a href="http://ffmpeg.zeranoe.com/builds/" target="_blank">download</a>|<a href="https://github.com/adaptlearning/adapt_authoring/wiki/Installing-FFmpeg" target="_blank">installation</a>|
 |<a href="http://gruntjs.com/" target="_blank">grunt-cli</a>|<a href="http://gruntjs.com/getting-started" target="_blank">download</a>|<a href="http://gruntjs.com/getting-started#installing-the-cli" target="_blank">installation</a>|
 |<a href="https://github.com/adaptlearning/adapt_authoring" target="_blank">adapt_authoring</a>|<a href="https://github.com/adaptlearning/adapt_authoring" target="_blank">download from GitHub</a>|<a href="https://github.com/adaptlearning/adapt_authoring#installation" target="_blank">installation</a>|
@@ -48,7 +48,7 @@ To install the [Grunt](https://www.npmjs.com/package/grunt-cli) command-line int
 `npm install -g grunt-cli`  
   
 >**Tip:**  
-><a href="" target="_blank">Robomongo</a> is not required, but you might find it helpful in your work with MongoDB.
+><a href="" target="_blank">Robo 3T</a> is not required, but you might find it helpful in your work with MongoDB.
 
 ## <a name="2"></a>2. Clone the Adapt_Authoring Project
 
