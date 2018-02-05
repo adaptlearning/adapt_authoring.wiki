@@ -20,5 +20,5 @@ For more information, consult the [official MongoDB documentation](https://docs.
 
 You'll also need to make a copy of all source files required by the application. This is essentially anything in the root of the authoring tool. Don't miss out the `temp` folder; despite what you may assume from its name, it's not temporary.
 
-_**Tip**: to save yourself some time, you may want to miss out the `node_modules` folder. Remember to re-run `npm install` after restoring the backup._
+_**Tip**: to save yourself some time, you may want to miss out the `node_modules` folder. If you do this, remember to re-run `npm install` after restoring the backup._
 
