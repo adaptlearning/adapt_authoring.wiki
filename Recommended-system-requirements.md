@@ -13,9 +13,6 @@ The 'server application' here references the part of the authoring tool which is
 ## Hardware
 There are no special requirements hardware-wise, just that it support the above.
 
-## Hosted services
-We recommend installing the authoring tool on a physical server, but there a number of community members who have had success installing the application on various Software As A Service products such as: Heroku, Azure and AWS. (
-
 # Front-end web application
 The 'front-end web application' here refers to the web-based user interface the end user will experiences.
 - Modern, with good support for HTML5 features (preferably evergreen):
