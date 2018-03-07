@@ -6,9 +6,9 @@ For those seeking the most straightforward set-up and best support from the comm
 The 'server application' here references the part of the authoring tool which is installed on a single central server, and drives the data layer of the application.
 
 ## Software
-- Modern, unix-based operating system (e.g. Ubuntu, Mac OS X)
-- Current Node.js & NPM (v4.* and v6.*)
-- Current MongoDB (v3.*)
+- Modern, unix-based operating system (e.g. Ubuntu (=> 14.04), Mac OS X)
+- Node.js 6.x.x & NPM
+- MongoDB 3.x.x
 
 ## Hardware
 There are no special requirements hardware-wise, just that it support the above.
