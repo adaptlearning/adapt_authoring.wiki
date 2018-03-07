@@ -17,6 +17,6 @@ There are no special requirements hardware-wise, just that it support the above.
 The 'front-end web application' here refers to the web-based user interface the end user will experience.
 - Modern, with good support for HTML5 features (preferably evergreen):
   * Google Chrome
-  * Mozilla Firefox 15+
-  * IE11+
+  * Mozilla Firefox (latest)
+  * Microsoft Edge
 - The authoring tool currently has no support for mobile devices
