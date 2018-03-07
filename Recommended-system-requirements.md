@@ -14,7 +14,7 @@ The 'server application' here references the part of the authoring tool which is
 There are no special requirements hardware-wise, just that it support the above.
 
 # Front-end web application
-The 'front-end web application' here refers to the web-based user interface the end user will experiences.
+The 'front-end web application' here refers to the web-based user interface the end user will experience.
 - Modern, with good support for HTML5 features (preferably evergreen):
   * Google Chrome
   * Mozilla Firefox 15+
