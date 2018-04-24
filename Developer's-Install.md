@@ -10,7 +10,7 @@ ____________
 
 The authoring tool requires the following:
 * git <a href="http://git-scm.com" target="_blank">git-scm.com</a>
-* Node.js <a href="http://nodejs.org/" target="_blank">nodejs.org</a>. The authoring tool supports **v4** and **v6** of Node.js. Node version managers, such as [nodist (Windows)](https://github.com/marcelklehr/nodist) or [nvm (OS X, Linux)](https://github.com/creationix/nvm), make it easy to switch between versions of node.
+* Node.js <a href="http://nodejs.org/" target="_blank">nodejs.org</a>. The authoring tool currently supports **v6** of Node.js. We recommend using a node version manager such as [nodist (Windows)](https://github.com/marcelklehr/nodist) or [nvm (OS X, Linux)](https://github.com/creationix/nvm), to easily switch between versions of node.
 * npm <a href="https://www.npmjs.com/" target="_blank">npmjs.com</a>
 * grunt-cli <a href="http://gruntjs.com/" target="_blank">gruntjs.com/getting-started</a>
 * MongoDB <a href="http://docs.mongodb.org/manual/" target="_blank">docs.mongodb.org/manual</a>
