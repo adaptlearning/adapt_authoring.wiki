@@ -1,6 +1,7 @@
 For End Users
 -------------------
 ### Getting Started
+* [What can it do?](What-can-it-do%3F)
 * [Installing the tool](Installing-the-Authoring-Tool)
 * [Upgrading the tool](Upgrading-the-Adapt-Authoring-Tool)
 * [Configuring the tool](Configuring-the-Authoring-Tool)  
