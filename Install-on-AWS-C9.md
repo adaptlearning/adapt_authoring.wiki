@@ -1,6 +1,6 @@
 AWS C9 is a IDE that sits on top of Amazon Web Services. You can use this Platform as a Service (PaaS) to host the Adapt Authoring Tool on a server that you and your team can access anywhere.
 
-Once you have AWS c9 setup this process is perhaps even easier than installing the Authoring Tool locally as Git and Node are already pre-installed. This wiki entry was based of this existing [AWS and Mongodb setup guide](https://github.com/nax3t/aws-cloud9-instructions).
+Once you have AWS C9 setup this process is perhaps even easier than installing the Authoring Tool locally as Git and Node are already pre-installed on the Development Environment. This wiki entry was based of an existing [AWS and Mongodb setup guide](https://github.com/nax3t/aws-cloud9-instructions) as well as [Stephen Harlow's](http://www.github.com/harlows) guide on [Youtube](https://www.youtube.com/watch?v=sDlwR8WMpt4).
 
 # Create an AWS account 
 
