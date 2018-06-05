@@ -9,7 +9,7 @@ This page outlines specific areas of interest to test with relation to release v
 **Areas to test:**
 - Import a course using the **Import source** button on the Dashboard sidebar
 
-Notes:
+**Notes:**
 - The base authoring tool and course for import framework versions must be compatible (i.e. trying to import a v3 course into an install with framework v2 will not work).
 
 ## Content colour labels
