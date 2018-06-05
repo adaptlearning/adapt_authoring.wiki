@@ -8,9 +8,16 @@ This page outlines specific areas of interest to test with relation to release v
 ## Course import
 **Areas to test:**
 - Import a course using the **Import source** button on the Dashboard sidebar
+- Import a course with new assets. Assets should be imported correctly with thumbnails (if FFMPEG enabled and installed). Imported assets should show in asset manager and preview correctly in the course.
+- Import a course and add tags through the course import page. The course and all assets should be tagged.
+- Import a course with new plugins. New plugins should be installed in the authoring tool and should be enabled for the imported course. Corresponding plugin attributes should be present for the imported course. 
 
 **Notes:**
 - The base authoring tool and course for import framework versions must be compatible (i.e. trying to import a v3 course into an install with framework v2 will not work).
+- The course source files must be in the root of the zip. A zipped folder will be rejected by import.
+- If the imported zip contains assets that are not in one of the default folders (assets, images, video, audio) all asset folders must be entered into the Assets folders field. 
+- Plugins that are already installed in the authoring tool will be ignored. They will not be upgraded.
+- In order to prevent duplicates import will check if an asset already exists in the authoring tool before importing.
 
 ## Content colour labels
 **Areas to test:**
