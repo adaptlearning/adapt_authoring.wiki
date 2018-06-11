@@ -1,5 +1,7 @@
 This page outlines specific areas of interest to test with relation to release v0.5.0. For full details of the release, please see the [CHANGELOG.md](https://github.com/adaptlearning/adapt_authoring/blob/issue/1902/CHANGELOG.md).
 
+If you're using a Node.js version older than v8.x, please upgrade prior to installing this version of the authoring tool. 
+
 ### Specific areas to test
 - [Course import](#course-import)
 - [Content colour labels](#content-colour-labels)
