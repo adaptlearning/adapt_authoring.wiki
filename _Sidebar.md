@@ -1,3 +1,5 @@
+<a href="https://github.com/adaptlearning/adapt_authoring/wiki"><img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_framework/adapt-logo_208x200.gif" alt="adapt logo"></a>
+
 For End Users
 -------------------
 ### Getting Started
