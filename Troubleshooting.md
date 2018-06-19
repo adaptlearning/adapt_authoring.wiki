@@ -3,6 +3,7 @@ We've collected the most commonly-experienced problems users have here along wit
 - [I'm locked out of my account](#im-locked-out-of-my-account)
 - [How do I change my password?](#how-do-i-change-my-password)
 - [How do I change my e-mail address?](#how-do-i-change-my-e-mail-address)
+- [I receive a `ECMDERR` error during install]()
 
 ---
 #### I'm locked out of my account
@@ -46,3 +47,16 @@ See our [page on accessing the database](Accessing-the-database) for more inform
 <div float align=right><a href="#top">Back to Top</a></div>
 
 ---
+
+#### I receive a `ECMDERR` error during install
+```
+Failed to execute "git ls-remote --tags --heads git://github.com/adaptlearning/adapt-contrib-vanilla.git"
+```
+If you get something similar to the above error during install, you likely have a problem connecting to GitHub via the `git://` protocol. 
+
+To fix this, you can use the `url.<base>.insteadOf` configuration option to make git perform remote operations over `https` rather than `git`:
+```
+git config --global url."https://".insteadOf git://
+```
+
+<div float align=right><a href="#top">Back to Top</a></div>
