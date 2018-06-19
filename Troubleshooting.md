@@ -3,7 +3,7 @@ We've collected the most commonly-experienced problems users have here along wit
 - [I'm locked out of my account](#im-locked-out-of-my-account)
 - [How do I change my password?](#how-do-i-change-my-password)
 - [How do I change my e-mail address?](#how-do-i-change-my-e-mail-address)
-- [I receive a `ECMDERR` error during install]()
+- [I receive a `ECMDERR` error during install](#i-receive-a-ecmderr-error-during-install)
 
 ---
 #### I'm locked out of my account
