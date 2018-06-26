@@ -122,7 +122,7 @@ The final script will help you configure the authoring tool. Most configuration 
 >Configuration questions will ask about SMTP service, SMTP username, SMTP password, and Sender email address. The authoring tool uses email addresses as user names and password resets via e-mail. In the future other notification may be possible. If password resets are not important to you or if you do not have information about your SMTP server, accept the default of "none" for the SMTP service and leave the others blank.  
 
 [Run the following command.][cmd-line]  
-`node install`  
+`node install```
 
 If all goes well, you'll receive the following message:  
 `Done, without errors.`  
@@ -132,14 +132,13 @@ And you'll be instructed to
 ## <a name="5"></a>5. Run the Application
 First you're going to start the web server that comes with Node; and then you're going to use a browser to access the authoring tool.
 
-1. [Run the following command.][cmd-line] 
-`node server`  
-As the server starts, it will report in the terminal:  
+1. **Run the install command** [(cmd tips)][cmd-line] <br/>
+`node server`
+As the server starts, it will report in the terminal:<br>
 `Server started listening on port 5000`  
 If your server is listening on a different port, take note of it.
 (To stop the server, make the terminal the active window, then [press Ctrl+C](Just-Enough-Command-Line-for-Installing#ctrl-c).)
-
-2. Now open your favorite (standards compliant) web browser. In the address bar type:   
+2. Now open your favourite (standards compliant) web browser. <br>.In the address bar type:   
 `localhost:5000` (If your server is listening on a different port, substitute that number for 5000.)    
 Press Enter.
 
