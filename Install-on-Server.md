@@ -24,8 +24,7 @@ ____________
 
 ## <a name="1"></a>1. Install Prerequisites
 
-> **Tip:**  
-> Some of these prerequisites come preinstalled with certain operating systems. Before installing, verify if it is already installed by [checking for its version.](Just-Enough-Command-Line-for-Installing#check-version)
+> **Tip:** Some of these prerequisites come preinstalled with certain operating systems. Before installing, verify if it is already installed by [checking for its version.](Just-Enough-Command-Line-for-Installing#check-version)
 
 The authoring tool will not run without the following:
 * git <a href="http://git-scm.com/downloads" target="_blank">git-scm.com/downloads</a>
@@ -51,8 +50,7 @@ If you are installing Git for the first time, don't forget to configure it:
 `git config --global user.email "youremail@domain.com"`
 
 ### Install Node.js
-> **IMPORTANT:** 
-> The authoring tool supports Node.js v8.x. Please ensure your machine matches this, as you will experience compatibility issues otherwise!
+> **IMPORTANT:** The authoring tool supports Node.js v8.x. Please ensure your machine matches this, as you will experience compatibility issues otherwise!
 
 *[Node](https://nodejs.org/) plays two important roles: it gives us the node package manager (npm) that will download and install other modules & plugins that the authoring tool requires; and it provides a light-weight web server that will run the tool’s code.*
 
@@ -80,8 +78,7 @@ If npm is installed, a version number will be displayed. If not, you’ll need t
 
 ### Install Grunt
 
-> **Tip:**  
-> Windows Users Note: Run these commands in GIT Bash if you installed GIT using default settings
+> **Tip:** Windows Users Note: Run these commands in GIT Bash if you installed GIT using default settings
 
 *A command line interface (CLI) allows us to issue commands to a particular program using the command line of a terminal window. [Grunt](https://gruntjs.com/) is a 'task runner' that handles all the necessary actions required to build the course.*
 
@@ -93,8 +90,7 @@ Including the `-g` tells npm to install the CLI globally. That means you will be
 *When you make selections in the authoring tool and enter course content, all of it is saved in a database called MongoDB.* 
 
 <a href="http://docs.mongodb.org/manual/installation/#installation-guides" target="_blank">MongoDB Installation Guides</a>  
->**Tip:**  
->System administrators might find <a href="https://robomongo.org/" target="_blank">Robomongo</a> helpful. Adapt core developers have.
+>**Tip:** System administrators might find <a href="https://robomongo.org/" target="_blank">Robo 3T</a> helpful. Adapt core developers have.
 
 ## <a name="2"></a>2. Clone the Adapt_Authoring Project
 
@@ -116,11 +112,9 @@ Be patient; it can take a few minutes to complete. If any error occurs, read the
 ## <a name="4"></a>4. Run the Install Script
 
 The final script will help you configure the authoring tool. Most configuration questions will appear with a default answer already in place. And most times you can just accept the default values by pressing the Enter key. The only input you are required to provide are an email address and password for the super user account. (The questions about the super user account is not the same as the SMTP service or the master tenant.) The super user's email address and password will be used to login to the authoring tool. 
->**Note:**  
->FFmpeg is not used by default. When the question "Will ffmpeg be used?" N for no will appear as the default. If FFmpeg is installed and you want to use it, type Y before pressing the Enter key.
+>**Note:** FFmpeg is not used by default. When the question "Will ffmpeg be used?" N for no will appear as the default. If FFmpeg is installed and you want to use it, type Y before pressing the Enter key.
 
->**Note:**  
->Configuration questions will ask about SMTP service, SMTP username, SMTP password, and Sender email address. The authoring tool uses email addresses as user names and password resets via e-mail. In the future other notification may be possible. If password resets are not important to you or if you do not have information about your SMTP server, accept the default of "none" for the SMTP service and leave the others blank.  
+>**Note:** Configuration questions will ask about SMTP service, SMTP username, SMTP password, and Sender email address. The authoring tool uses email addresses as user names and password resets via e-mail. In the future other notification may be possible. If password resets are not important to you or if you do not have information about your SMTP server, accept the default of "none" for the SMTP service and leave the others blank.  
 
 [Run the following command.][cmd-line]  
 `node install```
@@ -146,7 +140,6 @@ Press Enter.
 When the login page appears, enter the super user's e-mail address and password.  
 
 ----------------------
-> **Help Us Improve:**  
-> If you notice errors or omissions in these instructions, please inform us by [leaving a comment in Issues](https://github.com/adaptlearning/adapt_authoring/issues/606).  
+> **Help Us Improve:** If you notice errors or omissions in these instructions, please inform us by [leaving a comment in Issues](https://github.com/adaptlearning/adapt_authoring/issues/606).  
 
 [cmd-line]: Just-Enough-Command-Line-for-Installing
