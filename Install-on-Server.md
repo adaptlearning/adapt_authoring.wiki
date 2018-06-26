@@ -143,10 +143,7 @@ First you're going to start the web server that comes with Node; and then you're
 As the server starts, it will report in the terminal: `Server started listening on port 5000`<br>
 If your server is listening on a different port, take note of it.
 (To stop the server, make the terminal the active window, then [press Ctrl+C](Just-Enough-Command-Line-for-Installing#ctrl-c).)
-2. **Try it out!** <br>Open your favourite (standards compliant) web browser, and in the address bar type: `localhost:5000` (If your server is listening on a different port, substitute that number for 5000.)    
-Press Enter.
-
-When the login page appears, enter the super user's e-mail address and password.  
+2. **Try it out!** <br>Open your favourite (standards compliant) web browser, and navigate to: `localhost:5000` (If your server is listening on a different port, make sure to use that instead of 5000).<br>When the login page appears, enter the super user's e-mail address and password.  
 
 ----------------------
 > **Help Us Improve:** If you notice errors or omissions in these instructions, please inform us by [leaving a comment in Issues](https://github.com/adaptlearning/adapt_authoring/issues/606).  
