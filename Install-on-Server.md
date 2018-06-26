@@ -138,7 +138,7 @@ As the server starts, it will report in the terminal:<br>
 `Server started listening on port 5000`  
 If your server is listening on a different port, take note of it.
 (To stop the server, make the terminal the active window, then [press Ctrl+C](Just-Enough-Command-Line-for-Installing#ctrl-c).)
-2. Now open your favourite (standards compliant) web browser. <br>.In the address bar type:   
+2. **Open your favourite (standards compliant) web browser** <br>.In the address bar type:   
 `localhost:5000` (If your server is listening on a different port, substitute that number for 5000.)    
 Press Enter.
 
