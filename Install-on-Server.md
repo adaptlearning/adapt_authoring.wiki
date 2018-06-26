@@ -42,12 +42,14 @@ The following is optional but makes life more enjoyable:
 Adapt source code and most of the code it depends on is hosted here on GitHub. Git makes it easy download and update source code. The Adapt code will use it later during installation.  
 
 To check if Git is already installed, [run the following command][cmd-line].  
-`git --version`   
+```git --version```
 To install Git, <a href="http://git-scm.com/downloads" target="_blank">download it</a> and install following the <a href="http://git-scm.com/book/en/v2/Getting-Started-Installing-Git" target="_blank">instructions on Git's website</a>.  
 
 If you are installing Git for the first time, don't forget to configure it:  
-`git config --global user.name "Your Name"`  
-`git config --global user.email "youremail@domain.com"`
+```
+git config --global user.name "Your Name"
+git config --global user.email "youremail@domain.com"
+```
 
 ### Install Node.js
 > **IMPORTANT:** The authoring tool supports Node.js v8.x. Please ensure your machine matches this, as you will experience compatibility issues otherwise!
@@ -55,7 +57,9 @@ If you are installing Git for the first time, don't forget to configure it:
 *[Node](https://nodejs.org/) plays two important roles: it gives us the node package manager (npm) that will download and install other modules & plugins that the authoring tool requires; and it provides a light-weight web server that will run the tool’s code.*
 
 [Open a terminal window.][cmd-line] Check if node is already installed by entering the following command.  
-`node -v `   
+```
+node -v 
+```   
 If node is installed, a version number will be displayed. 
 
 Node version managers, such as [nodist (Windows)](https://github.com/marcelklehr/nodist) or [nvm (OS X, Linux)](https://github.com/creationix/nvm), make it easy to switch between versions of node. It is recommended that you use one. Follow their instructions to install.
@@ -66,7 +70,9 @@ If you prefer not to use a version manager, the <a href="https://github.com/joye
 *npm (a node package manager) is used to download and install the stuff the authoring tool depends on. It comes with Node.js, so we simply want to make sure that nothing prevented it from installing.*
 
 [Open a terminal window.][cmd-line] Check if npm is installed by entering the following command.  
-`npm -v`  
+```
+npm -v
+```  
 If npm is installed, a version number will be displayed. If not, you’ll need to troubleshoot. Because npm is installed along with Node.js, it is likely that node did not install correctly. Consider reinstalling node.
 
 ### Install FFmpeg
@@ -83,7 +89,9 @@ If npm is installed, a version number will be displayed. If not, you’ll need t
 *A command line interface (CLI) allows us to issue commands to a particular program using the command line of a terminal window. [Grunt](https://gruntjs.com/) is a 'task runner' that handles all the necessary actions required to build the course.*
 
 To install:  
-`npm install -g grunt-cli`  
+```
+npm install -g grunt-cli
+```  
 Including the `-g` tells npm to install the CLI globally. That means you will be able to issue commands to these programs no matter what folder is your current working directory. If the command fails, try [running it again with elevated permissions](Just-Enough-Command-Line-for-Installing#elev-perm). 
 
 ### Install MongoDB
@@ -97,44 +105,45 @@ Including the `-g` tells npm to install the CLI globally. That means you will be
 The Adapt authoring tool is hosted [here](https://github.com/adaptlearning/adapt_authoring) on GitHub. You need a copy of it on your computer.   
 
 Running the following command will create a folder named "adapt_authoring" that will contain the project source code. Using the [command prompt, navigate to a folder][cmd-line] where you want this to be created. Then run the following command.  
-`git clone https://github.com/adaptlearning/adapt_authoring.git`
+```
+git clone https://github.com/adaptlearning/adapt_authoring.git
+```
 
 ## <a name="3"></a>3. Install the Required npm Packages
 
 It is essential that you verify that the MongoDB service has started and is running. Installation will fail if the MongoDB service has stopped. (If you installed on Linux, the service should automatically start. OSX users may have to manually run mongod from a terminal. Windows users may have to start it manually; verify using the Services tab of the Task Manager.)
 
 [Navigate][cmd-line] to the adapt_authoring folder you cloned earlier to make it the [current working directory][cmd-line]. Run the following command:  
-`npm install --production`  
->Note: The *--production* option bypasses the installation of PhantomJS. PhantomJS is not required nor useful for authoring courses. Software developers who want to include it should omit the *--production* option.  
+```
+npm install --production
+```  
+> Note: The *--production* option bypasses the installation of PhantomJS. PhantomJS is not required nor useful for authoring courses. Software developers who want to include it should omit the *--production* option.  
 
 Be patient; it can take a few minutes to complete. If any error occurs, read the output. Determine if you forgot to install one of the prerequisites or if one failed to install properly. If you need assistance troubleshooting, consult the Adapt community's <a href="https://community.adaptlearning.org/mod/forum/view.php?id=4" target="_blank">Technical Discussion Forum</a>. If this script completes successfully, you get to run the install script. 
 
 ## <a name="4"></a>4. Run the Install Script
 
 The final script will help you configure the authoring tool. Most configuration questions will appear with a default answer already in place. And most times you can just accept the default values by pressing the Enter key. The only input you are required to provide are an email address and password for the super user account. (The questions about the super user account is not the same as the SMTP service or the master tenant.) The super user's email address and password will be used to login to the authoring tool. 
->**Note:** FFmpeg is not used by default. When the question "Will ffmpeg be used?" N for no will appear as the default. If FFmpeg is installed and you want to use it, type Y before pressing the Enter key.
+> **Note:** FFmpeg is not used by default. When the question "Will ffmpeg be used?" N for no will appear as the default. If FFmpeg is installed and you want to use it, type Y before pressing the Enter key.
 
->**Note:** Configuration questions will ask about SMTP service, SMTP username, SMTP password, and Sender email address. The authoring tool uses email addresses as user names and password resets via e-mail. In the future other notification may be possible. If password resets are not important to you or if you do not have information about your SMTP server, accept the default of "none" for the SMTP service and leave the others blank.  
+> **Note:** Configuration questions will ask about SMTP service, SMTP username, SMTP password, and Sender email address. The authoring tool uses email addresses as user names and password resets via e-mail. In the future other notification may be possible. If password resets are not important to you or if you do not have information about your SMTP server, accept the default of "none" for the SMTP service and leave the others blank.  
 
 [Run the following command.][cmd-line]  
-`node install```
+```
+node install
+```
 
-If all goes well, you'll receive the following message:  
-`Done, without errors.`  
-And you'll be instructed to  
-`Run the command 'node server'`  
+If all goes well, you'll receive the following message: `Done, without errors.`, and you'll be instructed to `Run the command 'node server'`.  
 
 ## <a name="5"></a>5. Run the Application
 First you're going to start the web server that comes with Node; and then you're going to use a browser to access the authoring tool.
 
 1. **Run the install command** [(cmd tips)][cmd-line] <br/>
-`node server`
-As the server starts, it will report in the terminal:<br>
-`Server started listening on port 5000`  
+`node server`<br>
+As the server starts, it will report in the terminal: `Server started listening on port 5000`<br>
 If your server is listening on a different port, take note of it.
 (To stop the server, make the terminal the active window, then [press Ctrl+C](Just-Enough-Command-Line-for-Installing#ctrl-c).)
-2. **Open your favourite (standards compliant) web browser** <br>.In the address bar type:   
-`localhost:5000` (If your server is listening on a different port, substitute that number for 5000.)    
+2. **Try it out!** <br>Open your favourite (standards compliant) web browser, and in the address bar type: `localhost:5000` (If your server is listening on a different port, substitute that number for 5000.)    
 Press Enter.
 
 When the login page appears, enter the super user's e-mail address and password.  
