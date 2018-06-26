@@ -51,7 +51,8 @@ If you are installing Git for the first time, don't forget to configure it:
 `git config --global user.email "youremail@domain.com"`
 
 ### Install Node.js
-**IMPORTANT: At the time of writing, the authoring tool supports the v6.x LTS release of Node.js.** Please do not use the 'Current' release as this is unlikely to work!
+> **IMPORTANT:** 
+> The authoring tool supports Node.js v8.x. Please ensure your machine matches this, as you will experience compatibility issues otherwise!
 
 *[Node](https://nodejs.org/) plays two important roles: it gives us the node package manager (npm) that will download and install other modules & plugins that the authoring tool requires; and it provides a light-weight web server that will run the tool’s code.*
 
