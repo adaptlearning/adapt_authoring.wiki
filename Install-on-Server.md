@@ -1,4 +1,8 @@
-The Adapt authoring tool is intended to be installed on a server for use by an e-learning team. It may also be installed on personal computers and laptops for use by individuals. This installation method requires the user to manually install and configure software including git, node, and MongoDB. It requires the installer to take steps that are typically hidden within a packaged installer. A more succinct version of installation instructions is available on this wiki page: [Developer's Install](Developer's-Install).  
+The Adapt authoring tool is intended to be installed on a publicly accessible web server, may also be installed on personal computers and laptops for use by individuals. 
+
+This installation method requires the user to manually install and configure software including git, Node.js, and MongoDB, and requires the installer to take steps that are typically hidden within a packaged installer. If you are not confident in doing this, we recommend you seek guidance prior to attempting an install by yourself.
+
+A more succinct version of installation instructions is available on the [Developer's Install](Developer's-Install) wiki page.  
 
 ## Installation Overview
 1. **<a href="#1">Install prerequisites.</a>**  
@@ -25,7 +29,7 @@ ____________
 
 The authoring tool will not run without the following:
 * git <a href="http://git-scm.com/downloads" target="_blank">git-scm.com/downloads</a>
-* Node.js 6.x (and NPM) <a href="http://nodejs.org/" target="_blank">nodejs.org</a>
+* Node.js **v8.x** (and NPM) <a href="http://nodejs.org/" target="_blank">nodejs.org</a>
 * MongoDB <a href="http://docs.mongodb.org/manual/" target="_blank">docs.mongodb.org/manual</a>
 
 The following is optional but makes life more enjoyable:
