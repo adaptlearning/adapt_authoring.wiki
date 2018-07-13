@@ -26,6 +26,8 @@ ____________
 
 > **Tip:** Some of these prerequisites come preinstalled with certain operating systems. Before installing, verify if it is already installed by [checking for its version.](Just-Enough-Command-Line-for-Installing#check-version)
 
+### For a full list of recommended system requirements see [here](https://github.com/adaptlearning/adapt_authoring/wiki/Recommended-system-requirements)
+
 The authoring tool will not run without the following:
 * git <a href="http://git-scm.com/downloads" target="_blank">git-scm.com/downloads</a>
 * Node.js **v8.x** (and NPM) <a href="http://nodejs.org/" target="_blank">nodejs.org</a>
