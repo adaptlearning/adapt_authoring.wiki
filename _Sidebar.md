@@ -38,6 +38,7 @@ For Developers
 * [Peer Code Review](https://github.com/adaptlearning/adapt_framework/wiki/Peer-Code-Review)  
 * [Web Security Audit](Web-Security-Audit)  
 * [Properties Schema](Properties-Schema)
+* [Recommended System Requirements](Recommended-system-requirements)
 
 ### Frontend app
 
