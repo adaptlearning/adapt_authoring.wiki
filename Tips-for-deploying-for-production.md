@@ -1,4 +1,4 @@
-If you're planning to deploy a **publicly accessible** instance of the authoring tool for use in production (i.e. one that's available over the internet) there are a few things you should think about to avoid disaster.
+If you're planning to deploy an instance of the authoring tool for use in a production environment, there are a few things you should think about to avoid disaster.
 
 _**Note**: none of the below are specific to Adapt or the authoring tool, and should all be familiar features for your resident Node.js/MongoDB sysadmin._
 
