@@ -7,8 +7,8 @@ The 'server application' here references the part of the authoring tool which is
 
 ## Software
 - Modern, unix-based operating system (e.g. Ubuntu, Mac OS X)
-- Node.js 6.x.x & NPM
-- MongoDB 3.x.x
+- Node.js 8.x & NPM
+- MongoDB 4.x
 
 ## Hardware
 There are no special requirements hardware-wise, just that it support the above.
