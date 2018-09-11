@@ -11,6 +11,7 @@ The global tool configuration settings live in `conf/config.json`. This file is 
 - [Database options](#database-options)
 - [SMTP/Mail options](#smtpmail-options)
 - [Master tenant options](#master-tenant-options)
+- [CKEditor options](#ckedito-options)
 
 # General options
 | Name | Type | Expected values | Description |
@@ -72,3 +73,9 @@ For more on configuring a mail server, go to [this page](https://github.com/adap
 | ---- | ---- | --------------- | ----------- |
 | `masterTenantName`* | *String* | - | Name of the tool's master tenant |
 | `masterTenantID`* | *String* | - | ID of the master tenant. |
+
+# CKEditor options
+| Name | Type | Expected values | Description |
+| ---- | ---- | --------------- | ----------- |
+| `ckEditorExtraAllowedContent` | *String* | - | Overwrite CKEditor config for [content filtering](https://ckeditor.com/docs/ckeditor4/latest/guide/dev_acf.html#automatic-mode-and-allow-additional-tagsproperties). |
+| `ckEditorEnterMode` | *String* | `"ENTER_P"`, `"ENTER_BR"`, `"ENTER_DIV"` | [Configure](https://ckeditor.com/docs/ckeditor4/latest/guide/dev_enterkey.html) the behaviour of the ENTER key. |
