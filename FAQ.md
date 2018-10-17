@@ -61,7 +61,7 @@ Developers have been encouraged to register their completed plug-ins in the Adap
 `adapt search`  
 It will generate a list of all plug-ins that have been properly registered. Registration is not an indication of bug-free code, maintained code, or the ability to work in every situation. It is simply a way to make locating plug-ins easier. Be sure to understand the [potential limitations](#cpop) of using a non-core plug-in. 
 
-To install a plug-in while using the Adapt framework, run the "adapt install" command followed by the pug-in's name, as in the example that follows.  
+To install a plug-in while using the Adapt framework, run the "adapt install" command followed by the plug-in's name, as in the example that follows.  
 `adapt install adapt-contrib-hotgraphic`
 
 To install a plug-in in the Authoring tool, download the plug-in's source code ("Download ZIP") from GitHub. Then use the authoring tool's Plugin Management to upload the zipped source code file.  
