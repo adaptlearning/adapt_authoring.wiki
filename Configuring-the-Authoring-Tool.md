@@ -24,6 +24,7 @@ The global tool configuration settings live in `conf/config.json`. This file is 
 | `authoringToolRepository`* | *String* | - | A git repository to be used for the authoring tool application source |
 | `frameworkRepository`* | *String* | - | A git repository to be used for the framework source |
 | `frameworkRevision`* | *String* | - | A valid [git revision](https://git-scm.com/docs/revisions) for the `frameworkRepository` specified above |
+|`maxLoginAttempts`|*Number*|-|Number of failed login attempts until a user is locked|
 |`maxFileUploadSize`|*String*|-|File upload limit (for course assets, plugins, course import, ...), defaults to `200mb`. Supported units: b,kb,mb,gb,tb |
 
 # Feature options
