@@ -11,3 +11,6 @@ The Adapt authoring tool is an application to allow you to quickly build content
 |----------------------------|---------------------------------|-------------------------------|
 | [Install Guide](Installing-the-Authoring-Tool) | [Project & Community](https://www.adaptlearning.org) |  [The Node App](https://github.com/adaptlearning/adapt_authoring/wiki/the-node-app) | 
 | A step-by-step guide to installing and running Adapt Authoring Tool | About the open-source project, our community and how to contribute | Detailed technical documentation on Adapt Authoring Tool |
+
+**Configuring the Authoring Tool**  
+[Configuration options](https://github.com/adaptlearning/adapt_authoring/wiki/Configuring-the-Authoring-Tool)
