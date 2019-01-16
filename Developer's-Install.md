@@ -6,8 +6,6 @@ ____________
 
 ## 1. Install Prerequisites  
 
-> **Tip**: for advice on installing the prerequisites on Windows, check out [this page](https://github.com/adaptlearning/adapt_authoring/wiki/Install-Pre-requisites-on-Windows-Systems).
-
 The authoring tool requires the following:
 * git <a href="http://git-scm.com" target="_blank">git-scm.com</a>
 * Node.js <a href="http://nodejs.org/" target="_blank">nodejs.org</a>. The authoring tool supports [**v8**](https://github.com/nodejs/Release) of Node.js. We recommend using a node version manager such as [nodist (Windows)](https://github.com/marcelklehr/nodist) or [nvm (OS X, Linux)](https://github.com/creationix/nvm), to easily switch between versions of node.
