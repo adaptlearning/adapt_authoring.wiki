@@ -29,7 +29,7 @@ For End Users
 
 For Developers
 --------------
-* [Developer's Install](Developer's-Install)
+* [Installation](Installing-the-Authoring-Tool)
 * [Extending the authoring tool](Extending-the-authoring-tool)
 * [Contributing to the Adapt Project](https://github.com/adaptlearning/adapt_framework/wiki/Contributing-to-the-Adapt-Project)
 * [Git process](Git-process)
