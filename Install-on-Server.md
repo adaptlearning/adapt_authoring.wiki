@@ -2,8 +2,6 @@ The Adapt authoring tool is intended to be installed on a publicly accessible we
 
 This installation method requires the user to manually install and configure software including git, Node.js, and MongoDB, and requires the installer to take steps that are typically hidden within a packaged installer. If you are not confident in doing this, we recommend you seek guidance prior to attempting an install by yourself.
 
-A more succinct version of installation instructions is available on the [Developer's Install](Developer's-Install) wiki page.  
-
 ## Installation Overview
 1. **<a href="#1">Install prerequisites.</a>**  
 The authoring tool and the Adapt framework depend on other software to run. We’ve got to make sure these are in place first.
