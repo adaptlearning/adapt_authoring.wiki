@@ -8,9 +8,7 @@ Upon installation you can begin [creating responsive e-learning courses](Creatin
 
 The purpose of the authoring tool is to bring the power of the framework to persons whose technical skill sets are limited. While installation is getting easier, it still requires the installer to take steps that are typically hidden within a packaged installer. You can expect that installation methods will continue to develop as the tool itself develops; at present, it requires use of the command line (i.e., terminal, command prompt window, git bash, etc.), though only [basic skills](Just-Enough-Command-Line-for-Installing) are needed.  
 
-## Installation Methods  
-
-### Install manually  
+## Installation  
 **Summary:** This method requires you to install NodeJS, Grunt, Adapt CLI, MongoDB, and to download and unzip the authoring tool repository before proceeding. Installation creates the authoring tool as a node application running on your system.  
 **Recommended for:** Persons with a technical background who want more control over configuration options. Developers who want to contribute code to the Adapt authoring tool project. The authoring tool is intended to be installed on a server for use by a team. Nonetheless, it may be installed on a stand-alone computer for use by an individual.   
 **Advantages:** Control over configuration variables and MongoDB. Does not require the use of a virtual machine.  
