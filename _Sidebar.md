@@ -45,7 +45,6 @@ For Developers
 * [Semantic version numbers](https://github.com/adaptlearning/adapt_framework/wiki/Semantic-Version-numbers)
 * [Regression Testing](Regression-testing)
 * [Peer Code Review](https://github.com/adaptlearning/adapt_framework/wiki/Peer-Code-Review)  
-* [Recommended System Requirements](Recommended-system-requirements)
 
 ----------------
 
@@ -56,5 +55,6 @@ For Developers
 * [FAQ](FAQ)
 * [Installing FFmpeg](Installing-FFmpeg)
 * [Just Enough Command Line for Installing](Just-Enough-Command-Line-for-Installing)
+* [Recommended System Requirements](Recommended-system-requirements)
 * [Troubleshooting](Troubleshooting)
 * [Web Security Audit](Web-Security-Audit)
