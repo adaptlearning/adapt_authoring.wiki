@@ -149,3 +149,6 @@ The rest module is used to attach routes to the rest api. This is how other comp
 ### <a name="tagging"></a> Tagging
 
 Tagging gives us a way of grouping various resources together. This can be used to facilitate searching, but we also envision that grouping together users and setting permissions for those groupings will also be possible. We envision that entities are linked to tags with a resource string identical to those used in the policy statements used by the permissions module.
+
+## Sub-modules
+* [Mailer](Mailer)
