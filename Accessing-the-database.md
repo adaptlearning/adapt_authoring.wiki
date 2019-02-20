@@ -10,7 +10,7 @@ If you're well-versed in using the command line, you can query the database from
 
 To access the shell, you need to execute the `mongo` command (on Windows, type `mongo.exe`). If `mongo`/`mongo.exe` is run without any arguments, it assumes that your database is local (`localhost` port `27017`). If this is not the case, you will need to run something like the following:
 ```
-mongo --host <host> --port <port>
+mongo --host <your_host> --port <your_port>
 ```
 Once you're running the mongo shell, you should see something like the following: 
 ```
