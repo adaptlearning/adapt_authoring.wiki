@@ -81,7 +81,8 @@ Grunt is a 'task runner' which handles all the necessary actions required to bui
 <details>
 <summary>MongoDB</summary>
 MongoDB is the chosen database for the authoring tool.
-<br><a href="http://docs.mongodb.org/manual/installation/#installation-guides" target="_blank">Official install guide</a>  
+
+<a href="http://docs.mongodb.org/manual/installation/#installation-guides" target="_blank">Official install guide</a>  
 
 >**Tip:** System administrators might find <a href="https://robomongo.org/" target="_blank">Robo 3T</a> helpful (Adapt core developers sure have!).
 </details>
