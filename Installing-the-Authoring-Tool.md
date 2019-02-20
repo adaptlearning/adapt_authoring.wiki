@@ -71,7 +71,7 @@ _**Verify NPM is installed**: NPM (a node package manager) is used to download a
 
 <details>
 <summary>Grunt</summary>
-Grunt is a 'task runner' that handles all the necessary actions required to build the course.
+Grunt is a 'task runner' which handles all the necessary actions required to build the course.
 
 <a href="https://www.ffmpeg.org/index.html" target="_blank">Official install guide</a>
 
@@ -81,8 +81,7 @@ Grunt is a 'task runner' that handles all the necessary actions required to buil
 <details>
 <summary>MongoDB</summary>
 MongoDB is the chosen database for the authoring tool.
-
-<a href="http://docs.mongodb.org/manual/installation/#installation-guides" target="_blank">MongoDB Installation Guides</a>  
+<br><a href="http://docs.mongodb.org/manual/installation/#installation-guides" target="_blank">Official install guide</a>  
 
 >**Tip:** System administrators might find <a href="https://robomongo.org/" target="_blank">Robo 3T</a> helpful (Adapt core developers sure have!).
 </details>
