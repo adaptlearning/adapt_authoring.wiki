@@ -39,7 +39,7 @@ Now you're connected to the database, there's a number of things you can do. You
 show collections
 
 # returns records in the collection that match the passed search criteria
-db.<collection>.find(<search criteria>)
+db.<collection>.find(<search_criteria>)
 ```
 
 
