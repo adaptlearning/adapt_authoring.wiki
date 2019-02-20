@@ -31,6 +31,26 @@ In addition to the above folders, you'll also find a single Javascript file (in 
 
 This is the entry point for the module, and usually loads in the relevant Javascript files when needed (usually triggered by a specific event). This is usually the place to go if you're looking for where a specific module starts executing.
 
+## Modules
+
+### Core
+* [Core Events](Core-Events)
+* [Modal](Modal)
+* [Router](Router)
+* [Permissions](Permissions)
+* [Scaffold](Scaffold)
+* [Location](Location)
+* [Navigation](Navigation)
+* [Sidebar](Sidebar)
+
+### Sub-modules
+* [Global Menu](GlobalMenu)
+* [Context Menu](Context-Menu)
+* [Asset Management](Asset-Management-API)
+* [Plugin Management](Plugin-Management-API)
+* [User Management](User-Management-API)
+* [Notify](Notify)
+
 ## Further reading
 - [Transcript from a Skype chat discussing architecture](https://github.com/adaptlearning/adapt_authoring/wiki/Front-end-architecture-discussion-transcript-%5B07-02-2014%5D)
 
