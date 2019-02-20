@@ -34,7 +34,7 @@ ____________
 
 ## <a name="1"></a>1. Install Prerequisites
 
-> **Tip:** Some of these prerequisites come preinstalled with certain operating systems. Before installing, verify what you have installed already by [checking for its version.](Just-Enough-Command-Line-for-Installing#using-version-number-to-determine-if-a-program-has-been-installed)
+> **Tip:** Some of these come preinstalled with certain operating systems. Before continuing, verify what you have already by [checking for its version](Just-Enough-Command-Line-for-Installing#using-version-number-to-determine-if-a-program-has-been-installed) (also make sure it's a version that's compatible with the authoring tool).
 
 **For a full list of recommended system requirements see [here](https://github.com/adaptlearning/adapt_authoring/wiki/Recommended-system-requirements)**
 
