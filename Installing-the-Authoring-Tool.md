@@ -151,9 +151,6 @@ As the server starts, it will report in the terminal: `Server started listening 
 (To stop the server, make the terminal the active window, then [press Ctrl+C](Just-Enough-Command-Line-for-Installing#ctrl-c).)
 2. **Try it out!** <br>Open your favourite (standards compliant 👼) web browser, and navigate to: `localhost:<YOUR_PORT>` <br>When the login page appears, enter the super user's e-mail address and password.  
 
-----------------------
-> **Help Us Improve:** If you notice errors or omissions in these instructions, please inform us by [leaving a comment in Issues](https://github.com/adaptlearning/adapt_authoring/issues/606).  
-
 [cmd-line]: Just-Enough-Command-Line-for-Installing
 
 # Troubleshooting  
@@ -177,3 +174,6 @@ If requesting help, please provide as much **relevant** information as possible;
 We also have an active (and very friendly) community in the [Adapt Gitter rooms](https://gitter.im/adaptlearning/home). 
 
 The same rules as above apply when asking questions here. Also, please respect the users in the room and don't demand an instant response; everyone is in there voluntarily, and often in addition to a full-time job.
+
+----------------------
+> **Help Us Improve:** If you notice errors or omissions in these instructions, please inform us by [leaving a comment in Issues](https://github.com/adaptlearning/adapt_authoring/issues/606).  
