@@ -9,7 +9,7 @@ Upon installation, you can begin [creating responsive e-learning courses](Creati
 # What skills are needed for installation?  
 The purpose of the authoring tool is to bring the power of the framework to non-technical persons.
 
-This being said (and while installation is getting easier), installation requires the user to manually install and configure software including git, Node.js, and MongoDB, and requires the installer to take steps that are typically hidden within a packaged installer. If you are not confident in doing this, we recommend you seek guidance prior to attempting an install by yourself.
+This being said (and while installation is getting easier), it requires the user to manually install and configure software including git, Node.js, and MongoDB, and take steps that are typically hidden within a packaged installer. If you are not confident in doing this, we recommend you seek guidance prior to attempting an install by yourself.
 
 # Installation  
 The Adapt authoring tool is intended to be installed on a publicly accessible web server, but may also be installed on personal computers for use by individuals. 
@@ -22,13 +22,13 @@ The authoring tool and the Adapt framework depend on other software to run. We�
 We’ll download the code from its repository on GitHub. 
 
 3. **<a href="#3">Install the required npm packages.</a>**
-<br>We'll install some packages required by the adapt_authoring code.
+<br>We'll install some packages required by the authoring tool code.
 
-4. **<a href="#4">Run the install script.</a>**  
-The install script will use the prerequisite software you installed to find instructions within the project code. It will download more components and make connections between all the pieces.
+4. **<a href="#4">Run the install script.</a>** 
+The application will be compiled and configured to your environment, ready for use.
 
 5. **<a href="#5">Run the application.</a>**
-By this point we’ll have all the project pieces in place. In order to access the authoring tool, we need three things running: the database, a web server, and a browser. We’ll get these going, then log in to the authoring tool.
+By this point we’ll have all the project pieces in place, and can log in to the authoring tool!
 
 ____________
 
