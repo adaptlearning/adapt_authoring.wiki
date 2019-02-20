@@ -162,21 +162,18 @@ If you experience difficulties during installation, there are two main places yo
 
 ## The community forums
 
-The [Adapt community technical forum](https://community.adaptlearning.org/mod/forum/view.php?id=4) already has a wealth of discussion on installation advice. Please have a good look around in the existing posts for possible solutions, as the likelihood is that someone else has encountered the same problem as you (and hopefully resolved it). 
+The [technical discussion forum](https://community.adaptlearning.org/mod/forum/view.php?id=4) has a wealth of posts on installation advice; the likelihood is that someone else has already encountered and solved your problem. 
 
-If requesting help, please provide as much relevant information as possible to give the community a fighting chance in helping you out. 
-
-Remember: the less (useful) information you give, the less likely you'll get a response.
-
-Try to at least include the following information: 
+If requesting help, please provide as much **relevant** information as possible; the less (useful) information you give, the less likely you'll get a response. Try to at least include the following: 
 
 - Your computer's operating system
-- The versions of Adapt you are attempting to install 
+- The version of Adapt you're attempting to install 
 - What steps you took before trouble was encountered
-- Any error messages that were displayed<br>_**Tip**: Refrain from pasting long server logs, as this makes your post hard to read, and therefore less likely to receive responses._
+- Any error messages that were displayed
+> _**Tip**: Refrain from pasting long server logs, as this makes your post hard to read, and therefore less likely to receive responses._
 
 ## Gitter
 
 We also have an active (and very friendly) community in the [Adapt Gitter rooms](https://gitter.im/adaptlearning/home). 
 
-The same rules as above apply when asking questions here. Also, please respect the users in the room and don't demand an instant response; everyone there is donating their time in addition to their full-time jobs.
+The same rules as above apply when asking questions here. Also, please respect the users in the room and don't demand an instant response; everyone is in there voluntarily, and often in addition to a full-time job.
