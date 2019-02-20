@@ -45,8 +45,8 @@ db.<collection>.find(<search criteria>)
 
 ### TODO shell commands
 
-## Robomongo 
+## Robo3T
 
-If you prefer interacting with a user-interface to using the command line, we recommend you try [Robomongo](http://robomongo.org/), which is free, cross-platform and very easy to use.
+If you prefer interacting with a user-interface to using the command line, we recommend you try [Robo3T](https://robomongo.org/download), which is free, cross-platform and very easy to use.
 
-### TODO robomongo instructions
+### TODO Robo3T instructions
