@@ -7,11 +7,11 @@ The 'server application' here references the part of the authoring tool which is
 
 ## Software
 - Modern, unix-based operating system (e.g. Ubuntu, Mac OS X)
-- Node.js 8.x & NPM
+- Node.js _Active LTS_ & associated NPM (currently v10.x)
 - MongoDB 4.x
 
 ## Hardware
-There are no special requirements hardware-wise, just that it support the above.
+There are no special requirements for hardware, just that it support the above.
 
 # Front-end web application
 The 'front-end web application' here refers to the web-based user interface the end user will experience.
