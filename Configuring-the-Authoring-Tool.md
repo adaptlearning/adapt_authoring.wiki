@@ -25,7 +25,7 @@ The global tool configuration settings live in `conf/config.json`. This file is 
 | `frameworkRepository`* | *String* | - | A git repository to be used for the framework source |
 | `frameworkRevision`* | *String* | - | A valid [git revision](https://git-scm.com/docs/revisions) for the `frameworkRepository` specified above |
 |`maxLoginAttempts`|*Number*|-|Number of failed login attempts until a user is locked|
-|`maxFileUploadSize`|*String*|-|File upload limit (for course assets, plugins, course import, ...), defaults to `200mb`. Supported units: b,kb,mb,gb,tb |
+|`maxFileUploadSize`|*String*|-|File upload limit (for course assets, plugins, course import, ...), defaults to `200mb`. Supported units: `b`, `kb`, `mb`, `gb`, `tb` |
 
 # Feature options
 | Name | Type | Expected values | Description |
@@ -68,7 +68,7 @@ For more on configuring a mail server, go to [this page](https://github.com/adap
 | `smtpPassword` | *String* | - | Password for the above |
 | `fromAddress` | *String* | - | Email address to user as the sender on any emails |
 | `useSmtpConnectionUrl` | *Boolean* | `true`/`false` | Use a SMTP connection URL to connect to the SMTP server |
-| `smtpConnectionUrl` | *String* | `smtps://username:password@smtp.example.com/?pool=true` | If useSmtpConnectionUrl is set to true, you must provide a valid SMTP connection string |
+| `smtpConnectionUrl` | *String* | e.g. `smtps://username:password@smtp.example.com/?pool=true` | If useSmtpConnectionUrl is set to true, you must provide a valid SMTP connection string. |
 
 # Master tenant options
 | Name | Type | Expected values | Description |
