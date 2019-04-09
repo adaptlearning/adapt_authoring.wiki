@@ -1,5 +1,3 @@
-# Adapt Authoring Tool
-
 This is the documentation for the Adapt authoring tool.
 
 The Adapt authoring tool is an application to allow you to quickly build content for the [Adapt Framework](https://github.com/adaptlearning/adapt_framework). You can create an account, log in, create courses, add assets, components, extensions, and you can preview and publish your lovely content. 
