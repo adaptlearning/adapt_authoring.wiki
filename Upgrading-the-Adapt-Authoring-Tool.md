@@ -1,6 +1,5 @@
-### A note on legacy upgrades
-
-If you're upgrading an installation of the authoring tool earlier v0.4.0, see [this page](Upgrading-from-legacy-versions) for more information.
+> ### A note on legacy upgrades
+> If you're upgrading an installation of the authoring tool earlier v0.4.0, see [this page](Upgrading-from-legacy-versions) for more information.
 
 ## Before you start
 
