@@ -73,7 +73,7 @@ _**Verify NPM is installed**: NPM (a node package manager) is used to download a
 <summary>Grunt</summary>
 Grunt is a 'task runner' which handles all the necessary actions required to build the course.
 
-<a href="https://www.ffmpeg.org/index.html" target="_blank">Official install guide</a>
+<a href="https://gruntjs.com/getting-started" target="_blank">Official install guide</a>
 
 > **Tip:** Windows Users Note: Run these commands in Git Bash if you installed git using default settings
 </details>
