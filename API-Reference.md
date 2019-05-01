@@ -1,3 +1,5 @@
+See below for a list of all APIs exposed by the authoring tool's Node.js server.
+
 # Asset
 
 | Route | Method | Description |
