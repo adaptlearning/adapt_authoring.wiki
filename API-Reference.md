@@ -31,18 +31,18 @@ See below for a list of all APIs exposed by the authoring tool's Node.js server.
 | `/api/content/:type/switch/:id/:switchid` | `PUT` |  |
 | `/api/content/:type` | `GET` |  |
 | `/api/content/:type` | post |  |
-| `/api/content/clipboard/copy` | post |  |
-| `/api/content/clipboard/paste` | post |  |
+| `/api/content/clipboard/copy` |`POST` |  |
+| `/api/content/clipboard/paste` | `POST` |  |
 | `/api/content/schema` | `GET` |  |
 
 ## Plugins
 
 | Route | Method | Description |
 | ----- | ------ | ----------- |
-| `/api/extension/disable/:courseid` | post |  |
-| `/api/extension/enable/:courseid` | post |  |
-| `/api/menu/:menuid/makeitso/:courseid` | post |  |
-| `/api/theme/:themeid/makeitso/:courseid` | post |  |
+| `/api/extension/disable/:courseid` | `POST` |  |
+| `/api/extension/enable/:courseid` | `POST` |  |
+| `/api/menu/:menuid/makeitso/:courseid` | `POST` |  |
+| `/api/theme/:themeid/makeitso/:courseid` | `POST` |  |
 | `/api/theme/preview/:themename/:version` | `GET` |  |
 
 ## Course
@@ -57,7 +57,7 @@ See below for a list of all APIs exposed by the authoring tool's Node.js server.
 
 | Route | Method | Description |
 | ----- | ------ | ----------- |
-| `/api/upload/contentplugin` | post |  |
+| `/api/upload/contentplugin` | `POST` |  |
 
 ## Componenttype
 
@@ -67,7 +67,7 @@ See below for a list of all APIs exposed by the authoring tool's Node.js server.
 | `/api/componenttype/:id` | `PATCH` |  |
 | `/api/componenttype/:id` | `PUT` |  |
 | `/api/componenttype/checkversion/:id` | `GET` |  |
-| `/api/componenttype/update` | post |  |
+| `/api/componenttype/update` | `POST` |  |
 | `/api/componenttype` | `GET` |  |
 
 ## Extensiontype
@@ -78,7 +78,7 @@ See below for a list of all APIs exposed by the authoring tool's Node.js server.
 | `/api/extensiontype/:id` | `PATCH` |  |
 | `/api/extensiontype/:id` | `PUT` |  |
 | `/api/extensiontype/checkversion/:id` | `GET` |  |
-| `/api/extensiontype/update` | post |  |
+| `/api/extensiontype/update` | `POST` |  |
 | `/api/extensiontype` | `GET` |  |
 
 ## Menutype
@@ -89,7 +89,7 @@ See below for a list of all APIs exposed by the authoring tool's Node.js server.
 | `/api/menutype/:id` | `PATCH` |  |
 | `/api/menutype/:id` | `PUT` |  |
 | `/api/menutype/checkversion/:id` | `GET` |  |
-| `/api/menutype/update` | post |  |
+| `/api/menutype/update` | `POST` |  |
 | `/api/menutype` | `GET` |  |
 
 ## Themetype
@@ -100,7 +100,7 @@ See below for a list of all APIs exposed by the authoring tool's Node.js server.
 | `/api/themetype/:id` | `PATCH` |  |
 | `/api/themetype/:id` | `PUT` |  |
 | `/api/themetype/checkversion/:id` | `GET` |  |
-| `/api/themetype/update` | post |  |
+| `/api/themetype/update` | `POST` |  |
 | `/api/themetype` | `GET` |  |
 
 # Output
@@ -113,22 +113,22 @@ See below for a list of all APIs exposed by the authoring tool's Node.js server.
 | `/download/:tenant/:course` | `GET` |  |
 | `/export/:tenant/:course/download.zip` | `GET` |  |
 | `/export/:tenant/:course` | `GET` |  |
-| `/import` | post |  |
-| `/importsource` | post |  |
+| `/import` | `POST` |  |
+| `/importsource` | `POST` |  |
 | `/preview/:tenant/:course/*` | `GET` |  |
 
 # Role
 
 | Route | Method | Description |
 | ----- | ------ | ----------- |
-| `/api/role/:id/assign/:userid` | post |  |
-| `/api/role/:id/unassign/:userid` | post |  |
+| `/api/role/:id/assign/:userid` | `POST` |  |
+| `/api/role/:id/unassign/:userid` | `POST` |  |
 | `/api/role/:id` | `DELETE` |  |
 | `/api/role/:id` | `GET` |  |
 | `/api/role/:id` | `PATCH` |  |
 | `/api/role/:id` | `PUT` |  |
 | `/api/role` | `GET` |  |
-| `/api/role` | post |  |
+| `/api/role` | `POST` |  |
 
 # Tenant
 
@@ -140,7 +140,7 @@ See below for a list of all APIs exposed by the authoring tool's Node.js server.
 | `/api/tenant/:id` | `PUT` |  |
 | `/api/tenant/query` | `GET` |  |
 | `/api/tenant` | `GET` |  |
-| `/api/tenant` | post |  |
+| `/api/tenant` | `POST` |  |
 
 # User
 
@@ -156,9 +156,9 @@ See below for a list of all APIs exposed by the authoring tool's Node.js server.
 | `/api/user/me` | `GET` |  |
 | `/api/user/me` | `PATCH` |  |
 | `/api/user/me` | `PUT` |  |
-| `/api/user/resetpassword` | post |  |
+| `/api/user/resetpassword` | `POST` |  |
 | `/api/user` | `GET` |  |
-| `/api/user` | post |  |
+| `/api/user` | `POST` |  |
 
 # Auth
 
@@ -170,7 +170,7 @@ See below for a list of all APIs exposed by the authoring tool's Node.js server.
 | `/api/userpasswordreset/:token` | `GET` |  |
 | `/api/userpasswordreset/:token` | `PATCH` |  |
 | `/api/userpasswordreset/:token` | `PUT` |  |
-| `/api/createtoken` | post |  |
+| `/api/createtoken` | `POST` |  |
 
 # Miscellaneous
 
