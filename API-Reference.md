@@ -2,28 +2,28 @@ See below for a list of all APIs exposed by the authoring tool's Node.js server.
 
 # Asset
 
-| Route | Method | Description |
-| ----- | ------ | ----------- |
-| `/api/asset/:id` | `DELETE` |  |
-| `/api/asset/:id` | `GET` |  |
-| `/api/asset/:id` | `PATCH` |  |
-| `/api/asset/:id` | `PUT` |  |
-| `/api/asset/query` | `GET` |  |
-| `/api/asset/restore/:id` | `PATCH` |  |
-| `/api/asset/restore/:id` | `PUT` |  |
-| `/api/asset/serve/:id` | `GET` |  |
-| `/api/asset/thumb/:id` | `GET` |  |
-| `/api/asset/trash/:id` | `PATCH` |  |
-| `/api/asset/trash/:id` | `PUT` |  |
-| `/api/asset` | `POST` |  |
-| `/api/shared/asset/:id` | `GET` |  |
+| Route | Method | Description | Used? |
+| ----- | ------ | ----------- | :---: |
+| `/api/asset/:id` | `DELETE` |  |  |
+| `/api/asset/:id` | `GET` |  |  |
+| `/api/asset/:id` | `PATCH` |  |  |
+| `/api/asset/:id` | `PUT` |  |  |
+| `/api/asset/query` | `GET` |  |  |
+| `/api/asset/restore/:id` | `PATCH` |  |  |
+| `/api/asset/restore/:id` | `PUT` |  |  |
+| `/api/asset/serve/:id` | `GET` |  |  |
+| `/api/asset/thumb/:id` | `GET` |  |  |
+| `/api/asset/trash/:id` | `PATCH` |  |  |
+| `/api/asset/trash/:id` | `PUT` |  |  |
+| `/api/asset` | `POST` |  |  |
+| `/api/shared/asset/:id` | `GET` |  |  |
 
 # Content
 
-| Route | Method | Description |
-| ----- | ------ | ----------- |
+| Route | Method | Description | Used? |
+| ----- | ------ | ----------- | :---: |
 | `/api/content/:type/:id` | `DELETE` |  |
-| `/api/content/:type/:id` | `GET` |  |
+| `/api/content/:type/:id` | `GET` |  | :ballot_box_with_check: |
 | `/api/content/:type/:id` | `PATCH` |  |
 | `/api/content/:type/:id` | `PUT` |  |
 | `/api/content/:type/query` | `GET` |  |
@@ -37,66 +37,66 @@ See below for a list of all APIs exposed by the authoring tool's Node.js server.
 
 ## Plugins
 
-| Route | Method | Description |
-| ----- | ------ | ----------- |
+| Route | Method | Description | Used? |
+| ----- | ------ | ----------- | :---: |
 | `/api/extension/disable/:courseid` | `POST` |  |
 | `/api/extension/enable/:courseid` | `POST` |  |
 | `/api/menu/:menuid/makeitso/:courseid` | `POST` |  |
 | `/api/theme/:themeid/makeitso/:courseid` | `POST` |  |
-| `/api/theme/preview/:themename/:version` | `GET` |  |
+| `/api/theme/preview/:themename/:version` | `GET` |  | :ballot_box_with_check: |
 
 ## Course
 
-| Route | Method | Description |
-| ----- | ------ | ----------- |
+| Route | Method | Description | Used? |
+| ----- | ------ | ----------- | :---: |
 | `/api/duplicatecourse/:id` | `GET` |  |
-| `/api/my/course` | `GET` |  |
-| `/api/shared/course` | `GET` |  |
+| `/api/my/course` | `GET` |  | :ballot_box_with_check: |
+| `/api/shared/course` | `GET` |  | :ballot_box_with_check: |
 
 # Content Plugins
 
-| Route | Method | Description |
-| ----- | ------ | ----------- |
+| Route | Method | Description | Used? |
+| ----- | ------ | ----------- | :---: |
 | `/api/upload/contentplugin` | `POST` |  |
 
 ## Componenttype
 
-| Route | Method | Description |
-| ----- | ------ | ----------- |
+| Route | Method | Description | Used? |
+| ----- | ------ | ----------- | :---: |
 | `/api/componenttype/:id` | `GET` |  |
 | `/api/componenttype/:id` | `PATCH` |  |
 | `/api/componenttype/:id` | `PUT` |  |
 | `/api/componenttype/checkversion/:id` | `GET` |  |
 | `/api/componenttype/update` | `POST` |  |
-| `/api/componenttype` | `GET` |  |
+| `/api/componenttype` | `GET` |  | :ballot_box_with_check: |
 
 ## Extensiontype
 
-| Route | Method | Description |
-| ----- | ------ | ----------- |
+| Route | Method | Description | Used? |
+| ----- | ------ | ----------- | :---: |
 | `/api/extensiontype/:id` | `GET` |  |
 | `/api/extensiontype/:id` | `PATCH` |  |
 | `/api/extensiontype/:id` | `PUT` |  |
 | `/api/extensiontype/checkversion/:id` | `GET` |  |
 | `/api/extensiontype/update` | `POST` |  |
-| `/api/extensiontype` | `GET` |  |
+| `/api/extensiontype` | `GET` |  | :ballot_box_with_check: |
 
 ## Menutype
 
-| Route | Method | Description |
-| ----- | ------ | ----------- |
+| Route | Method | Description | Used? |
+| ----- | ------ | ----------- | :---: |
 | `/api/menutype/:id` | `GET` |  |
 | `/api/menutype/:id` | `PATCH` |  |
 | `/api/menutype/:id` | `PUT` |  |
 | `/api/menutype/checkversion/:id` | `GET` |  |
 | `/api/menutype/update` | `POST` |  |
-| `/api/menutype` | `GET` |  |
+| `/api/menutype` | `GET` |  | :ballot_box_with_check: |
 
 ## Themetype
 
-| Route | Method | Description |
-| ----- | ------ | ----------- |
-| `/api/themetype/:id` | `GET` |  |
+| Route | Method | Description | Used? |
+| ----- | ------ | ----------- | :---: |
+| `/api/themetype/:id` | `GET` |  | :ballot_box_with_check: |
 | `/api/themetype/:id` | `PATCH` |  |
 | `/api/themetype/:id` | `PUT` |  |
 | `/api/themetype/checkversion/:id` | `GET` |  |
@@ -105,10 +105,10 @@ See below for a list of all APIs exposed by the authoring tool's Node.js server.
 
 # Output
 
-| Route | Method | Description |
-| ----- | ------ | ----------- |
-| `/api/out`PUT`/:type/preview/:courseid` | `GET` |  |
-| `/api/out`PUT`/:type/publish/:courseid` | `GET` |  |
+| Route | Method | Description | Used? |
+| ----- | ------ | ----------- | :---: |
+| `/api/output`/:type/preview/:courseid` | `GET` |  |
+| `/api/output`/:type/publish/:courseid` | `GET` |  |
 | `/download/:tenant/:course/:title/download.zip` | `GET` |  |
 | `/download/:tenant/:course` | `GET` |  |
 | `/export/:tenant/:course/download.zip` | `GET` |  |
@@ -119,8 +119,8 @@ See below for a list of all APIs exposed by the authoring tool's Node.js server.
 
 # Role
 
-| Route | Method | Description |
-| ----- | ------ | ----------- |
+| Route | Method | Description | Used? |
+| ----- | ------ | ----------- | :---: |
 | `/api/role/:id/assign/:userid` | `POST` |  |
 | `/api/role/:id/unassign/:userid` | `POST` |  |
 | `/api/role/:id` | `DELETE` |  |
@@ -132,8 +132,8 @@ See below for a list of all APIs exposed by the authoring tool's Node.js server.
 
 # Tenant
 
-| Route | Method | Description |
-| ----- | ------ | ----------- |
+| Route | Method | Description | Used? |
+| ----- | ------ | ----------- | :---: |
 | `/api/tenant/:id` | `DELETE` |  |
 | `/api/tenant/:id` | `GET` |  |
 | `/api/tenant/:id` | `PATCH` |  |
@@ -144,8 +144,8 @@ See below for a list of all APIs exposed by the authoring tool's Node.js server.
 
 # User
 
-| Route | Method | Description |
-| ----- | ------ | ----------- |
+| Route | Method | Description | Used? |
+| ----- | ------ | ----------- | :---: |
 | `/api/user/:id` | `DELETE` |  |
 | `/api/user/:id` | `GET` |  |
 | `/api/user/:id` | `PATCH` |  |
@@ -153,7 +153,7 @@ See below for a list of all APIs exposed by the authoring tool's Node.js server.
 | `/api/user/bulkaction` | `PATCH` |  |
 | `/api/user/bulkaction` | `PUT` |  |
 | `/api/user/invite` | `POST` |  |
-| `/api/user/me` | `GET` |  |
+| `/api/user/me` | `GET` |  | :ballot_box_with_check: |
 | `/api/user/me` | `PATCH` |  |
 | `/api/user/me` | `PUT` |  |
 | `/api/user/resetpassword` | `POST` |  |
@@ -162,11 +162,11 @@ See below for a list of all APIs exposed by the authoring tool's Node.js server.
 
 # Auth
 
-| Route | Method | Description |
-| ----- | ------ | ----------- |
-| `/api/authcheck` | `GET` |  |
-| `/api/login` | `POST` |  |
-| `/api/logout` | `POST` |  |
+| Route | Method | Description | Used? |
+| ----- | ------ | ----------- | :---: |
+| `/api/authcheck` | `GET` |  | :ballot_box_with_check: |
+| `/api/login` | `POST` |  | :ballot_box_with_check: |
+| `/api/logout` | `POST` |  | :ballot_box_with_check: |
 | `/api/userpasswordreset/:token` | `GET` |  |
 | `/api/userpasswordreset/:token` | `PATCH` |  |
 | `/api/userpasswordreset/:token` | `PUT` |  |
@@ -174,11 +174,11 @@ See below for a list of all APIs exposed by the authoring tool's Node.js server.
 
 # Miscellaneous
 
-| Route | Method | Description |
-| ----- | ------ | ----------- |
-| `/` | `GET` | The main entry-point to the application. Renders the index HTML page. |
-| `/api/autocomplete/tag` | `GET` |  |
-| `/config/config.json` | `GET` | Retrieves the available **client-side** configuration options (note: this is _not_ a complete list of the options in `config/config.json`) |
-| `/lang/:lang` | `GET` | Retrieves the language strings for the specified language code for use in the front-end app. |
-| `/loading` | `GET` | Renders a loading screen. |
+| Route | Method | Description | Used? |
+| ----- | ------ | ----------- | :---: |
+| `/` | `GET` | The main entry-point to the application. Renders the index HTML page. | :ballot_box_with_check: |
+| `/api/autocomplete/tag` | `GET` |  | :ballot_box_with_check: |
+| `/config/config.json` | `GET` | Retrieves the available **client-side** configuration options (note: this is _not_ a complete list of the options in `config/config.json`) | :ballot_box_with_check: |
+| `/lang/:lang` | `GET` | Retrieves the language strings for the specified language code for use in the front-end app. | :ballot_box_with_check: |
+| `/loading` | `GET` | Renders a loading screen. | :ballot_box_with_check: |
 | `/poll/:id` | `GET` |  |
