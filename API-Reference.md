@@ -176,9 +176,9 @@ See below for a list of all APIs exposed by the authoring tool's Node.js server.
 
 | Route | Method | Description |
 | ----- | ------ | ----------- |
-| `/` | `GET` |  |
+| `/` | `GET` | The main entry-point to the application. Renders the index HTML page. |
 | `/api/autocomplete/tag` | `GET` |  |
-| `/config/config.json` | `GET` |  |
-| `/lang/:lang` | `GET` |  |
-| `/loading` | `GET` |  |
+| `/config/config.json` | `GET` | Retrieves the available **client-side** configuration options (note: this is _not_ a complete list of the options in `config/config.json`) |
+| `/lang/:lang` | `GET` | Retrieves the language strings for the specified language code for use in the front-end app. |
+| `/loading` | `GET` | Renders a loading screen. |
 | `/poll/:id` | `GET` |  |
