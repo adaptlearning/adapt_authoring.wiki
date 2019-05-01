@@ -15,7 +15,7 @@ See below for a list of all APIs exposed by the authoring tool's Node.js server.
 | `/api/asset/thumb/:id` | `GET` |  |
 | `/api/asset/trash/:id` | `PATCH` |  |
 | `/api/asset/trash/:id` | `PUT` |  |
-| `/api/asset` | post |  |
+| `/api/asset` | `POST` |  |
 | `/api/shared/asset/:id` | `GET` |  |
 
 # Content
@@ -30,7 +30,7 @@ See below for a list of all APIs exposed by the authoring tool's Node.js server.
 | `/api/content/:type/switch/:id/:switchid` | `PATCH` |  |
 | `/api/content/:type/switch/:id/:switchid` | `PUT` |  |
 | `/api/content/:type` | `GET` |  |
-| `/api/content/:type` | post |  |
+| `/api/content/:type` | `POST` |  |
 | `/api/content/clipboard/copy` |`POST` |  |
 | `/api/content/clipboard/paste` | `POST` |  |
 | `/api/content/schema` | `GET` |  |
@@ -152,7 +152,7 @@ See below for a list of all APIs exposed by the authoring tool's Node.js server.
 | `/api/user/:id` | `PUT` |  |
 | `/api/user/bulkaction` | `PATCH` |  |
 | `/api/user/bulkaction` | `PUT` |  |
-| `/api/user/invite` | post |  |
+| `/api/user/invite` | `POST` |  |
 | `/api/user/me` | `GET` |  |
 | `/api/user/me` | `PATCH` |  |
 | `/api/user/me` | `PUT` |  |
@@ -165,8 +165,8 @@ See below for a list of all APIs exposed by the authoring tool's Node.js server.
 | Route | Method | Description |
 | ----- | ------ | ----------- |
 | `/api/authcheck` | `GET` |  |
-| `/api/login` | post |  |
-| `/api/logout` | post |  |
+| `/api/login` | `POST` |  |
+| `/api/logout` | `POST` |  |
 | `/api/userpasswordreset/:token` | `GET` |  |
 | `/api/userpasswordreset/:token` | `PATCH` |  |
 | `/api/userpasswordreset/:token` | `PUT` |  |
