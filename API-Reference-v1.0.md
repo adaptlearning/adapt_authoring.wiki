@@ -172,8 +172,8 @@ _:ballot_box_with_check: Used by front-end&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:alien: 
 | `/api/createtoken` | `POST` |  | :ballot_box_with_check: |
 | `/api/login` | `POST` |  | :ballot_box_with_check: |
 | `/api/logout` | `POST` |  | :ballot_box_with_check: |
-| `/api/userpasswordreset/:token` | `GET` |  |
-| `/api/userpasswordreset/:token` | `PATCH` |  |
+| `/api/userpasswordreset/:token` | `GET` |  | :ballot_box_with_check: |
+| `/api/userpasswordreset/:token` | `PATCH` |  | :ballot_box_with_check: |
 | `/api/userpasswordreset/:token` | `PUT` |  |
 
 # Miscellaneous
