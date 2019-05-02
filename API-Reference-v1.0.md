@@ -1,4 +1,4 @@
-See below for a list of all APIs exposed by the authoring tool's Node.js server.
+See below for a list of all API endpoints exposed by the authoring tool's Node.js server.
 
 _:ballot_box_with_check: Used by front-end&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:alien: Unused by front-end_
 
