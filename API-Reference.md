@@ -41,10 +41,10 @@ _:ballot_box_with_check: Used by front-end&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:alien: 
 
 | Route | Method | Description | Used? |
 | ----- | ------ | ----------- | :---: |
-| `/api/extension/disable/:courseid` | `POST` |  |
-| `/api/extension/enable/:courseid` | `POST` |  |
-| `/api/menu/:menuid/makeitso/:courseid` | `POST` |  |
-| `/api/theme/:themeid/makeitso/:courseid` | `POST` |  |
+| `/api/extension/disable/:courseid` | `POST` |  | :ballot_box_with_check: |
+| `/api/extension/enable/:courseid` | `POST` |  | :ballot_box_with_check: |
+| `/api/menu/:menuid/makeitso/:courseid` | `POST` |  | :ballot_box_with_check: |
+| `/api/theme/:themeid/makeitso/:courseid` | `POST` |  | :ballot_box_with_check: |
 | `/api/theme/preview/:themename/:version` | `GET` |  | :ballot_box_with_check: |
 
 ## Course
