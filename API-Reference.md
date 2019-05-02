@@ -6,9 +6,9 @@ _:ballot_box_with_check: Used by front-end&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:alien: 
 
 | Route | Method | Description | Used? |
 | ----- | ------ | ----------- | :---: |
-| `/api/asset/:id` | `DELETE` |  |  |
-| `/api/asset/:id` | `GET` |  |  |
-| `/api/asset/:id` | `PATCH` |  |  |
+| `/api/asset/:id` | `DELETE` |  | :alien: |
+| `/api/asset/:id` | `GET` |  | :alien: |
+| `/api/asset/:id` | `PATCH` |  | :alien: |
 | `/api/asset/:id` | `PUT` |  | :ballot_box_with_check: |
 | `/api/asset/query` | `GET` |  | :ballot_box_with_check: |
 | `/api/asset/restore/:id` | `PATCH` |  | :alien: |
@@ -18,7 +18,7 @@ _:ballot_box_with_check: Used by front-end&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:alien: 
 | `/api/asset/trash/:id` | `PATCH` |  | :alien: |
 | `/api/asset/trash/:id` | `PUT` |  | :ballot_box_with_check: |
 | `/api/asset` | `POST` |  | :ballot_box_with_check: |
-| `/api/shared/asset/:id` | `GET` |  |  |
+| `/api/shared/asset/:id` | `GET` |  | :alien: |
 
 # Content
 
@@ -28,7 +28,7 @@ _:ballot_box_with_check: Used by front-end&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:alien: 
 | `/api/content/:type/:id` | `GET` |  | :ballot_box_with_check: |
 | `/api/content/:type/:id` | `PATCH` |  | :ballot_box_with_check: | [:anchor:](#contentpatch) |
 | `/api/content/:type/:id` | `PUT` |  | :ballot_box_with_check: |
-| `/api/content/:type/query` | `GET` |  |
+| `/api/content/:type/query` | `GET` |  | :alien: |
 | `/api/content/:type/switch/:id/:switchid` | `PATCH` |  | :alien: |
 | `/api/content/:type/switch/:id/:switchid` | `PUT` |  | :alien: |
 | `/api/content/:type` | `GET` |  | :ballot_box_with_check: |
@@ -51,7 +51,7 @@ _:ballot_box_with_check: Used by front-end&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:alien: 
 
 | Route | Method | Description | Used? |
 | ----- | ------ | ----------- | :---: |
-| `/api/duplicatecourse/:id` | `GET` |  |
+| `/api/duplicatecourse/:id` | `GET` |  | :ballot_box_with_check: |
 | `/api/my/course` | `GET` |  | :ballot_box_with_check: |
 | `/api/shared/course` | `GET` |  | :ballot_box_with_check: |
 
