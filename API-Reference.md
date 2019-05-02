@@ -27,8 +27,8 @@ See below for a list of all APIs exposed by the authoring tool's Node.js server.
 | `/api/content/:type/:id` | `PATCH` |  |
 | `/api/content/:type/:id` | `PUT` |  | :ballot_box_with_check: |
 | `/api/content/:type/query` | `GET` |  |
-| `/api/content/:type/switch/:id/:switchid` | `PATCH` |  |
-| `/api/content/:type/switch/:id/:switchid` | `PUT` |  |
+| `/api/content/:type/switch/:id/:switchid` | `PATCH` |  | :alien: |
+| `/api/content/:type/switch/:id/:switchid` | `PUT` |  | :alien: |
 | `/api/content/:type` | `GET` |  | :ballot_box_with_check: |
 | `/api/content/:type` | `POST` |  | :ballot_box_with_check: |
 | `/api/content/clipboard/copy` |`POST` |  | :ballot_box_with_check: |
