@@ -1,6 +1,6 @@
 See below for a list of all API endpoints exposed by the authoring tool's Node.js server.
 
-_**Note:** this API will be deprecated in the near future in favour of [API v1.5](API-Reference-v1.5), and then [API v2.0](API-Reference-v2.0)._
+_**Note:** this API will be deprecated in the near future in favour of [API v1.5](API-Reference-v1.5), and then [API v2.0](API-Reference-v2.0). If you're unsure which API version to develop against, ask on [Gitter](https://gitter.im/adaptlearning/adapt_authoring)._
 
 _:ballot_box_with_check: Used by front-end&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:alien: Unused by front-end_
 
