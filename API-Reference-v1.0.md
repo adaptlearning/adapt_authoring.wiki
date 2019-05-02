@@ -139,13 +139,13 @@ _:ballot_box_with_check: Used by front-end&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:alien: 
 
 | Route | Method | Description | Used? |
 | ----- | ------ | ----------- | :---: |
-| `/api/tenant/:id` | `DELETE` |  |
-| `/api/tenant/:id` | `GET` |  |
-| `/api/tenant/:id` | `PATCH` |  |
-| `/api/tenant/:id` | `PUT` |  |
-| `/api/tenant/query` | `GET` |  |
-| `/api/tenant` | `GET` |  |
-| `/api/tenant` | `POST` |  |
+| `/api/tenant/:id` | `DELETE` |  | :alien: |
+| `/api/tenant/:id` | `GET` |  | :alien: |
+| `/api/tenant/:id` | `PATCH` |  | :alien: |
+| `/api/tenant/:id` | `PUT` |  | :alien: |
+| `/api/tenant/query` | `GET` |  | :alien: |
+| `/api/tenant` | `GET` |  | :ballot_box_with_check: |
+| `/api/tenant` | `POST` |  | :alien: |
 
 # User
 
