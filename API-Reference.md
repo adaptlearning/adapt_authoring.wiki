@@ -109,8 +109,8 @@ _:ballot_box_with_check: Used by front-end&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:alien: 
 
 | Route | Method | Description | Used? |
 | ----- | ------ | ----------- | :---: |
-| `/api/output`/:type/preview/:courseid` | `GET` |  |
-| `/api/output`/:type/publish/:courseid` | `GET` |  |
+| `/api/output/:type/preview/:courseid` | `GET` |  |
+| `/api/output/:type/publish/:courseid` | `GET` |  |
 | `/download/:tenant/:course/:title/download.zip` | `GET` |  |
 | `/download/:tenant/:course` | `GET` |  |
 | `/export/:tenant/:course/download.zip` | `GET` |  |
@@ -123,8 +123,8 @@ _:ballot_box_with_check: Used by front-end&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:alien: 
 
 | Route | Method | Description | Used? |
 | ----- | ------ | ----------- | :---: |
-| `/api/role/:id/assign/:userid` | `POST` | :ballot_box_with_check: |
-| `/api/role/:id/unassign/:userid` | `POST` | :ballot_box_with_check: |
+| `/api/role/:id/assign/:userid` | `POST` |  | :ballot_box_with_check: |
+| `/api/role/:id/unassign/:userid` | `POST` |  | :ballot_box_with_check: |
 | `/api/role/:id` | `DELETE` |  |
 | `/api/role/:id` | `GET` |  |
 | `/api/role/:id` | `PATCH` |  | :ballot_box_with_check: |
