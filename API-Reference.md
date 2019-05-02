@@ -11,7 +11,7 @@ See below for a list of all APIs exposed by the authoring tool's Node.js server.
 | `/api/asset/query` | `GET` |  | :ballot_box_with_check: |
 | `/api/asset/restore/:id` | `PATCH` |  |  |
 | `/api/asset/restore/:id` | `PUT` |  | :ballot_box_with_check: |
-| `/api/asset/serve/:id` | `GET` |  |  |
+| `/api/asset/serve/:id` | `GET` |  | :ballot_box_with_check: |
 | `/api/asset/thumb/:id` | `GET` |  | :ballot_box_with_check: |
 | `/api/asset/trash/:id` | `PATCH` |  |  |
 | `/api/asset/trash/:id` | `PUT` |  | :ballot_box_with_check: |
