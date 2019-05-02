@@ -165,12 +165,12 @@ See below for a list of all APIs exposed by the authoring tool's Node.js server.
 | Route | Method | Description | Used? |
 | ----- | ------ | ----------- | :---: |
 | `/api/authcheck` | `GET` |  | :ballot_box_with_check: |
+| `/api/createtoken` | `POST` |  | :ballot_box_with_check: |
 | `/api/login` | `POST` |  | :ballot_box_with_check: |
 | `/api/logout` | `POST` |  | :ballot_box_with_check: |
 | `/api/userpasswordreset/:token` | `GET` |  |
 | `/api/userpasswordreset/:token` | `PATCH` |  |
 | `/api/userpasswordreset/:token` | `PUT` |  |
-| `/api/createtoken` | `POST` |  | :ballot_box_with_check: |
 
 # Miscellaneous
 
