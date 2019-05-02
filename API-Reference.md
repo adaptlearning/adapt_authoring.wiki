@@ -186,4 +186,4 @@ _:ballot_box_with_check: Used by front-end&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:alien: 
 | `/poll/:id` | `GET` |  | :alien: |
 
 # Footnotes
-<a name="contentpatch"></a>`/api/content/:type/:id`: Seemingly only used to change component position.
+<a name="contentpatch"></a>`/api/content/:type/:id`: Seemingly only used to change component layout (see [editorMenuView.js](https://github.com/adaptlearning/adapt_authoring/blob/master/frontend/src/modules/editor/contentObject/views/editorMenuView.js#L197)).
