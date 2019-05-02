@@ -15,7 +15,7 @@ _:ballot_box_with_check: Used by front-end&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:alien: 
 | `/api/asset/restore/:id` | `PUT` |  | :ballot_box_with_check: |
 | `/api/asset/serve/:id` | `GET` |  | :ballot_box_with_check: |
 | `/api/asset/thumb/:id` | `GET` |  | :ballot_box_with_check: |
-| `/api/asset/trash/:id` | `PATCH` |  |  |
+| `/api/asset/trash/:id` | `PATCH` |  | :alien: |
 | `/api/asset/trash/:id` | `PUT` |  | :ballot_box_with_check: |
 | `/api/asset` | `POST` |  | :ballot_box_with_check: |
 | `/api/shared/asset/:id` | `GET` |  |  |
