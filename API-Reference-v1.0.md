@@ -109,18 +109,17 @@ _:ballot_box_with_check: Used by front-end&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:alien: 
 | `/api/themetype` | `GET` |  | :ballot_box_with_check: |
 
 # Output
-
+_**Note:** some of these are not API routes._
 | Route | Method | Description | Used? |
 | ----- | ------ | ----------- | :---: |
-| `/api/output/:type/preview/:courseid` | `GET` |  |
-| `/api/output/:type/publish/:courseid` | `GET` |  |
-| `/download/:tenant/:course/:title/download.zip` | `GET` |  |
-| `/download/:tenant/:course` | `GET` |  |
-| `/export/:tenant/:course/download.zip` | `GET` |  |
-| `/export/:tenant/:course` | `GET` |  |
-| `/import` | `POST` |  |
-| `/importsource` | `POST` |  |
-| `/preview/:tenant/:course/*` | `GET` |  |
+| `/api/output/:type/preview/:courseid` | `GET` |  | :ballot_box_with_check: |
+| `/api/output/:type/publish/:courseid` | `GET` |  | :ballot_box_with_check: |
+| `/download/:tenant/:course/:title/download.zip` | `GET` |  | :ballot_box_with_check: |
+| `/download/:tenant/:course` | `GET` |  | :ballot_box_with_check: |
+| `/export/:tenant/:course/download.zip` | `GET` |  | :ballot_box_with_check: |
+| `/export/:tenant/:course` | `GET` |  | :ballot_box_with_check: |
+| `/import` | `POST` |  | :alien: |
+| `/importsource` | `POST` |  | :ballot_box_with_check: |
 
 # Role
 
@@ -128,12 +127,12 @@ _:ballot_box_with_check: Used by front-end&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:alien: 
 | ----- | ------ | ----------- | :---: |
 | `/api/role/:id/assign/:userid` | `POST` |  | :ballot_box_with_check: |
 | `/api/role/:id/unassign/:userid` | `POST` |  | :ballot_box_with_check: |
-| `/api/role/:id` | `DELETE` |  |
-| `/api/role/:id` | `GET` |  |
+| `/api/role/:id` | `DELETE` |  | :alien: |
+| `/api/role/:id` | `GET` |  | :alien: |
 | `/api/role/:id` | `PATCH` |  | :ballot_box_with_check: |
-| `/api/role/:id` | `PUT` |  |
+| `/api/role/:id` | `PUT` |  | :alien: |
 | `/api/role` | `GET` |  | :ballot_box_with_check: |
-| `/api/role` | `POST` |  |
+| `/api/role` | `POST` |  | :alien: |
 
 # Tenant
 
@@ -152,8 +151,8 @@ _:ballot_box_with_check: Used by front-end&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:alien: 
 | Route | Method | Description | Used? |
 | ----- | ------ | ----------- | :---: |
 | `/api/user/:id` | `DELETE` |  | :ballot_box_with_check: |
-| `/api/user/:id` | `GET` |  |
-| `/api/user/:id` | `PATCH` |  |
+| `/api/user/:id` | `GET` |  | :alien: |
+| `/api/user/:id` | `PATCH` |  | :ballot_box_with_check: |
 | `/api/user/:id` | `PUT` |  |
 | `/api/user/bulkaction` | `PATCH` |  | :alien: |
 | `/api/user/bulkaction` | `PUT` |  | :alien: |
@@ -186,6 +185,7 @@ _:ballot_box_with_check: Used by front-end&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:alien: 
 | `/lang/:lang` | `GET` | Retrieves the language strings for the specified language code for use in the front-end app. | :ballot_box_with_check: |
 | `/loading` | `GET` | Renders a loading screen. | :ballot_box_with_check: |
 | `/poll/:id` | `GET` |  | :alien: |
+| `/preview/:tenant/:course/*` | `GET` | Renders a course preview | :ballot_box_with_check: |
 
 # Footnotes
 | Route | Note |
