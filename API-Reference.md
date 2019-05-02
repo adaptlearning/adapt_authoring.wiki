@@ -26,7 +26,7 @@ _:ballot_box_with_check: Used by front-end&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:alien: 
 | ----- | ------ | ----------- | :---: | :---: |
 | `/api/content/:type/:id` | `DELETE` |  | :ballot_box_with_check: |
 | `/api/content/:type/:id` | `GET` |  | :ballot_box_with_check: |
-| `/api/content/:type/:id` | `PATCH` |  | :ballot_box_with_check: | [:link:](#contentpatch) |
+| `/api/content/:type/:id` | `PATCH` |  | :ballot_box_with_check: | [:anchor:](#contentpatch) |
 | `/api/content/:type/:id` | `PUT` |  | :ballot_box_with_check: |
 | `/api/content/:type/query` | `GET` |  |
 | `/api/content/:type/switch/:id/:switchid` | `PATCH` |  | :alien: |
@@ -186,4 +186,4 @@ _:ballot_box_with_check: Used by front-end&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:alien: 
 | `/poll/:id` | `GET` |  | :alien: |
 
 # Footnotes
-<a name="contentpatch"></a>This is the first footnote.
+<a name="contentpatch"></a>`/api/content/:type/:id`: Seemingly only used to change component position.
