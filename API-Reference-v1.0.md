@@ -38,6 +38,7 @@ _:ballot_box_with_check: Used by front-end&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:alien: 
 | `/api/content/clipboard/copy` |`POST` |  | :ballot_box_with_check: |
 | `/api/content/clipboard/paste` | `POST` |  | :ballot_box_with_check: |
 | `/api/content/schema` | `GET` |  | :ballot_box_with_check: |
+| `/api/autocomplete/tag` | `GET` |  | :ballot_box_with_check: |
 
 ## Plugins
 
@@ -176,12 +177,11 @@ _:ballot_box_with_check: Used by front-end&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:alien: 
 | `/api/userpasswordreset/:token` | `PATCH` |  | :ballot_box_with_check: |
 | `/api/userpasswordreset/:token` | `PUT` |  |
 
-# Miscellaneous
+# Non-API
 
 | Route | Method | Description | Used? |
 | ----- | ------ | ----------- | :---: |
 | `/` | `GET` | The main entry-point to the application. Renders the index HTML page. | :ballot_box_with_check: |
-| `/api/autocomplete/tag` | `GET` |  | :ballot_box_with_check: |
 | `/config/config.json` | `GET` | Retrieves the available **client-side** configuration options (note: this is _not_ a complete list of the options in `config/config.json`) | :ballot_box_with_check: |
 | `/lang/:lang` | `GET` | Retrieves the language strings for the specified language code for use in the front-end app. | :ballot_box_with_check: |
 | `/loading` | `GET` | Renders a loading screen. | :ballot_box_with_check: |
