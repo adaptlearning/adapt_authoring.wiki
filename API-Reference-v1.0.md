@@ -155,13 +155,13 @@ _:ballot_box_with_check: Used by front-end&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:alien: 
 | `/api/user/:id` | `GET` |  |
 | `/api/user/:id` | `PATCH` |  |
 | `/api/user/:id` | `PUT` |  |
-| `/api/user/bulkaction` | `PATCH` |  |
-| `/api/user/bulkaction` | `PUT` |  |
+| `/api/user/bulkaction` | `PATCH` |  | :alien: |
+| `/api/user/bulkaction` | `PUT` |  | :alien: |
 | `/api/user/invite` | `POST` |  | :ballot_box_with_check: |
 | `/api/user/me` | `GET` |  | :ballot_box_with_check: |
-| `/api/user/me` | `PATCH` |  |
+| `/api/user/me` | `PATCH` |  | :ballot_box_with_check: |
 | `/api/user/me` | `PUT` |  |
-| `/api/user/resetpassword` | `POST` |  |
+| `/api/user/resetpassword` | `POST` |  | :ballot_box_with_check: |
 | `/api/user` | `GET` |  | :ballot_box_with_check: |
 | `/api/user` | `POST` |  | :ballot_box_with_check: |
 
