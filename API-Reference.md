@@ -22,11 +22,11 @@ _:ballot_box_with_check: Used by front-end&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:alien: 
 
 # Content
 
-| Route | Method | Description | Used? |
-| ----- | ------ | ----------- | :---: |
+| Route | Method | Description | Used? | Notes |
+| ----- | ------ | ----------- | :---: | :---: |
 | `/api/content/:type/:id` | `DELETE` |  | :ballot_box_with_check: |
 | `/api/content/:type/:id` | `GET` |  | :ballot_box_with_check: |
-| `/api/content/:type/:id` | `PATCH` |  |
+| `/api/content/:type/:id` | `PATCH` |  | :ballot_box_with_check: | [:link:](#contentpatch) |
 | `/api/content/:type/:id` | `PUT` |  | :ballot_box_with_check: |
 | `/api/content/:type/query` | `GET` |  |
 | `/api/content/:type/switch/:id/:switchid` | `PATCH` |  | :alien: |
@@ -184,3 +184,6 @@ _:ballot_box_with_check: Used by front-end&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:alien: 
 | `/lang/:lang` | `GET` | Retrieves the language strings for the specified language code for use in the front-end app. | :ballot_box_with_check: |
 | `/loading` | `GET` | Renders a loading screen. | :ballot_box_with_check: |
 | `/poll/:id` | `GET` |  | :alien: |
+
+# Footnotes
+<a name="contentpatch"></a>This is the first footnote.
