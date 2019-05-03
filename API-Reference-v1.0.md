@@ -203,4 +203,4 @@ The below routes serve HTML pages, and should not be handled by the API router (
 | Route | Note |
 | ----- | ---- |
 | <a name="contentpatch"></a>`/api/content/:type/:id` | Seemingly only used to change component layout (see [editorMenuView.js](https://github.com/adaptlearning/adapt_authoring/blob/master/frontend/src/modules/editor/contentObject/views/editorMenuView.js#L197)). |
-| <a name="/preview/:tenant/:course/*"></a>`/api/content/:type/:id` |  |
+| <a name="/preview/:tenant/:course/*"></a>`/api/content/:type/:id` | This URL should be returned as part of an API response rather than piecing it together from the front-end. |
