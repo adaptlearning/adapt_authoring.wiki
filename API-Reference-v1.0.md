@@ -22,6 +22,18 @@ _:ballot_box_with_check: Used by front-end&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:alien: 
 | `/api/asset` | `POST` |  | :ballot_box_with_check: |
 | `/api/shared/asset/:id` | `GET` |  | :alien: |
 
+# Auth
+
+| Route | Method | Description | Used? |
+| ----- | ------ | ----------- | :---: |
+| `/api/authcheck` | `GET` |  | :ballot_box_with_check: |
+| `/api/createtoken` | `POST` |  | :ballot_box_with_check: |
+| `/api/login` | `POST` |  | :ballot_box_with_check: |
+| `/api/logout` | `POST` |  | :ballot_box_with_check: |
+| `/api/userpasswordreset/:token` | `GET` |  | :ballot_box_with_check: |
+| `/api/userpasswordreset/:token` | `PATCH` |  | :ballot_box_with_check: |
+| `/api/userpasswordreset/:token` | `PUT` |  |
+
 # Content
 
 | Route | Method | Description | Used? | Notes |
@@ -154,28 +166,16 @@ _**Note:** some of these are not API routes._
 | `/api/user/:id` | `DELETE` |  | :ballot_box_with_check: |
 | `/api/user/:id` | `GET` |  | :alien: |
 | `/api/user/:id` | `PATCH` |  | :ballot_box_with_check: |
-| `/api/user/:id` | `PUT` |  |
+| `/api/user/:id` | `PUT` |  | :alien: |
 | `/api/user/bulkaction` | `PATCH` |  | :alien: |
 | `/api/user/bulkaction` | `PUT` |  | :alien: |
 | `/api/user/invite` | `POST` |  | :ballot_box_with_check: |
 | `/api/user/me` | `GET` |  | :ballot_box_with_check: |
 | `/api/user/me` | `PATCH` |  | :ballot_box_with_check: |
-| `/api/user/me` | `PUT` |  |
+| `/api/user/me` | `PUT` |  | :alien: |
 | `/api/user/resetpassword` | `POST` |  | :ballot_box_with_check: |
 | `/api/user` | `GET` |  | :ballot_box_with_check: |
 | `/api/user` | `POST` |  | :ballot_box_with_check: |
-
-# Auth
-
-| Route | Method | Description | Used? |
-| ----- | ------ | ----------- | :---: |
-| `/api/authcheck` | `GET` |  | :ballot_box_with_check: |
-| `/api/createtoken` | `POST` |  | :ballot_box_with_check: |
-| `/api/login` | `POST` |  | :ballot_box_with_check: |
-| `/api/logout` | `POST` |  | :ballot_box_with_check: |
-| `/api/userpasswordreset/:token` | `GET` |  | :ballot_box_with_check: |
-| `/api/userpasswordreset/:token` | `PATCH` |  | :ballot_box_with_check: |
-| `/api/userpasswordreset/:token` | `PUT` |  |
 
 # Non-API
 
