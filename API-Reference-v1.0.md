@@ -110,6 +110,7 @@ _:ballot_box_with_check: Used by front-end&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:alien: 
 
 # Output
 _**Note:** some of these are not API routes._
+
 | Route | Method | Description | Used? |
 | ----- | ------ | ----------- | :---: |
 | `/api/output/:type/preview/:courseid` | `GET` |  | :ballot_box_with_check: |
