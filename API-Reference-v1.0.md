@@ -121,12 +121,17 @@ _:ballot_box_with_check: Used by front-end&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:alien: 
 | `/api/themetype` | `GET` |  | :ballot_box_with_check: |
 
 # Output
-_**Note:** some of these are not API routes._
 
 | Route | Method | Description | Used? |
 | ----- | ------ | ----------- | :---: |
 | `/api/output/:type/preview/:courseid` | `GET` |  | :ballot_box_with_check: |
 | `/api/output/:type/publish/:courseid` | `GET` |  | :ballot_box_with_check: |
+
+## Non-API
+The below routes are not passed through the API router, but should be.
+
+| Route | Method | Description | Used? |
+| ----- | ------ | ----------- | :---: |
 | `/download/:tenant/:course/:title/download.zip` | `GET` |  | :ballot_box_with_check: |
 | `/download/:tenant/:course` | `GET` |  | :ballot_box_with_check: |
 | `/export/:tenant/:course/download.zip` | `GET` |  | :ballot_box_with_check: |
@@ -177,18 +182,25 @@ _**Note:** some of these are not API routes._
 | `/api/user` | `GET` |  | :ballot_box_with_check: |
 | `/api/user` | `POST` |  | :ballot_box_with_check: |
 
-# Non-API
+# Miscellaneous
 
 | Route | Method | Description | Used? |
 | ----- | ------ | ----------- | :---: |
-| `/` | `GET` | The main entry-point to the application. Renders the index HTML page. | :ballot_box_with_check: |
 | `/config/config.json` | `GET` | Retrieves the available **client-side** configuration options (note: this is _not_ a complete list of the options in `config/config.json`) | :ballot_box_with_check: |
 | `/lang/:lang` | `GET` | Retrieves the language strings for the specified language code for use in the front-end app. | :ballot_box_with_check: |
-| `/loading` | `GET` | Renders a loading screen. | :ballot_box_with_check: |
 | `/poll/:id` | `GET` |  | :alien: |
-| `/preview/:tenant/:course/*` | `GET` | Renders a course preview | :ballot_box_with_check: |
+
+# Non-API
+The below routes serve HTML pages, and should not be handled by the API router (it would be a good idea to include some of these as part of a relevant API response).
+
+| Route | Method | Description | Used? | Notes |
+| ----- | ------ | ----------- | :---: | :---: |
+| `/` | `GET` | The main entry-point to the application. Renders the index HTML page. | :ballot_box_with_check: |
+| `/loading` | `GET` | Renders a loading screen. | :ballot_box_with_check: |
+| `/preview/:tenant/:course/*` | `GET` | Renders a course preview | :ballot_box_with_check: | [:anchor:](#) |
 
 # Footnotes
 | Route | Note |
 | ----- | ---- |
 | <a name="contentpatch"></a>`/api/content/:type/:id` | Seemingly only used to change component layout (see [editorMenuView.js](https://github.com/adaptlearning/adapt_authoring/blob/master/frontend/src/modules/editor/contentObject/views/editorMenuView.js#L197)). |
+| <a name="/preview/:tenant/:course/*"></a>`/api/content/:type/:id` |  |
