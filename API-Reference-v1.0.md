@@ -197,7 +197,7 @@ The below routes serve HTML pages, and should not be handled by the API router (
 | ----- | ------ | ----------- | :---: | :---: |
 | `/` | `GET` | The main entry-point to the application. Renders the index HTML page. | :ballot_box_with_check: |
 | `/loading` | `GET` | Renders a loading screen. | :ballot_box_with_check: |
-| `/preview/:tenant/:course/*` | `GET` | Renders a course preview | :ballot_box_with_check: | [:anchor:](#) |
+| `/preview/:tenant/:course/*` | `GET` | Renders a course preview | :ballot_box_with_check: | [:anchor:](#preview) |
 
 # Footnotes
 | Route | Note |
