@@ -31,6 +31,8 @@
 | assetmanager | Class instance |  |
 
 ## AssetManager
+| Attribute | Type | Description |
+| --------- | :--: | ----------- |
 | preload | Function |  |
 | preloadHandle | Function |  |
 | hasPermission | Function |  |
