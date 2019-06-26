@@ -52,3 +52,32 @@
 | deleteAsset | Function |  |
 | trashAssetByID | Function |  |
 | restoreAssetByID | Function |  |
+
+## Auth
+| Attribute | Type | Description |
+| --------- | :--: | ----------- |
+| errors | Object |  |
+| AuthPlugin | Class instance |  |
+| hashPassword | Function |  |
+| validatePassword | Function |  |
+| createToken | Function |  |
+| session | Function |  |
+| initialize | Function |  |
+| preload | Function |  |
+| getAuthPlugin | Function |  |
+| getAvailableAuthPluginsSync | Function |  |
+| loadAuthPlugins | Function |  |
+
+## AuthPlugin
+| Attribute | Type | Description |
+| --------- | :--: | ----------- |
+| init | Function |  |
+| authenticate | Function |  |
+| getLoginHtml | Function |  |
+| disavow | Function |  |
+| internalRegisterUser | Function |  |
+| resetPassword | Function |  |
+| internalUpdatePassword | Function |  |
+| generateResetToken | Function |  |
+| internalGenerateResetToken | Function |  |
+| isTenantEnabled | Function |  |
