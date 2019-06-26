@@ -1,83 +1,91 @@
-## App
-| Attribute | Type | Description |
-| --------- | :--: | ----------- |
-| options | Object |  |
-| moduleReady | Function |  |
-| waitForModule | Function |  |
-| on |Function  |  |
-| emit | Function |  |
-| preloadConstants | Object |  |
-| ERRORS | Object |  |
-| head | Function |  |
-| post | Function |  |
-| get | Function |  |
-| put | Function |  |
-| patch | Function |  |
-| delete | Function |  |
-| use | Function |  |
-| _preloadModules | Array |  |
-| preloadModule | Function |  |
-| modulePreloadEventHandler | Function |  |
-| preload | Function |  |
-| clientErrorHandler | Function |  |
-| createServer | Function |  |
-| startServer | Function |  |
-| restartServer | Function |  |
-| run | Function |  |
-| mailer | Class instance |  |
-| polyglot | Class instance |  |
-| getServerURL | Function |  |
-| ModulePreloader | Class instance |  |
-| assetmanager | Class instance |  |
+<details>
+<summary>App</summary>
+<div>
+options (Object) <br>
+moduleReady (Function) <br>
+waitForModule (Function) <br>
+on Function)  <br>
+emit (Function) <br>
+preloadConstants (Object) <br>
+ERRORS (Object) <br>
+head (Function) <br>
+post (Function) <br>
+get (Function) <br>
+put (Function) <br>
+patch (Function) <br>
+delete (Function) <br>
+use (Function) <br>
+_preloadModules (Array) <br>
+preloadModule (Function) <br>
+modulePreloadEventHandler (Function) <br>
+preload (Function) <br>
+clientErrorHandler (Function) <br>
+createServer (Function) <br>
+startServer (Function) <br>
+restartServer (Function) <br>
+run (Function) <br>
+mailer (Class) instance <br>
+polyglot (Class) instance <br>
+getServerURL (Function) <br>
+ModulePreloader (Class instance)  <br>
+assetmanager (Class instance) <br>
+</div>
+</details>
 
-## AssetManager
-| Attribute | Type | Description |
-| --------- | :--: | ----------- |
-| preload | Function |  |
-| preloadHandle | Function |  |
-| hasPermission | Function |  |
-| createAsset | Function |  |
-| retrieveAsset | Function |  |
-| updateAsset | Function |  |
-| destroyAsset | Function |  |
-| trashAsset | Function |  |
-| restoreAsset | Function |  |
-| postAsset | Function |  |
-| putAsset | Function |  |
-| queryAssets | Function |  |
-| getAsset | Function |  |
-| serveAsset | Function |  |
-| assetThumb | Function |  |
-| serveSharedAsset | Function |  |
-| deleteAsset | Function |  |
-| trashAssetByID | Function |  |
-| restoreAssetByID | Function |  |
+<details>
+<summary>AssetManager</summary>
+<div>
+preload (Function) <br>
+preloadHandle (Function) <br>
+hasPermission (Function) <br>
+createAsset (Function) <br>
+retrieveAsset (Function) <br>
+updateAsset (Function) <br>
+destroyAsset (Function) <br>
+trashAsset (Function) <br>
+restoreAsset (Function) <br>
+postAsset (Function) <br>
+putAsset (Function) <br>
+queryAssets (Function) <br>
+getAsset (Function) <br>
+serveAsset (Function) <br>
+assetThumb (Function) <br>
+serveSharedAsset (Function) <br>
+deleteAsset (Function) <br>
+trashAssetByID (Function) <br>
+restoreAssetByID (Function) <br>
+</div>
+</details>
 
-## Auth
-| Attribute | Type | Description |
-| --------- | :--: | ----------- |
-| errors | Object |  |
-| AuthPlugin | Class instance |  |
-| hashPassword | Function |  |
-| validatePassword | Function |  |
-| createToken | Function |  |
-| session | Function |  |
-| initialize | Function |  |
-| preload | Function |  |
-| getAuthPlugin | Function |  |
-| getAvailableAuthPluginsSync | Function |  |
-| loadAuthPlugins | Function |  |
+<details>
+<summary>Auth</summary>
+<div>
+errors (Object) <br>
+AuthPlugin (Class instance) <br>
+hashPassword (Function) <br>
+validatePassword (Function) <br>
+createToken (Function) <br>
+session (Function) <br>
+initialize (Function) <br>
+preload (Function) <br>
+getAuthPlugin (Function) <br>
+getAvailableAuthPluginsSync (Function) <br>
+loadAuthPlugins (Function) <br>
+</div>
+</details>
 
-## AuthPlugin
-| Attribute | Type | Description |
-| --------- | :--: | ----------- |
-| init | Function |  |
-| authenticate | Function |  |
-| getLoginHtml | Function |  |
-| disavow | Function |  |
-| internalRegisterUser | Function |  |
-| resetPassword | Function |  |
-| internalUpdatePassword | Function |  |
-| generateResetToken | Function |  |
-| internalGenerateResetToken | Function |  |
-| isTenantEnabled | Function |  |
+<details>
+<summary>AuthPlugin</summary>
+<div>
+init (Function) <br/>
+authenticate (Function) <br/>
+getLoginHtml (Function) <br/>
+disavow (Function) <br/>
+internalRegisterUser (Function) <br/>
+resetPassword (Function) <br/>
+internalUpdatePassword (Function) <br/>
+generateResetToken (Function) <br/>
+internalGenerateResetToken (Function) <br/>
+isTenantEnabled (Function) <br/>
+</div>
+</details>
