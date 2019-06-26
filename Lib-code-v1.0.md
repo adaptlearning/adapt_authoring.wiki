@@ -29,3 +29,24 @@
 | getServerURL | Function |  |
 | ModulePreloader | Class instance |  |
 | assetmanager | Class instance |  |
+
+## AssetManager
+| preload | Function |  |
+| preloadHandle | Function |  |
+| hasPermission | Function |  |
+| createAsset | Function |  |
+| retrieveAsset | Function |  |
+| updateAsset | Function |  |
+| destroyAsset | Function |  |
+| trashAsset | Function |  |
+| restoreAsset | Function |  |
+| postAsset | Function |  |
+| putAsset | Function |  |
+| queryAssets | Function |  |
+| getAsset | Function |  |
+| serveAsset | Function |  |
+| assetThumb | Function |  |
+| serveSharedAsset | Function |  |
+| deleteAsset | Function |  |
+| trashAssetByID | Function |  |
+| restoreAssetByID | Function |  |
