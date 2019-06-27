@@ -374,8 +374,78 @@ delete (function) <br>
 </details>
 
 <details>
-<summary></summary>
+<summary>RoleManager</summary>
 <div>
+RoleNames (object) <br>
+errors (object) <br>
+createRole (function) <br>
+retrieveRoles (function) <br>
+retrieveRole (function) <br>
+updateRole (function) <br>
+destroyRole (function) <br>
+assignRole (function) <br>
+assignRoleByName (function) <br>
+assignDefaultRoles (function) <br>
+unassignRole (function) <br>
+installDefaultRoles (function) <br>
+syncDefaultRoles (function) <br>
+init (function) <br>
+</div>
+</details>
+
+<details>
+<summary>Router</summary>
+<div>
+options (object) <br>
+init (function) <br>
+</div>
+</details>
+
+<details>
+<summary>TenantManager</summary>
+<div>
+errors (object) <br>
+preload (function) <br>
+preloadHandle (function) <br>
+createTenantFilesystem (function) <br>
+createTenant (function) <br>
+retrieveTenants (function) <br>
+retrieveTenant (function) <br>
+updateTenant (function) <br>
+destroyTenant (function) <br>
+deleteTenant (function) <br>
+deleteTenantFilesystem (function) <br>
+getDatabaseConfig (function) <br>
+</div>
+</details>
+
+<details>
+<summary>UserManager</summary>
+<div>
+errors (object) <br>
+hasPermission (function) <br>
+createNewUser (function) <br>
+findOrCreateUser (function) <br>
+createUser (function) <br>
+retrieveUsers (function) <br>
+retrieveUser (function) <br>
+updateUser (function) <br>
+setUserActive (function) <br>
+handleUserCoursesOnDelete (function) <br>
+deleteUser (function) <br>
+getCurrentUser (function) <br>
+setSessionVariable (function) <br>
+getSessionVariable (function) <br>
+serializeUser (function) <br>
+deserializeUser (function) <br>
+createUserPasswordReset (function) <br>
+retrieveUserPasswordReset (function) <br>
+deleteUserPasswordReset (function) <br>
+resetUserPassword (function) <br>
+logAccess (function) <br>
+xHoursAgo (function) <br>
+getUserRoles (function) <br>
+init (function) <br>
 </div>
 </details>
 
