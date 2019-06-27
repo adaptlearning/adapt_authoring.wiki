@@ -212,6 +212,38 @@ getFileStats (function) <br>
 </details>
 
 <details>
+<summary>FrameworkHelper</summary>
+<div>
+cloneFramework (function) <br>
+installFramework (function) <br>
+</div>
+</details>
+
+<details>
+<summary></summary>
+<div>
+</div>
+</details>
+
+<details>
+<summary></summary>
+<div>
+</div>
+</details>
+
+<details>
+<summary></summary>
+<div>
+</div>
+</details>
+
+<details>
+<summary></summary>
+<div>
+</div>
+</details>
+
+<details>
 <summary></summary>
 <div>
 </div>
