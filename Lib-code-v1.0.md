@@ -119,6 +119,43 @@ preload (function) <br>
 </details>
 
 <details>
+<summary>ContentManager</summary>
+<div>
+_contentTypes (object) <br> 
+_contentHooks (object) <br> 
+_contentSchemas (object) <br> 
+addContentHook (function) <br> 
+processContentHooks (function) <br> 
+loadContentPlugins (function) <br> 
+getContentPlugin (function) <br> 
+setupRoutes (function) <br> 
+addContentSchema (function) <br> 
+onDatabaseCreated (function) <br> 
+create (function) <br> 
+retrieve (function) <br> 
+update (function) <br> 
+destroy (function) <br> 
+</div>
+</details>
+
+<details>
+<summary>ContentPlugin</summary>
+<div>
+getModelName (function)
+getChildType (function) <br> 
+getSchemaPath (function) <br> 
+onDatabaseCreated (function) <br> 
+hasPermission (function) <br> 
+create (function) <br> 
+retrieve (function) <br> 
+update (function) <br> 
+destroy (function) <br> 
+iterateSiblings (function) <br> 
+destroyChildren (function) <br> 
+</div>
+</details>
+
+<details>
 <summary></summary>
 <div>
 </div>
