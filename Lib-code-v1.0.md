@@ -194,8 +194,20 @@ preload (function) <br>
 </details>
 
 <details>
-<summary></summary>
+<summary>FileStorage</summary>
 <div>
+getFileContents (function) <br>
+putFileContents (function) <br>
+createReadStream (function) <br>
+createWriteStream (function) <br>
+deleteFile (function) <br>
+copyAsset (function) <br>
+moveFile (function) <br>
+processFileUpload (function) <br>
+createDirectory (function) <br>
+removeDirectory (function) <br>
+getDirectoryListing (function) <br>
+getFileStats (function) <br>
 </div>
 </details>
 
