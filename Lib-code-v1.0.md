@@ -1,4 +1,13 @@
 <details>
+<summary>AdaptOutput (OutputPlugin subclass)</summary>
+<div>
+publish (function) <br>
+importsource (function) <br>
+export (function) <br>
+</div>
+</details>
+
+<details>
 <summary>App</summary>
 <div>
 options (Object) <br>
@@ -280,7 +289,7 @@ internalGenerateResetToken (function) <br>
 </details>
 
 <details>
-<summary>LocalFs (Auth subclass)</summary>
+<summary>LocalFS (FileStorage subclass)</summary>
 <div>
 dataRoot (string) <br>
 resolvePath (function) <br>
