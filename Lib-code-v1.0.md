@@ -288,6 +288,71 @@ send (function) <br>
 </details>
 
 <details>
+<summary>OutputManager</summary>
+<div>
+_outputTypes (Object) <br>
+getOutputPlugin (function) <br>
+setupRoutes (function) <br>
+preview (function) <br>
+publish (function) <br>
+</div>
+</details>
+
+<details>
+<summary>OutputPlugin</summary>
+<div>
+getCourseJSON (function) <br>
+sanitizeCourseJSON (function) <br>
+generateIncludesForCourse (function) <br>
+generateIncludesForConfig (function) <br>
+addPluginWithDependencies (function) <br>
+getUpdatedIncludePlugins (function) <br>
+writeCourseJSON (function) <br>
+buildFlagExists (function) <br>
+clearBuildFlag (function) <br>
+applyTheme (function) <br>
+writeThemeVariables (function) <br>
+writeCustomStyle (function) <br>
+writeCourseAssets (function) <br>
+applyMenu (function) <br>
+preview (function) <br>
+publish (function) <br>
+export (function) <br>
+escapeQuotes (function) <br>
+</div>
+</details>
+
+<details>
+<summary></summary>
+<div>
+</div>
+</details>
+
+<details>
+<summary></summary>
+<div>
+</div>
+</details>
+
+<details>
+<summary></summary>
+<div>
+</div>
+</details>
+
+<details>
+<summary></summary>
+<div>
+</div>
+</details>
+
+<details>
+<summary></summary>
+<div>
+</div>
+</details>
+
+<details>
 <summary></summary>
 <div>
 </div>
