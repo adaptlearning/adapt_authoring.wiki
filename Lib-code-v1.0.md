@@ -288,6 +288,29 @@ send (function) <br>
 </details>
 
 <details>
+<summary>Mongoose (Database subclass)</summary>
+<div>
+connect (function) <br>
+disconnect (function) <br>
+isStale (function) <br>
+isValidIdentifier (function) <br>
+loadSchemas (function) <br>
+buildPopulator (function) <br>
+buildQuery (function) <br>
+create (function) <br>
+retrieve (function) <br>
+retrieveOne (function) <br>
+update (function) <br>
+destroy (function) <br>
+addSchema (function) <br>
+importSchema (function) <br>
+exportResults (function) <br>
+getModel (function) <br>
+getModelNames (function) <br>
+</div>
+</details>
+
+<details>
 <summary>OutputManager</summary>
 <div>
 _outputTypes (Object) <br>
@@ -446,12 +469,6 @@ logAccess (function) <br>
 xHoursAgo (function) <br>
 getUserRoles (function) <br>
 init (function) <br>
-</div>
-</details>
-
-<details>
-<summary></summary>
-<div>
 </div>
 </details>
 
