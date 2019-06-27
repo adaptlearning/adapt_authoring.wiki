@@ -220,26 +220,70 @@ installFramework (function) <br>
 </details>
 
 <details>
-<summary></summary>
+<summary>Helpers</summary>
 <div>
+schemaToObject (function) <br>
+grantSuperPermissions (function) <br>
+hasCoursePermission (function) <br>
+isValidEmail (function) <br>
+replaceAll (function) <br>
+slugify (function) <br>
+cloneObject (function) <br>
 </div>
 </details>
 
 <details>
-<summary></summary>
+<summary>InstallHelpers</summary>
 <div>
+DEFAULT_SERVER_REPO (string) <br>
+DEFAULT_FRAMEWORK_REPO (string) <br>
+exit (function) <br>
+showSpinner (function) <br>
+hideSpinner (function) <br>
+getInput (function) <br>
+inputHelpers (function) <br>
+checkNodeVersion (function) <br>
+checkAllDependencies (function) <br>
+checkPrimaryDependencies (function) <br>
+checkSecondaryDependencies (function) <br>
+getInstalledServerVersion (function) <br>
+getLatestServerVersion (function) <br>
+getInstalledFrameworkVersion (function) <br>
+getLatestFrameworkVersion (function) <br>
+getInstalledVersions (function) <br>
+getLatestVersions (function) <br>
+getUpdateData (function) <br>
+getMigrationConfig (function) <br>
+syncMigrations (function) <br>
+installFramework (function) <br>
+updateFramework (function) <br>
+cloneRepo (function) <br>
+updateFrameworkPlugins (function) <br>
+updateAuthoring (function) <br>
+buildAuthoring (function) <br>
 </div>
 </details>
 
 <details>
-<summary></summary>
+<summary>Logger</summary>
 <div>
+logger (class instance) <br>
+add (function) <br>
+level (function) <br>
+clear (function) <br>
+log (function) <br>
+query (function) <br>
+on (function) <br>
+once (function) <br>
+init (function) <br>
 </div>
 </details>
 
 <details>
-<summary></summary>
+<summary>Mailer</summary>
 <div>
+testConnection (function) <br>
+send (function) <br>
 </div>
 </details>
 
