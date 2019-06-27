@@ -518,9 +518,3 @@ getUserRoles (function) <br>
 init (function) <br>
 </div>
 </details>
-
-<details>
-<summary></summary>
-<div>
-</div>
-</details>
