@@ -91,6 +91,34 @@ isTenantEnabled (Function) <br/>
 </details>
 
 <details>
+<summary>BowerManager</summary>
+<div>
+extractPackageInfo (function) <br>
+installPlugin (function) <br>
+installLatestCompatibleVersion (function) <br>
+importPackage (function) <br>
+</div>
+</details>
+
+<details>
+<summary>Configuration</summary>
+<div>
+serverRoot (string) <br>
+tempDir (string) <br>
+configFile (string) <br>
+conf (object) <br>
+mconf (object) <br>
+load (function) <br>
+setConfig (function) <br>
+getConfig (function) <br>
+getAllClientSideConfigs (function) <br>
+setModuleConfig (function) <br>
+getModuleConfig (function) <br>
+preload (function) <br>
+</div>
+</details>
+
+<details>
 <summary></summary>
 <div>
 </div>
