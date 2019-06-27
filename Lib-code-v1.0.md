@@ -265,6 +265,21 @@ buildAuthoring (function) <br>
 </details>
 
 <details>
+<summary>LocalAuth (Auth subclass)</summary>
+<div>
+init (function) <br>
+verifyUser (function) <br>
+authenticate (function) <br>
+disavow (function) <br>
+internalRegisterUser (function) <br>
+resetPassword (function) <br>
+internalResetPassword (function) <br>
+generateResetToken (function) <br>
+internalGenerateResetToken (function) <br>
+</div>
+</details>
+
+<details>
 <summary>Logger</summary>
 <div>
 logger (class instance) <br>
