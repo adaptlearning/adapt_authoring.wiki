@@ -280,6 +280,29 @@ internalGenerateResetToken (function) <br>
 </details>
 
 <details>
+<summary>LocalFs (Auth subclass)</summary>
+<div>
+dataRoot (string) <br>
+resolvePath (function) <br>
+getRelativePath (function) <br>
+getFileContents (function) <br>
+putFileContents (function) <br>
+createWriteStream (function) <br>
+createReadStream (function) <br>
+deleteFile (function) <br>
+moveFile (function) <br>
+processFileUpload (function) <br>
+createDirectory (function) <br>
+removeDirectory (function) <br>
+getDirectoryListing (function) <br>
+getFileStats (function) <br>
+copyAsset (function) <br>
+createThumbnail (function) <br>
+inspectFile (function) <br>
+</div>
+</details>
+
+<details>
 <summary>Logger</summary>
 <div>
 logger (class instance) <br>
