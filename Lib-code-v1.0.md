@@ -323,20 +323,53 @@ escapeQuotes (function) <br>
 </details>
 
 <details>
-<summary></summary>
+<summary>Permissions</summary>
 <div>
+ignoreRoute (function) <br>
+shouldIgnore (function) <br>
+getValidEffects (function) <br>
+getActionType (function) <br>
+buildResourceString (function) <br>
+createPolicy (function) <br>
+updatePolicy (function) <br>
+getPolicy (function) <br>
+getPolicies (function) <br>
+addStatement (function) <br>
+hasPermission (function) <br>
+getUserPolicyStatements (function) <br>
+clearPolicies (function) <br>
+policyChecker (function) <br>
+getUserPermissions (function) <br>
 </div>
 </details>
 
 <details>
-<summary></summary>
+<summary>PluginManager</summary>
 <div>
+getPluginTypes (function) <br>
+getInstalledPlugins (function) <br>
+getPlugins (function) <br>
+getPlugin (function) <br>
+isUpgradeRequired (function) <br>
+installPlugin (function) <br>
+uninstallPlugin (function) <br>
+isInstalled (function) <br>
+testPluginState (function) <br>
+dependenciesInstalled (function) <br>
 </div>
 </details>
 
 <details>
-<summary></summary>
+<summary>Rest</summary>
 <div>
+app (object) <br>
+init (function) <br>
+processRouteQueue (function) <br>
+put (function) <br>
+patch (function) <br>
+get (function) <br>
+post (function) <br>
+delete (function) <br>
 </div>
 </details>
 
