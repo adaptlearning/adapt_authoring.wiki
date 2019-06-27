@@ -156,6 +156,50 @@ destroyChildren (function) <br>
 </details>
 
 <details>
+<summary>Database (class)</summary>
+<div>
+connect (function) <br>
+disconnect (function) <br>
+isStale (function) <br>
+isValidIdentifier (function) <br>
+loadSchemas (function) <br>
+addModel (function) <br>
+addSchema (function) <br>
+getModel (function) <br>
+getModelNames (function) <br>
+buildPopulator (function) <br>
+buildQuery (function) <br>
+create (function) <br>
+retrieve (function) <br>
+retrieveOne (function) <br>
+update (function) <br>
+destroy (function) <br>
+importSchema (function) <br>
+exportResults (function) <br>
+</div>
+</details>
+
+<details>
+<summary>Database (module)</summary>
+<div>
+addDatabaseHook (function) <br>
+getDatabase (function) <br>
+checkConnection (function) <br>
+resolveSchemaPath (function) <br>
+getAvailableDrivers (function) <br>
+getAvailableDriversSync (function) <br>
+Database (class) <br>
+preload (function) <br>
+</div>
+</details>
+
+<details>
+<summary></summary>
+<div>
+</div>
+</details>
+
+<details>
 <summary></summary>
 <div>
 </div>
