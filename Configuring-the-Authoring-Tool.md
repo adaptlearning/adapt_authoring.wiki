@@ -13,7 +13,7 @@ The global tool configuration settings live in `conf/config.json`. This file is 
 - [Database options](#database-options)
 - [SMTP/Mail options](#smtpmail-options)
 - [Master tenant options](#master-tenant-options)
-- [CKEditor options](#ckedito-options)
+- [CKEditor options](#ckeditor-options)
 
 # General options
 | Name | Type | Expected values | Description |
