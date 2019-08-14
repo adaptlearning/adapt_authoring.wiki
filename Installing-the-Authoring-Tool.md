@@ -140,7 +140,7 @@ You can now install and configure your new authoring tool for your requirements.
 node install
 ```
 
-If all goes well, you'll receive the following message: `Done, without errors.`, and you'll be instructed to `Run the command 'node server'`.  
+If all goes well, you'll receive the following message: `Installation completed successfully, the application can now be started with 'node server'`.  
 
 ## <a name="5"></a>5. Run the Application
 First you're going to start the authoring tool Node.js application, and then you can test the installation was successful by attempting to access it from a web browser.
