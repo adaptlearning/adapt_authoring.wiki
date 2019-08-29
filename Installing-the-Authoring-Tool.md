@@ -87,17 +87,6 @@ MongoDB is the chosen database for the authoring tool.
 >**Tip:** System administrators might find <a href="https://robomongo.org/" target="_blank">Robo 3T</a> helpful (Adapt core developers sure have!).
 </details>
 
-### The following is optional but makes life more enjoyable:
-
-<details>
-<summary>FFmpeg</summary>
-Using FFmpeg with the authoring tool is not required, but it will produce nice thumbnails for the images and video assets you upload to the tool.
-
-- [Installing FFmpeg in Windows](installing-ffmpeg#win).  
-- [Installing FFmpeg in OS X](installing-ffmpeg#mac).  
-- [Installing FFmpeg in Ubuntu](installing-ffmpeg#ubu).  
-</details>
-
 ## <a name="2"></a>2. Clone the Adapt_Authoring Project
 
 The Adapt authoring tool is hosted [here](https://github.com/adaptlearning/adapt_authoring) on GitHub. You need a copy of it on your computer.   
@@ -128,8 +117,6 @@ You can now install and configure your new authoring tool for your requirements.
 > **Tip**: Most configuration questions will appear with a default answer already in place, so most times you can just accept these default values by pressing the Enter key. 
 
 > **Tip:** The questions relating to the 'super user account' are not the same as the SMTP service or the master tenant. The super user's email address and password will be used to login to the authoring tool.
-
-> **Note:** FFmpeg is not used by default. When the question "Will ffmpeg be used?" `N` (i.e. no) will appear as the default. If FFmpeg is installed and you want to use it, type `Y` before pressing the `Enter` key.
 
 > **Note:** Configuration questions will ask about SMTP service, SMTP username, SMTP password, and Sender email address. The authoring tool uses email addresses as user names and can reset passwords via e-mail. If you do not intend to use this feature, just accept the default values for all related questions.
 
