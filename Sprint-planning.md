@@ -1,3 +1,5 @@
+Once the below has been completed, a meeting can be held to discuss any outstanding items.
+
 ### Tasks
 1. Analyse the existing API and determine what needs to be replicated from the [API reference](https://github.com/adaptlearning/adapt_authoring/wiki/API-Reference-v1.0) and [code listing](https://github.com/adaptlearning/adapt_authoring/wiki/Lib-code-v1.0)
     1. _**optional** Identify any blockers/dependencies_
