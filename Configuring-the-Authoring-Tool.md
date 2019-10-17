@@ -14,6 +14,7 @@ The global tool configuration settings live in `conf/config.json`. This file is 
 - [SMTP/Mail options](#smtpmail-options)
 - [Master tenant options](#master-tenant-options)
 - [CKEditor options](#ckeditor-options)
+- [Command line install options](#command-line-install-options)
 
 # General options
 | Name | Type | Expected values | Description |
@@ -83,3 +84,36 @@ For more on configuring a mail server, go to [this page](https://github.com/adap
 | ---- | ---- | --------------- | ----------- |
 | `ckEditorExtraAllowedContent` | *String* | - | Overwrite CKEditor config for [content filtering](https://ckeditor.com/docs/ckeditor4/latest/guide/dev_acf.html#automatic-mode-and-allow-additional-tagsproperties). |
 | `ckEditorEnterMode` | *String* | `"ENTER_P"`, `"ENTER_BR"`, `"ENTER_DIV"` | [Configure](https://ckeditor.com/docs/ckeditor4/latest/guide/dev_enterkey.html) the behaviour of the ENTER key. |
+
+# Command line install options
+| Option | Accepted values | description |
+| ---- | ---- | ---- |
+| `--useJSON` | *Y/N* | Use existing config values? |
+| `--install` | *Y/N* | Continue? Y/n |
+| `--serverPort` | *number* | Server port |
+| `--serverName` | *string* | Server name |
+| `--dataRoot` | *string* | Data directory path |
+| `--authoringToolRepository` | *string* | Git repository URL to be used for the authoring tool source code |
+| `--frameworkRepository` | *string* | Git repository URL to be used for the framework source code |
+| `--frameworkRevision` | *string* | Specific git revision to be used for the framework. Accepts any valid revision type (e.g. branch/tag/commit) |
+| `--dbName` | *string* | Master database name |
+| `--useConnectionUri` | *Y/N* | Will you be using a full database connection URI? (all connection options in the URI) y/N |
+| `--dbConnectionUri` | *string* | Database connection URI |
+| `--dbHost` | *string* | Database host |
+| `--dbPort` | *number* | Database server port |
+| `--dbUser` | *string* | Database server user (only specify if using database authentication) |
+| `--dbPass` | *string* | Database server password (only specify if using database authentication) |
+| `--dbAuthSource` | *string* | Database server authentication database (only specify if using database authentication) |
+| `--useSmtp` | *Y/N* | Will you be using an SMTP server? (used for sending emails) y/N |
+| `--useSmtpConnectionUrl` | *Y/N* | Will you use a URL to connect to your smtp Server y/N |
+| `--fromAddress` | *string* | Sender email address |
+| `--rootUrl` | *string* | The url this install will be accessible from |
+| `--smtpService` | *string* | Which SMTP service (if any) will be used? (see https://github.com/andris9/nodemailer-wellknown#supported-services for a list of supported services.) |
+| `--smtpUsername` | *string* | SMTP username |
+| `--smtpPassword` | *string* | SMTP password |
+| `--smtpConnectionUrl` | *string* | Custom connection URL: smtps://user%40gmail.com:pass@smtp.gmail.com/?pool=true |
+| `--masterTenantName` | *string* | Set a unique name for your tenant |
+| `--masterTenantDisplayName` | *string* | Set the display name for your tenant |
+| `--suEmail` | *string* | Super user email address |
+| `--suPassword` | *string* | Super user email password |
+| `--suRetypePassword` | *string* | Confirm super user email password |
