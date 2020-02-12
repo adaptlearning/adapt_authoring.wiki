@@ -1,5 +1,5 @@
 ## Import 
-You can import course source code built using the adapt framework or [exported](https://github.com/adaptlearning/adapt_authoring/wiki/Exporting-Courses) from the adapt authoring tool. However there are limitations depending on the version of framework and plugins that are installed in the authoring tool you are importing into. 
+You can import course source code built using the adapt framework or [exported](https://github.com/adaptlearning/adapt_authoring/wiki/Exporting-Course-Source-Code) from the adapt authoring tool. However there are limitations depending on the version of framework and plugins that are installed in the authoring tool you are importing into. 
 
 The import feature does not "update" existing courses, a new course will always be create. 
 
