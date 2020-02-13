@@ -11,7 +11,11 @@ There are limitations depending on the versions of the framework, plug-ins, and 
 
 ### Zip Your Course
 
-Locate your course project files, and step into the root of the project&mdash;the level containing `build`, `grunt`, and `src` folders. Ultimately you will [create a zipped file](https://www.google.com/search?q=how+to+create+a+zip+file) at this level, but not yet. Some files and folders are unnecessary for import.  While they may be ignored by the authoring tool, they will needlessly bloat the zip file. Avoid timeouts and file size restrictions by deselecting all files and folders except `src` and `package.json`. (Don't _delete_ any files from your computer. They're needed for your project; just not for the import zip.) It is essential that the `src` folder and `package.json` are present and located at the root of your zip. Zip these up.
+Locate your course project files, and step into the root of the project&mdash;the level containing `build`, `grunt`, and `src` folders. Ultimately you will [create a zipped file](https://www.google.com/search?q=how+to+create+a+zip+file) at this level, but not yet. 
+
+Some files and folders are unnecessary for import.  While they may be ignored by the authoring tool, they will needlessly bloat the zip file. Avoid timeouts and file size restrictions by deselecting all files and folders except `src` and `package.json`. (Don't _delete_ any files from your computer. They're needed for your project; just not for the import zip.) 
+
+It is essential that the `src` folder and `package.json` are present and located at the root of your zip. Zip these up.
 
 The zip you import will imitate the package structure of a course [exported](https://github.com/adaptlearning/adapt_authoring/wiki/Exporting-Course-Source-Code) from the authoring tool. If ever in doubt, export a course and compare the organisation of the export to your zipped course. (The export will include a few more items beyond `src` and `package.json`. If you were to include these in your import zip, no damage done. They'd be ignored during import.)
 
