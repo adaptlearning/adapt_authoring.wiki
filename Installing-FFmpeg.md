@@ -1,3 +1,4 @@
+> Note: As of [version 0.7.0 (2019-03-25)](https://github.com/adaptlearning/adapt_authoring/blob/910073836a0278488e8e384fa5a88cfbe1a6debe/CHANGELOG.md#070---2019-03-25), the Adapt authoring tool installs FFmpeg during installation. Manual installation is necessary only for earlier versions.
 ## <a name="win"></a>Installing FFmpeg in Windows
 1. Download a static build from [here](http://ffmpeg.zeranoe.com/builds/).
 2. Use [7-Zip](http://7-zip.org/) to unpack it in the folder of your choice.
