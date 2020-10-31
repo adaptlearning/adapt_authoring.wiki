@@ -1,6 +1,6 @@
 > Note: As of [version 0.7.0 (2019-03-25)](https://github.com/adaptlearning/adapt_authoring/blob/910073836a0278488e8e384fa5a88cfbe1a6debe/CHANGELOG.md#070---2019-03-25), the Adapt authoring tool installs FFmpeg during installation. Manual installation is necessary only for earlier versions.
 ## <a name="win"></a>Installing FFmpeg in Windows
-1. Download a static build from [here](http://ffmpeg.zeranoe.com/builds/).
+1. Download a static build from [here](https://web.archive.org/web/20200918193047/https://ffmpeg.zeranoe.com/builds/).
 2. Use [7-Zip](http://7-zip.org/) to unpack it in the folder of your choice.
 3. [Open a command prompt with administrator's rights](Just-Enough-Command-Line-for-Installing).  
 <b>NOTE: Use CMD.exe, do not use Powershell!</b> The syntax for accessing environment variables is different from the command shown in Step 4 - running it in Powershell will overwrite your System PATH with a bad value.
