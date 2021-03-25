@@ -3,7 +3,8 @@
 MongoDB must be running in order to complete the [installation of the authoring tool](https://github.com/adaptlearning/adapt_authoring/wiki) and for the [authoring tool to run](https://github.com/adaptlearning/adapt_authoring/wiki/Installing-the-Authoring-Tool#5-run-the-application).
 
 * [To verify MongoDB is running on a Mac](#To-verify-MongoDB-is-running-on-a-Mac)  
-* [To verify MongoDB is running on a PC](#To-verify-MongoDB-is-running-on-a-PC)    
+* [To verify MongoDB is running on a PC](#To-verify-MongoDB-is-running-on-a-PC)
+* [To verify MongoDB is running on GNU/Linux](#To-verify-MongoDB-is-running-on-GNULinux)
 
 ## To verify MongoDB is running on a Mac  
 Open Activity monitor (search for Activity monitor in the spotlight search bar). If Mongo is
@@ -37,5 +38,36 @@ Run the executable file by pressing the Enter key.
 The command line report should indicate a session has started similar to this:  
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_authoring/images/mongo-window-mongo-exe-started.png" alt="command console report after running the exe file">  
 
-Warnings may be reported. Warnings are not the same as errors. In most cases warnings may be ignored. If the command line reports errors, consult the official Mongo documentation [Install MongoDB Community Edition on Windows](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-windows/) to reinstall or to troubleshoot your error. 
+Warnings may be reported. Warnings are not the same as errors. In most cases warnings may be ignored. If the command line reports errors, consult the official Mongo documentation [Install MongoDB Community Edition on Windows](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-windows/) to reinstall or to troubleshoot your error.
 
+## To verify MongoDB is running on GNU/Linux
+
+On Debian and Ubuntu systems, the `mongod` service can be started and its status checked with a couple simple commands, one of which may require root user privileges, depending on your setup.
+
+With a terminal window open, enter the following command to start the service:
+```
+sudo systemctl start mongod.service
+```
+If the service has been started successfully, you won't see any further output on the terminal. Verify the service is running:
+
+```
+systemctl status mongod.service
+```
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_authoring/images/linux-mongod-status.png" alt="terminal showing mongod service status">
+
+To make things easier, you can *enable* the service so that it starts automatically after every boot:
+```
+sudo systemctl enable mongod.service
+```
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_authoring/images/linux-mongod-enable.png" alt="terminal showing output after enabling mongod service">
+
+Finally, verify the service is both running and enabled:
+
+```
+systemctl status mongod.service
+```
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_authoring/images/linux-mongod-status-enabled.png" alt="terminal showing status of enabled and active mongod service">
+
+For more information and troubleshooting guides, consult the official MongoDB documentation:
+- [Run MongoDB Community Edition](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-debian/#run-mongodb-community-edition)
+- [Troubleshoot Ubuntu Installation](https://docs.mongodb.com/manual/reference/installation-ubuntu-community-troubleshooting/)
