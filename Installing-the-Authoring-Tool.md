@@ -84,7 +84,11 @@ MongoDB is the chosen database for the authoring tool.
 
 <a href="http://docs.mongodb.org/manual/installation/#installation-guides" target="_blank">Official install guide</a>  
 
->**Tip:** System administrators might find <a href="https://robomongo.org/" target="_blank">Robo 3T</a> helpful (Adapt core developers sure have!).
+>**Tip:** If you choose to run MongoDB manually as a background process rather than as a service, you may find using two command terminals keeps you organized. Use one to start and stop mongod and another to complete the authoring tool installation and to run it.
+
+>**Tip:** Installing Compass is optional. System administrators and developers may find it or <a href="https://robomongo.org/" target="_blank">Robo 3T</a> helpful.  
+
+> **IMPORTANT:** MongoDB must be running in order for subsequent installation steps to succeed. Do not assume that installing Mongo started the service. Verify before proceeding. Visit [Ensure MongoDB is Running](https://github.com/adaptlearning/adapt_authoring/wiki/Ensure-MongoDB-is-Running) for tips for verification.
 </details>
 
 ## <a name="2"></a>2. Clone the Adapt_Authoring Project
@@ -109,6 +113,8 @@ npm install --production
 This process can take a few minutes to complete. If this script completes successfully, you can now run the install script!
 
 If any error occurs, read the output, and try to determine if you forgot to install one of the prerequisites or if one failed to install properly. If you need assistance troubleshooting, consult the Adapt community's <a href="https://community.adaptlearning.org/mod/forum/view.php?id=4" target="_blank">Technical Discussion Forum</a>. 
+
+> **Tip**: MongoDB must be running for some npm packages to install. Errors involving ECONNREFUSED and app.db are cause to [ensure MongoDB is running](https://github.com/adaptlearning/adapt_authoring/wiki/Ensure-MongoDB-is-Running). 
 
 ## <a name="4"></a>4. Run the Install Script
 
