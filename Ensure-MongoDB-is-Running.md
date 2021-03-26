@@ -54,20 +54,20 @@ If the service has been started successfully, you won't see any further output o
 ```
 systemctl status mongod.service
 ```
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_authoring/images/linux-mongod-status.png" alt="terminal showing mongod service status">
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_authoring/images/mongod-status.png" alt="terminal showing mongod service status">
 
 To make things easier, you can *enable* the service so that it starts automatically after every boot:
 ```
 sudo systemctl enable mongod.service
 ```
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_authoring/images/linux-mongod-enable.png" alt="terminal showing output after enabling mongod service">
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_authoring/images/mongod-enable.png" alt="terminal showing output after enabling mongod service">
 
 Finally, verify the service is both running and enabled:
 
 ```
 systemctl status mongod.service
 ```
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_authoring/images/linux-mongod-status-enabled.png" alt="terminal showing status of enabled and active mongod service">
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_authoring/images/mongod-status-enabled.png" alt="terminal showing status of enabled and active mongod service">
 
 For more information and troubleshooting guides, consult the official MongoDB documentation:
 - [Run MongoDB Community Edition](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-debian/#run-mongodb-community-edition)
