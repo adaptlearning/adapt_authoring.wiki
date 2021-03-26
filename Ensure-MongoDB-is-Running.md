@@ -16,14 +16,15 @@ command:
 `brew services list`  
 
 If `mongodb` is running, it will return a status of **started** as follows:  
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_authoring/images/mongo-brew-services-started.png" alt="terminal showing mongodb-community@4.2 with status started">  
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_authoring/images/mongo-brew-services-started.png" style="max-width:670px" alt="terminal showing mongodb-communit2 with status started">  
 
 If `mongodb` is not running, it will return a status of **stopped** as follows:  
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_authoring/images/mongo-brew-services-stopped.png" alt="terminal showing mongodb-community@4.2 with status stopped">   
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_authoring/images/mongo-brew-services-stopped.png" style="max-width:670px" alt="terminal showing mongodb-community with status stopped">   
 
 To start the mongo service run this command:  
-`brew services start mongodb-community@4.4`  
-> **NOTE:** "mongodb-community@4.4" is the version used throughout the examples on this page. Change this in the command to match the name of the version that you installed.  
+`brew services start mongodb-community`  
+> **NOTE:** "mongodb-community" is the version used throughout the examples on this page. Change this in the command to match the name of the version that you installed.  
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/adapt_authoring/images/mongo-brew-services-started-report.png" style="max-width:670px" alt="terminal showing report from the successful start command">
 
 If you run into errors, consult the official Mongo documentation [Install MongoDB Community Edition on macOS](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/). 
 
