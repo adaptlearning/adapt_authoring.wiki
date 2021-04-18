@@ -1,16 +1,54 @@
 > Note: As of [version 0.7.0 (2019-03-25)](https://github.com/adaptlearning/adapt_authoring/blob/910073836a0278488e8e384fa5a88cfbe1a6debe/CHANGELOG.md#070---2019-03-25), the Adapt authoring tool installs FFmpeg during installation. Manual installation is necessary only for earlier versions.
+
 ## <a name="win"></a>Installing FFmpeg in Windows
-1. Download a static build from [here](https://web.archive.org/web/20200918193047/https://ffmpeg.zeranoe.com/builds/).
-2. Use [7-Zip](http://7-zip.org/) to unpack it in the folder of your choice.
-3. [Open a command prompt with administrator's rights](Just-Enough-Command-Line-for-Installing).  
-<b>NOTE: Use CMD.exe, do not use Powershell!</b> The syntax for accessing environment variables is different from the command shown in Step 4 - running it in Powershell will overwrite your System PATH with a bad value.
-4. Run the command (see note below; in Win7 and Win10, you might want to use the Environmental Variables area of the Windows Control Panel to update PATH):  
-``setx /M PATH "path\to\ffmpeg\bin;%PATH%"``  
-**Do not run setx if you have more than 1024 characters in your system PATH variable. See <a href="https://superuser.com/questions/387619/overcoming-the-1024-character-limit-with-setx">this post on SuperUser</a> that discusses alternatives.**
-Be sure to alter the command so that ``path\to`` reflects the folder path from your root to ``ffmpeg\bin``.  
-(<a href="http://www.wikihow.com/Install-FFmpeg-on-Windows" target="_blank">Here's another explanation with pictures.</a>)
+
+### For one user (yourself)
+
+1. [Download a shared or static build](https://web.archive.org/web/20200918193047/https://ffmpeg.zeranoe.com/builds/).
+
+    Shared builds are smaller on the disk and have higher performance. Static builds have fewer files.
+
+2. Unpack it into the folder of your choice.
+3. Edit your `PATH` environment variable to include FFmpeg. One way of doing it is the following:
+    1. Open Windows PowerShell.
+    1. Type the following line in PowerShell, after modifying it to have the correct path to the folder containing `ffmpeg.exe`.
+
+        ```PowerShell
+        $ffmpeg = 'F:\FFmpeg\bin'
+        ```
+
+    1. Copy and paste the following lines into PowerShell.
+
+        ```PowerShell
+        $path = [Environment]::GetEnvironmentVariable('Path', 'User').TrimEnd([Char]';')
+        [Environment]::SetEnvironmentVariable("Path", "$path;$ffmpeg", 'User')
+        ```
+
+    **Warning:**
+    - Sources on the Internet may suggest using `setx.exe` to modify your `PATH` environment variable. Unfortunately, this approach is unreliable, because `setx.exe` is blind as to what it edits.
+
+### For several user (per-mahcine)
+
+1. [Download a shared or static build](https://web.archive.org/web/20200918193047/https://ffmpeg.zeranoe.com/builds/).
+
+    Shared builds are smaller on the disk and have higher performance. Static builds have fewer files.
+
+2. Unpack it into `C:\Program Files\ffmpeg`.
+3. Edit your `PATH` environment variable to include FFmpeg. One way of doing it is the following:
+    1. Open Windows PowerShell with **administrative privileges**.
+    1. Copy and paste the following lines into PowerShell.
+
+        ```PowerShell
+        $ffmpeg = 'C:\Program Files\ffmpeg\bin'
+        $path = [Environment]::GetEnvironmentVariable('Path', 'Machine').TrimEnd([Char]';')
+        [Environment]::SetEnvironmentVariable("Path", "$path;$ffmpeg", 'Machine')
+        ```
+
+    **Warning:**
+    - Sources on the Internet may suggest using `setx.exe /M` to modify your `PATH` environment variable. Unfortunately, this approach is extremely dangerous, because `setx.exe /M` is blind as to what it edits.
 
 ## <a name="mac"></a>Installing FFmpeg in OS X  
+
 Here are a couple of links to instructions:  
 <a href="http://www.idiotinside.com/2016/05/01/ffmpeg-mac-os-x/" target="_blank">http://www.idiotinside.com/2016/05/01/ffmpeg-mac-os-x/</a>  
 <a href="http://macappstore.org/ffmpeg/" target="_blank">http://macappstore.org/ffmpeg/</a>
