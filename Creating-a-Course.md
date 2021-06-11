@@ -2,7 +2,7 @@
 
 Before you start to create content, it may be useful to have a read of our [**Framework in five minutes**](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes) page over in the **adapt_framework** wiki, as it gives a nice introduction to the structure of Adapt's output content (be aware that some of the content in that page is geared towards framework developers, so won't be relevant to you as an authoring tool user).
 
-If you haven't already, you might want to take a quick look at the [Adapt showcase](https://www.adaptlearning.org/index.php/adapt-showcase/) to get a feel of how Adapt content is structured (the [Adapt 2.0 Demo](https://community.adaptlearning.org/demo2/index.html) will be particularly useful, as it only contains the open-source plugins).
+If you haven't already, you might want to take a quick look at the [Adapt showcase](https://www.adaptlearning.org/index.php/adapt-showcase/) to get a feel of how Adapt content is structured (the [Adapt 5.0 Demo](https://adaptlearning.github.io/v5demo/) will be particularly useful, as it only contains the open-source plugins).
 
 ***
 
