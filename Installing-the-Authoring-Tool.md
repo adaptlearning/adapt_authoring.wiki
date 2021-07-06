@@ -58,7 +58,7 @@ git config --global user.email "youremail@domain.com"
 <summary>Node.js (LTS release)</summary>
 Node.js provides the JavaScript engine to run the authoring tool application, and handles the installation/updating of the tool’s dependencies (via NPM).
 
-> **Important**: The authoring tool supports the current Node.js **LTS** release. Please ensure your machine is using this, as you may experience compatibility issues otherwise!
+> **Important**: The authoring tool supports the Node.js **LTS** release. Please ensure your machine is using this, as you may experience compatibility issues otherwise!
 
 <a href="https://nodejs.org/en/download/" target="_blank">Official install guide</a>
 
