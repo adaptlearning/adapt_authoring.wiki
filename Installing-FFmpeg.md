@@ -61,8 +61,8 @@ Here are a couple of links to instructions:
     sudo apt-get install frei0r-plugins  
 
 Helpful links for Ubuntu users:
-http://wiki.razuna.com/display/ecp/FFmpeg+Installation+for+Ubuntu#FFmpegInstallationforUbuntu-Installlibfdk-aac  
-http://www.webupd8.org/2014/11/ffmpeg-returns-to-official-ubuntu.html  
-http://linuxg.net/how-to-install-ffmpeg-2-6-1-on-ubuntu-15-04-ubuntu-14-10-ubuntu-14-04-and-derivative-systems/  
-http://ffmpeg.org/download.html  
-http://askubuntu.com/questions/432542/is-ffmpeg-missing-from-the-official-repositories-in-14-04  
+- http://wiki.razuna.com/display/ecp/FFmpeg+Installation+for+Ubuntu#FFmpegInstallationforUbuntu-Installlibfdk-aac  
+- http://www.webupd8.org/2014/11/ffmpeg-returns-to-official-ubuntu.html  
+- http://linuxg.net/how-to-install-ffmpeg-2-6-1-on-ubuntu-15-04-ubuntu-14-10-ubuntu-14-04-and-derivative-systems/  
+- http://ffmpeg.org/download.html  
+- http://askubuntu.com/questions/432542/is-ffmpeg-missing-from-the-official-repositories-in-14-04  
