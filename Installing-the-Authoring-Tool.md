@@ -128,6 +128,8 @@ You can now install and configure your new authoring tool for your requirements.
 
 > **Note:** You can change any of your answers once the install has completed successfully, so don't worry if you don't know the answer.
 
+> **Note:** You can find no interactive options for this install [here](https://github.com/adaptlearning/adapt_authoring/wiki/Configuring-the-Authoring-Tool)
+
 [Run the following command.][cmd-line]  
 ```
 node install
