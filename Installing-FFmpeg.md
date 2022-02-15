@@ -27,7 +27,7 @@
     **Warning:**
     - Sources on the Internet may suggest using `setx.exe` to modify your `PATH` environment variable. Unfortunately, this approach is unreliable, because `setx.exe` is blind as to what it edits.
 
-### For several user (per-mahcine)
+### For several user (per-machine)
 
 1. [Download a shared or static build](https://web.archive.org/web/20200918193047/https://ffmpeg.zeranoe.com/builds/).
 
