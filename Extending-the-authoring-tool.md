@@ -10,9 +10,9 @@ The authoring tool code-base consists of two component: the node-based server ap
 
 If you've modified the front-end application (i.e. anything inside the `frontend/` folder), then you'll need to rebuild the web app. We automate this process using [Grunt task runner](https://gruntjs.com/). There are two different depending on your environment:
 
-While you're developing, you'll find it best to run `grunt build`. This will make sure all changes are pulled into the web app, but won't make any optimisations such as minifying the JavaScript.
+While you're developing, you'll find it best to run `npx grunt build`. This will make sure all changes are pulled into the web app, but won't make any optimisations such as minifying the JavaScript.
 
-If you're building the application for a production environment, we suggest you run `grunt build:prod`, which is the same as the above, but also optimises the code for production.
+If you're building the application for a production environment, we suggest you run `npx grunt build:prod`, which is the same as the above, but also optimises the code for production.
 
 #### Back-end
 
