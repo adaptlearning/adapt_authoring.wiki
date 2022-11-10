@@ -271,7 +271,7 @@ The plug-in's properties are described using the models outlined above in [Schem
 
 Properties of extensions, menus, and themes may be placed in any of the course JSON files (reference adapt-contrib-pageLevelProgress's [example.json](https://github.com/adaptlearning/adapt-contrib-pageLevelProgress/blob/master/example.json)). Because of this, the structure of the *properties.schema* file used with extensions, menus, and themes differs from the structure used with components. 
 
-An empty *properties.shema* file for an extension looks like this:
+An empty *properties.schema* file for an extension looks like this:
 ```json
 {
   "type":"object",
