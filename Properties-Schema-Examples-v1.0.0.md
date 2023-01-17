@@ -1,6 +1,6 @@
 # Examples
 
-Following on from the [property schema](https://github.com/adaptlearning/adapt_authoring/wiki/Properties-Schema) dissection, lets take a look at some examples of the differing types of schemas that can be used in v1 Authoring Tool schema. 
+Following on from the [property schema](https://github.com/adaptlearning/adapt_authoring/wiki/Properties-Schema) dissection, lets take a look at some examples of the differing types of schemas that can be used in v1.0.0 Authoring Tool schema. 
 
 ## String 
 
