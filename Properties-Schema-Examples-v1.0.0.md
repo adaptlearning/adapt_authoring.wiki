@@ -131,4 +131,22 @@ Following on from the [property schema](https://github.com/adaptlearning/adapt_a
 
 ## Adapt Specific properties
 
-TBC
+The `_adapt` keyword is used to group schema properties which are non-standard to the JSON schema specification and related to various Adapt-specific features (predominantly the).
+
+```
+"_adapt": {
+  "editorOnly": true,
+  "inputType": "Select",
+  "isSetting": true,
+  "showInUi": false,
+  "translatable": true
+}
+```
+
+Property | Description
+--- | ---
+`editorOnly` | Determines whether the attribute should be included in output JSON
+`inputType` | Determines the type of input rendered in forms (see [Backbone Forms docs](https://github.com/powmedia/backbone-forms#schema-definition))
+`isSetting` |  Attribute will appear in the ‘Settings’ section of the form
+`showInUi` | Determines whether the attribute will be rendered in forms
+`translatable` | Whether the attribute is a language-specific string for translation
