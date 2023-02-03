@@ -141,11 +141,11 @@ The `_adapt` keyword is used to group schema properties which are non-standard t
 }
 ```
 
-Property | Description
---- | ---
-`editorOnly` | Determines whether the attribute should be included in output JSON
-`isSetting` |  Attribute will appear in the ‘Settings’ section of the form
-`translatable` | Whether the attribute is a language-specific string for translation
+Property | Type | Description
+--- | --- | ---
+`editorOnly` | `Boolean` |  Determines whether the attribute should be included in output JSON
+`isSetting` | `Boolean` | Attribute will appear in the ‘Settings’ section of the form
+`translatable` | `Boolean` | Whether the attribute is a language-specific string for translation
 
 ## Backbone Forms Specific properties
 
@@ -165,7 +165,7 @@ In most cases, it is only necessary to specify the type. In this case, the `_bac
 ```
 
 Property | Type | Description
---- | ---
+--- | --- | ---
 `type` | `String` | Override the type of Backbone Forms input to be used (by default, the type will be inferred from the schema property's type value). Accepted types: Asset, Text, Number, Password, TextArea, Checkbox, Checkboxes, Select, Radio, Object, Date, DateTime, List. See the [Backbone Forms docs](https://github.com/powmedia/backbone-forms#schema-definition) for more information.
 `showInUi` | `Boolean` |  Determines whether the attribute will be rendered in forms
 `media` | `String` |  When using a `type` of `Asset`, you can also restrict the AAT UI to only show assets of a specific type.
