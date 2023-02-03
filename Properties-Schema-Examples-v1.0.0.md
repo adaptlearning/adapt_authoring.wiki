@@ -153,25 +153,20 @@ Backbone Forms is the library used to render forms from the input schemas. The `
 
 ```
 _backboneForms": {
-  "inputType": "Select",
   "type": "Asset",
-  "media": "image"
   "showInUi": false,
+  "media": "image"
   "editorAttrs": {}
 }
 ```
-
-Property | Description
---- | ---
-`type` | Determines the type of input rendered in forms (see [Backbone Forms docs](https://github.com/powmedia/backbone-forms#schema-definition))
-`showInUi` | Determines whether the attribute will be rendered in forms
-
-In most cases, it is only necessary to specify the inputType. In this case, the `_backboneForms` property also can also be a string value, e.g.
+In most cases, it is only necessary to specify the type. In this case, the `_backboneForms` property also can also be a string value, e.g.
 ```
 "_backboneForms": "Select"
 ```
 
-Property | Description
+Property | Type | Description
 --- | ---
-`type` |  Override the type of Backbone Forms input to be used (by default, the type will be inferred from the schema property's type value). Accepted types: Asset, Text, Number, Password, TextArea, Checkbox, Checkboxes, Select, Radio, Object, Date, DateTime, List.
-`showInUi` | Determines whether the attribute will be rendered in forms
+`type` | `String` | Override the type of Backbone Forms input to be used (by default, the type will be inferred from the schema property's type value). Accepted types: Asset, Text, Number, Password, TextArea, Checkbox, Checkboxes, Select, Radio, Object, Date, DateTime, List. See the [Backbone Forms docs](https://github.com/powmedia/backbone-forms#schema-definition) for more information.
+`showInUi` | `Boolean` |  Determines whether the attribute will be rendered in forms
+`media` | `String` |  When using a `type` of `Asset`, you can also restrict the AAT UI to only show assets of a specific type.
+`editorAttrs` | `Object` |  Extra options passed to the Backbone Forms input. See the [Backbone Forms docs](https://github.com/powmedia/backbone-forms#schema-definition) for more information.
