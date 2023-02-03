@@ -145,7 +145,6 @@ Property | Description
 --- | ---
 `editorOnly` | Determines whether the attribute should be included in output JSON
 `isSetting` |  Attribute will appear in the ‘Settings’ section of the form
-`showInUi` | Determines whether the attribute will be rendered in forms
 `translatable` | Whether the attribute is a language-specific string for translation
 
 ## Backbone Forms Specific properties
@@ -164,10 +163,15 @@ _backboneForms": {
 
 Property | Description
 --- | ---
-`inputType` | Determines the type of input rendered in forms (see [Backbone Forms docs](https://github.com/powmedia/backbone-forms#schema-definition))
+`type` | Determines the type of input rendered in forms (see [Backbone Forms docs](https://github.com/powmedia/backbone-forms#schema-definition))
 `showInUi` | Determines whether the attribute will be rendered in forms
 
 In most cases, it is only necessary to specify the inputType. In this case, the `_backboneForms` property also can also be a string value, e.g.
 ```
 "_backboneForms": "Select"
 ```
+
+Property | Description
+--- | ---
+`type` |  Override the type of Backbone Forms input to be used (by default, the type will be inferred from the schema property's type value). Accepted types: Asset, Text, Number, Password, TextArea, Checkbox, Checkboxes, Select, Radio, Object, Date, DateTime, List.
+`showInUi` | Determines whether the attribute will be rendered in forms
