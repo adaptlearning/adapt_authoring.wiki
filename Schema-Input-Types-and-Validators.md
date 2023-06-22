@@ -85,3 +85,14 @@ password: { validators: [
  
 Regular expression:  
 `foo: { validators: [/foo/] }`  
+
+Regular expression with message:
+```
+"validators": [
+  {
+    "type": "regexp",
+    "regexp": "^[0-9a-zA-Z]+$",
+    "message": "Only letters and numbers are allowed."
+  }
+]
+```
