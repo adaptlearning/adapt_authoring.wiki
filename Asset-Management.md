@@ -1,4 +1,4 @@
-The asset management section of the authoring tool is displays the central library of assets available for use in your courses; from media files such as images, audio and video and well as other documents.
+The asset management section of the authoring tool displays the central library of assets available for use in your courses; from media files such as images, audio and video and well as other documents.
 
 To access asset management, click the menu button to the top left and select **Asset Management**. Once there, you will be able to see all of the assets that have been uploaded to the tool.
 
