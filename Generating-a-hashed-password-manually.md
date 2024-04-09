@@ -6,3 +6,7 @@ You can then generate a hash with the following command (where `NEW_PASSWORD` is
 ```
 node passwordgen.js NEW_PASSWORD
 ```
+
+## Alternative method
+
+You can also generate a bcrypt password using a [free online tool like this](https://www.browserling.com/tools/bcrypt).
